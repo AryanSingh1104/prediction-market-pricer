@@ -1,0 +1,257 @@
+{
+  "events": [
+    {
+      "event_id": "elon-musk-of-tweets-october-23-october-30-2026",
+      "as_of_utc": "2026-10-29T16:00:00Z",
+      "active_contracts": 16,
+      "valid_two_sided_quotes": 7,
+      "valid_quotes_with_one_share_displayed": 7,
+      "scores": {
+        "midpoint": {
+          "brier": 0.1850730357142857,
+          "log_loss": 0.700842294332008
+        },
+        "p_model": {
+          "brier": 0.14485100844132737,
+          "log_loss": 0.5020323511208342
+        },
+        "p_adjusted": {
+          "brier": 0.17396998737139177,
+          "log_loss": 0.6403955108173269
+        }
+      },
+      "signals": {
+        "p_model": true,
+        "p_adjusted": true
+      }
+    },
+    {
+      "event_id": "elon-musk-of-tweets-october-30-november-6-2026",
+      "as_of_utc": "2026-11-05T17:00:00Z",
+      "active_contracts": 18,
+      "valid_two_sided_quotes": 7,
+      "valid_quotes_with_one_share_displayed": 7,
+      "scores": {
+        "midpoint": {
+          "brier": 0.12490246428571428,
+          "log_loss": 0.341592616476003
+        },
+        "p_model": {
+          "brier": 0.10555879284515945,
+          "log_loss": 0.33560043988026295
+        },
+        "p_adjusted": {
+          "brier": 0.11879146924738151,
+          "log_loss": 0.33717449281527556
+        }
+      },
+      "signals": {
+        "p_model": true,
+        "p_adjusted": false
+      }
+    },
+    {
+      "event_id": "elon-musk-of-tweets-november-6-november-13-2026",
+      "as_of_utc": "2026-11-12T17:00:00Z",
+      "active_contracts": 21,
+      "valid_two_sided_quotes": 7,
+      "valid_quotes_with_one_share_displayed": 7,
+      "scores": {
+        "midpoint": {
+          "brier": 0.05514528571428571,
+          "log_loss": 0.19175331387299224
+        },
+        "p_model": {
+          "brier": 0.09367117989445796,
+          "log_loss": 0.301825837175483
+        },
+        "p_adjusted": {
+          "brier": 0.06143275450041242,
+          "log_loss": 0.20997675495960152
+        }
+      },
+      "signals": {
+        "p_model": true,
+        "p_adjusted": false
+      }
+    },
+    {
+      "event_id": "elon-musk-of-tweets-november-13-november-20-2026",
+      "as_of_utc": "2026-11-19T17:00:00Z",
+      "active_contracts": 14,
+      "valid_two_sided_quotes": 8,
+      "valid_quotes_with_one_share_displayed": 8,
+      "scores": {
+        "midpoint": {
+          "brier": 0.12544415625,
+          "log_loss": 0.3696664395180636
+        },
+        "p_model": {
+          "brier": 0.08759031619763197,
+          "log_loss": 0.28203690856296376
+        },
+        "p_adjusted": {
+          "brier": 0.11658153296930773,
+          "log_loss": 0.34846275072552263
+        }
+      },
+      "signals": {
+        "p_model": true,
+        "p_adjusted": false
+      }
+    },
+    {
+      "event_id": "elon-musk-of-tweets-november-20-november-27-2026",
+      "as_of_utc": "2026-11-26T17:00:00Z",
+      "active_contracts": 19,
+      "valid_two_sided_quotes": 8,
+      "valid_quotes_with_one_share_displayed": 8,
+      "scores": {
+        "midpoint": {
+          "brier": 0.13080325,
+          "log_loss": 0.3828264344467033
+        },
+        "p_model": {
+          "brier": 0.0910236821321945,
+          "log_loss": 0.2882346485933321
+        },
+        "p_adjusted": {
+          "brier": 0.12159045791597083,
+          "log_loss": 0.35990212981312386
+        }
+      },
+      "signals": {
+        "p_model": true,
+        "p_adjusted": false
+      }
+    },
+    {
+      "event_id": "elon-musk-of-tweets-november-27-december-4-2026",
+      "as_of_utc": "2026-12-03T17:00:00Z",
+      "active_contracts": 15,
+      "valid_two_sided_quotes": 7,
+      "valid_quotes_with_one_share_displayed": 7,
+      "scores": {
+        "midpoint": {
+          "brier": 0.08501146428571428,
+          "log_loss": 0.2596812293326027
+        },
+        "p_model": {
+          "brier": 0.11273531487740363,
+          "log_loss": 0.3501278403957074
+        },
+        "p_adjusted": {
+          "brier": 0.08939091002000626,
+          "log_loss": 0.274399349210618
+        }
+      },
+      "signals": {
+        "p_model": true,
+        "p_adjusted": true
+      }
+    }
+  ],
+  "scenario": {
+    "p_model": {
+      "signals": 6,
+      "modeled_settlement_net_usd": 1.4753899999999998
+    },
+    "p_adjusted": {
+      "signals": 2,
+      "modeled_settlement_net_usd": -0.12617
+    }
+  },
+  "event_equal_weighted_scores": {
+    "midpoint": {
+      "brier": 0.11772994270833333,
+      "log_loss": 0.3743937213297288
+    },
+    "p_model": {
+      "brier": 0.1059050490646958,
+      "log_loss": 0.3433096709547639
+    },
+    "p_adjusted": {
+      "brier": 0.11362618533741176,
+      "log_loss": 0.3617184980569114
+    }
+  },
+  "input_snapshots_utc": [
+    "2026-10-29T16:00:00+00:00",
+    "2026-11-05T17:00:00+00:00",
+    "2026-11-12T17:00:00+00:00",
+    "2026-11-19T17:00:00+00:00",
+    "2026-11-26T17:00:00+00:00",
+    "2026-12-03T17:00:00+00:00"
+  ],
+  "selected_active_rows": 103,
+  "settings": {
+    "fundamental_share_in_adjusted_model": 0.2,
+    "min_net_gap_usd": 0.02,
+    "illustrative_fee_rate": 0.01,
+    "maximum_quote_age_seconds": 120.0,
+    "min_displayed_ask_shares": 1
+  },
+  "sources": {
+    "2026-10-29T16:00:00+00:00": {
+      "manifest": "https://dl.pendulumflow.com/v3.1/2026-10-29/15/2026-10-29T15.manifest.json",
+      "generation": "774659b3-dadf-4e29-9678-25ff2f7ecddc",
+      "sources": [
+        {
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-29/15/2026-10-29T15.pop-culture.parquet",
+          "sha256": "841bd5c5388ffa1f7688df47d8cd9d3ab0195576399398c0f4b22e3f220e93d7"
+        }
+      ]
+    },
+    "2026-11-05T17:00:00+00:00": {
+      "manifest": "https://dl.pendulumflow.com/v3.1/2026-11-05/16/2026-11-05T16.manifest.json",
+      "generation": "28f08fd3-a3aa-4a6d-81b1-bded7c6abc62",
+      "sources": [
+        {
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-05/16/2026-11-05T16.pop-culture.parquet",
+          "sha256": "761b193b687c67c0976e002ad55dc28277416ad89fb0738a42fd0e936c7928a3"
+        }
+      ]
+    },
+    "2026-11-12T17:00:00+00:00": {
+      "manifest": "https://dl.pendulumflow.com/v3.1/2026-11-12/16/2026-11-12T16.manifest.json",
+      "generation": "ca58dbe8-5dc8-4ac3-ac6e-c131fd1b0bf1",
+      "sources": [
+        {
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-12/16/2026-11-12T16.pop-culture.parquet",
+          "sha256": "ec625a220ac3adc3fae5ade06c3469e3e99fc6272b3983a459282f8ca42667da"
+        }
+      ]
+    },
+    "2026-11-19T17:00:00+00:00": {
+      "manifest": "https://dl.pendulumflow.com/v3.1/2026-11-19/16/2026-11-19T16.manifest.json",
+      "generation": "8befe51e-39f9-42f3-9de2-d65c2069e2dc",
+      "sources": [
+        {
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-19/16/2026-11-19T16.pop-culture.parquet",
+          "sha256": "4beab29710e68fa9daabe34bfb91316cfdd0c57a2065d7e902c91b14b28cd00e"
+        }
+      ]
+    },
+    "2026-11-26T17:00:00+00:00": {
+      "manifest": "https://dl.pendulumflow.com/v3.1/2026-11-26/16/2026-11-26T16.manifest.json",
+      "generation": "9d2ad122-7464-4f3f-a63b-9d3c4bec6e7a",
+      "sources": [
+        {
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-26/16/2026-11-26T16.pop-culture.parquet",
+          "sha256": "b3ead4e14c77c92f40a0850cbaa4f99ad528527c4ee0f69ae05e953a407b5b54"
+        }
+      ]
+    },
+    "2026-12-03T17:00:00+00:00": {
+      "manifest": "https://dl.pendulumflow.com/v3.1/2026-12-03/16/2026-12-03T16.manifest.json",
+      "generation": "6fe35154-6766-4ed7-902d-6e53f420ec8e",
+      "sources": [
+        {
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-03/16/2026-12-03T16.pop-culture.parquet",
+          "sha256": "d1a3c8f8947693ce803244cf0f947cd4ad3a9a4aa034e6628a88cd9ae38d695d"
+        }
+      ]
+    }
+  },
+  "archive_license": "CC BY-NC 4.0; archive.pendulumflow.com"
+}

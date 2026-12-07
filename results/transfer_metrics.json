@@ -1,0 +1,1029 @@
+{
+  "training": "Friday-to-Friday windows closed before 2026-09-05 UTC",
+  "retrospective_transfer": "Tuesday-to-Tuesday windows starting 2026-09-08 or later",
+  "fundamental_weight": 0.2,
+  "training_market_power": {
+    "72": {
+      "power": 0.75,
+      "matched_events": 22
+    },
+    "24": {
+      "power": 1.1,
+      "matched_events": 22
+    },
+    "6": {
+      "power": 1.5,
+      "matched_events": 22
+    }
+  },
+  "training_blend_weight": {
+    "72": {
+      "weight": 0.75,
+      "matched_events": 22
+    },
+    "24": {
+      "weight": 1.0,
+      "matched_events": 22
+    },
+    "6": {
+      "weight": 1.0,
+      "matched_events": 22
+    }
+  },
+  "holdout": {
+    "tuesday": {
+      "72": {
+        "available": 11,
+        "matched": 11,
+        "matched_event_slugs": [
+          "elon-musk-of-tweets-september-8-september-15-2026",
+          "elon-musk-of-tweets-september-15-september-22-2026",
+          "elon-musk-of-tweets-september-22-september-29-2026",
+          "elon-musk-of-tweets-september-29-october-6-2026",
+          "elon-musk-of-tweets-october-6-october-13-2026",
+          "elon-musk-of-tweets-october-13-october-20-2026",
+          "elon-musk-of-tweets-october-20-october-27-2026",
+          "elon-musk-of-tweets-october-27-november-3-2026",
+          "elon-musk-of-tweets-november-3-november-10-2026",
+          "elon-musk-of-tweets-november-17-november-24-2026",
+          "elon-musk-of-tweets-november-24-december-1-2026"
+        ],
+        "scores": {
+          "market": {
+            "categorical_brier": 0.7644524346684429,
+            "log_loss": 1.624240505277181,
+            "favorite_hits": 4,
+            "ranked_probability_score": 0.6660442478530515
+          },
+          "market_calibrated": {
+            "categorical_brier": 0.7793488709623114,
+            "log_loss": 1.7328930316220363,
+            "favorite_hits": 4,
+            "ranked_probability_score": 0.7171459315215787,
+            "brier_skill_vs_market": -0.019486413566501826,
+            "brier_delta_95pct_interval": [
+              -0.007563216025320593,
+              0.03370550172042126
+            ],
+            "log_loss_delta_95pct_interval": [
+              0.0668881341599315,
+              0.14838141713445074
+            ]
+          },
+          "negative_binomial": {
+            "categorical_brier": 0.8547050628803277,
+            "log_loss": 1.8515689858822026,
+            "favorite_hits": 3,
+            "ranked_probability_score": 0.7946443374787087,
+            "brier_skill_vs_market": -0.11806179707051223,
+            "brier_delta_95pct_interval": [
+              -0.0328369150160891,
+              0.192663120282399
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.13758038649985108,
+              0.5244810182293884
+            ]
+          },
+          "historical_analog": {
+            "categorical_brier": 0.8513630418677642,
+            "log_loss": 1.8987114388701885,
+            "favorite_hits": 3,
+            "ranked_probability_score": 0.810193900621213,
+            "brier_skill_vs_market": -0.11369001295288705,
+            "brier_delta_95pct_interval": [
+              -0.002152057503410798,
+              0.14679018620550033
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.0774218565458625,
+              0.5781748203942604
+            ]
+          },
+          "blend_negative_binomial": {
+            "categorical_brier": 0.7688567613316452,
+            "log_loss": 1.6140315953287374,
+            "favorite_hits": 3,
+            "ranked_probability_score": 0.6388848712368058,
+            "brier_skill_vs_market": -0.005761413612493049,
+            "brier_delta_95pct_interval": [
+              -0.02556362224286116,
+              0.03027699657701015
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.10225816495767716,
+              0.0671467996277041
+            ]
+          },
+          "blend_development_weight": {
+            "categorical_brier": 0.8161502663986361,
+            "log_loss": 1.708350308867161,
+            "favorite_hits": 4,
+            "ranked_probability_score": 0.7005262745941182,
+            "brier_skill_vs_market": -0.06762727069162322,
+            "brier_delta_95pct_interval": [
+              -0.04241786402820568,
+              0.133903030400434
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.17874978525807703,
+              0.31285805611708106
+            ]
+          },
+          "blend_historical_analog": {
+            "categorical_brier": 0.7679824190921948,
+            "log_loss": 1.6166669607966504,
+            "favorite_hits": 3,
+            "ranked_probability_score": 0.6381786365174595,
+            "brier_skill_vs_market": -0.00461766391689622,
+            "brier_delta_95pct_interval": [
+              -0.020006074932062433,
+              0.020934142216581117
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.0881714727642954,
+              0.05215195061113367
+            ]
+          },
+          "blend_calibrated_analog": {
+            "categorical_brier": 0.7796730715935662,
+            "log_loss": 1.7046975059287945,
+            "favorite_hits": 3,
+            "ranked_probability_score": 0.6681191528804264,
+            "brier_skill_vs_market": -0.0199105087966982,
+            "brier_delta_95pct_interval": [
+              -0.010835159815409707,
+              0.0348336815042335
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.00947573434273555,
+              0.13863952594988735
+            ]
+          }
+        },
+        "weight_sensitivity": {
+          "0.0": {
+            "categorical_brier": 0.7644524346684429,
+            "log_loss": 1.624240505277181
+          },
+          "0.1": {
+            "categorical_brier": 0.7658017105638456,
+            "log_loss": 1.615352336111721
+          },
+          "0.2": {
+            "categorical_brier": 0.7688567613316452,
+            "log_loss": 1.6140315953287374
+          },
+          "0.25": {
+            "categorical_brier": 0.7710239522926937,
+            "log_loss": 1.6156679865349246
+          },
+          "0.35": {
+            "categorical_brier": 0.7766376653690885,
+            "log_loss": 1.6230191688144877
+          },
+          "0.5": {
+            "categorical_brier": 0.7882565628694248,
+            "log_loss": 1.6438053045121148
+          },
+          "0.75": {
+            "categorical_brier": 0.8161502663986361,
+            "log_loss": 1.708350308867161
+          },
+          "1.0": {
+            "categorical_brier": 0.8547050628803277,
+            "log_loss": 1.8515689858822026
+          }
+        }
+      },
+      "24": {
+        "available": 11,
+        "matched": 11,
+        "matched_event_slugs": [
+          "elon-musk-of-tweets-september-8-september-15-2026",
+          "elon-musk-of-tweets-september-15-september-22-2026",
+          "elon-musk-of-tweets-september-22-september-29-2026",
+          "elon-musk-of-tweets-september-29-october-6-2026",
+          "elon-musk-of-tweets-october-6-october-13-2026",
+          "elon-musk-of-tweets-october-13-october-20-2026",
+          "elon-musk-of-tweets-october-20-october-27-2026",
+          "elon-musk-of-tweets-october-27-november-3-2026",
+          "elon-musk-of-tweets-november-3-november-10-2026",
+          "elon-musk-of-tweets-november-17-november-24-2026",
+          "elon-musk-of-tweets-november-24-december-1-2026"
+        ],
+        "scores": {
+          "market": {
+            "categorical_brier": 0.7793131389787599,
+            "log_loss": 1.6022529959723835,
+            "favorite_hits": 5,
+            "ranked_probability_score": 0.5669720072686927
+          },
+          "market_calibrated": {
+            "categorical_brier": 0.7871643122078094,
+            "log_loss": 1.6420363609286937,
+            "favorite_hits": 5,
+            "ranked_probability_score": 0.565620458153474,
+            "brier_skill_vs_market": -0.010074478199274317,
+            "brier_delta_95pct_interval": [
+              -0.011111456488956934,
+              0.027888384848013915
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.013052805957982678,
+              0.09499483609083346
+            ]
+          },
+          "negative_binomial": {
+            "categorical_brier": 0.745746145097511,
+            "log_loss": 1.5082135224112132,
+            "favorite_hits": 6,
+            "ranked_probability_score": 0.5008287601821964,
+            "brier_skill_vs_market": 0.04307253683062018,
+            "brier_delta_95pct_interval": [
+              -0.11370193672220248,
+              0.036271172813928755
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.34643353803359317,
+              0.16704785916129003
+            ]
+          },
+          "historical_analog": {
+            "categorical_brier": 0.7786257150535507,
+            "log_loss": 1.513734893358856,
+            "favorite_hits": 4,
+            "ranked_probability_score": 0.5064778433055485,
+            "brier_skill_vs_market": 0.0008820894847352267,
+            "brier_delta_95pct_interval": [
+              -0.0918078476406916,
+              0.06917486140626022
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.3460514541026013,
+              0.18141972997910347
+            ]
+          },
+          "blend_negative_binomial": {
+            "categorical_brier": 0.7616712811779819,
+            "log_loss": 1.543790137737459,
+            "favorite_hits": 6,
+            "ranked_probability_score": 0.5391665136472416,
+            "brier_skill_vs_market": 0.02263770096818396,
+            "brier_delta_95pct_interval": [
+              -0.03839507925639624,
+              -0.0013954422917877246
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.12486893581670687,
+              0.004163580431714215
+            ]
+          },
+          "blend_development_weight": {
+            "categorical_brier": 0.745746145097511,
+            "log_loss": 1.5082135224112132,
+            "favorite_hits": 6,
+            "ranked_probability_score": 0.5008287601821964,
+            "brier_skill_vs_market": 0.04307253683062018,
+            "brier_delta_95pct_interval": [
+              -0.11370193672220248,
+              0.036271172813928755
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.34643353803359317,
+              0.16704785916129003
+            ]
+          },
+          "blend_historical_analog": {
+            "categorical_brier": 0.7682703372214219,
+            "log_loss": 1.5445149931781994,
+            "favorite_hits": 5,
+            "ranked_probability_score": 0.5396450852640647,
+            "brier_skill_vs_market": 0.014169916051728348,
+            "brier_delta_95pct_interval": [
+              -0.03427794583059303,
+              0.006659468137206818
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.12843323918661387,
+              0.011566640205475254
+            ]
+          },
+          "blend_calibrated_analog": {
+            "categorical_brier": 0.7737925230522745,
+            "log_loss": 1.5679182755521406,
+            "favorite_hits": 5,
+            "ranked_probability_score": 0.5391921174086738,
+            "brier_skill_vs_market": 0.007083950789947835,
+            "brier_delta_95pct_interval": [
+              -0.02134787499052448,
+              0.008853477092524415
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.10597379640900494,
+              0.039939634871814296
+            ]
+          }
+        },
+        "weight_sensitivity": {
+          "0.0": {
+            "categorical_brier": 0.7793131389787599,
+            "log_loss": 1.6022529959723835
+          },
+          "0.1": {
+            "categorical_brier": 0.7698091813893378,
+            "log_loss": 1.5693902825989599
+          },
+          "0.2": {
+            "categorical_brier": 0.7616712811779819,
+            "log_loss": 1.543790137737459
+          },
+          "0.25": {
+            "categorical_brier": 0.7581146025890786,
+            "log_loss": 1.533185961362072
+          },
+          "0.35": {
+            "categorical_brier": 0.7520257884448217,
+            "log_loss": 1.5157420339626344
+          },
+          "0.5": {
+            "categorical_brier": 0.7454539248123101,
+            "log_loss": 1.4979170563574336
+          },
+          "0.75": {
+            "categorical_brier": 0.7413311056484542,
+            "log_loss": 1.488739647212965
+          },
+          "1.0": {
+            "categorical_brier": 0.745746145097511,
+            "log_loss": 1.5082135224112132
+          }
+        }
+      },
+      "6": {
+        "available": 11,
+        "matched": 11,
+        "matched_event_slugs": [
+          "elon-musk-of-tweets-september-8-september-15-2026",
+          "elon-musk-of-tweets-september-15-september-22-2026",
+          "elon-musk-of-tweets-september-22-september-29-2026",
+          "elon-musk-of-tweets-september-29-october-6-2026",
+          "elon-musk-of-tweets-october-6-october-13-2026",
+          "elon-musk-of-tweets-october-13-october-20-2026",
+          "elon-musk-of-tweets-october-20-october-27-2026",
+          "elon-musk-of-tweets-october-27-november-3-2026",
+          "elon-musk-of-tweets-november-3-november-10-2026",
+          "elon-musk-of-tweets-november-17-november-24-2026",
+          "elon-musk-of-tweets-november-24-december-1-2026"
+        ],
+        "scores": {
+          "market": {
+            "categorical_brier": 0.47436082767712423,
+            "log_loss": 0.7484550342893724,
+            "favorite_hits": 7,
+            "ranked_probability_score": 0.24628471050918124
+          },
+          "market_calibrated": {
+            "categorical_brier": 0.5331396040763177,
+            "log_loss": 0.8277310099650266,
+            "favorite_hits": 7,
+            "ranked_probability_score": 0.2715024546965189,
+            "brier_skill_vs_market": -0.1239115309900789,
+            "brier_delta_95pct_interval": [
+              0.005058209308515877,
+              0.10867548296208239
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.03544615689621733,
+              0.200147769306014
+            ]
+          },
+          "negative_binomial": {
+            "categorical_brier": 0.525229047967364,
+            "log_loss": 0.7285319302058666,
+            "favorite_hits": 6,
+            "ranked_probability_score": 0.2622292791046168,
+            "brier_skill_vs_market": -0.10723528867114518,
+            "brier_delta_95pct_interval": [
+              -0.055444538386947614,
+              0.15511740485508044
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.20898515303744303,
+              0.17159867559984382
+            ]
+          },
+          "historical_analog": {
+            "categorical_brier": 0.510893640544135,
+            "log_loss": 0.7003365158538711,
+            "favorite_hits": 6,
+            "ranked_probability_score": 0.25567422362605713,
+            "brier_skill_vs_market": -0.07701481812043087,
+            "brier_delta_95pct_interval": [
+              -0.04252163010142001,
+              0.11376164009782916
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.19879365306297442,
+              0.07997041594231973
+            ]
+          },
+          "blend_negative_binomial": {
+            "categorical_brier": 0.4782307616568443,
+            "log_loss": 0.727147134329689,
+            "favorite_hits": 6,
+            "ranked_probability_score": 0.24482993639225387,
+            "brier_skill_vs_market": -0.008158207326415479,
+            "brier_delta_95pct_interval": [
+              -0.01590959259633343,
+              0.023985326820284168
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.07113728467681053,
+              0.02082864462332695
+            ]
+          },
+          "blend_development_weight": {
+            "categorical_brier": 0.525229047967364,
+            "log_loss": 0.7285319302058666,
+            "favorite_hits": 6,
+            "ranked_probability_score": 0.2622292791046168,
+            "brier_skill_vs_market": -0.10723528867114518,
+            "brier_delta_95pct_interval": [
+              -0.055444538386947614,
+              0.15511740485508044
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.20898515303744303,
+              0.17159867559984382
+            ]
+          },
+          "blend_historical_analog": {
+            "categorical_brier": 0.4769378777526496,
+            "log_loss": 0.7271413268175592,
+            "favorite_hits": 6,
+            "ranked_probability_score": 0.24442295874983355,
+            "brier_skill_vs_market": -0.0054326789337662,
+            "brier_delta_95pct_interval": [
+              -0.012379919302682665,
+              0.0165699344330543
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.06381248712561001,
+              0.011733699878752243
+            ]
+          },
+          "blend_calibrated_analog": {
+            "categorical_brier": 0.5231385326648729,
+            "log_loss": 0.7656980821615366,
+            "favorite_hits": 6,
+            "ranked_probability_score": 0.2651780828127283,
+            "brier_skill_vs_market": -0.10282827363002545,
+            "brier_delta_95pct_interval": [
+              -0.00029855802229928984,
+              0.09356825910542219
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.04503941659565752,
+              0.07947390521688491
+            ]
+          }
+        },
+        "weight_sensitivity": {
+          "0.0": {
+            "categorical_brier": 0.47436082767712423,
+            "log_loss": 0.7484550342893724
+          },
+          "0.1": {
+            "categorical_brier": 0.47590181278708876,
+            "log_loss": 0.7363542180941045
+          },
+          "0.2": {
+            "categorical_brier": 0.4782307616568443,
+            "log_loss": 0.727147134329689
+          },
+          "0.25": {
+            "categorical_brier": 0.4796907225016437,
+            "log_loss": 0.7234678133451794
+          },
+          "0.35": {
+            "categorical_brier": 0.4832016170110857,
+            "log_loss": 0.7177525039076165
+          },
+          "0.5": {
+            "categorical_brier": 0.4899453908248568,
+            "log_loss": 0.7129273341466867
+          },
+          "0.75": {
+            "categorical_brier": 0.5051248326467636,
+            "log_loss": 0.7143230527326939
+          },
+          "1.0": {
+            "categorical_brier": 0.525229047967364,
+            "log_loss": 0.7285319302058666
+          }
+        }
+      }
+    },
+    "friday": {
+      "72": {
+        "available": 13,
+        "matched": 13,
+        "matched_event_slugs": [
+          "elon-musk-of-tweets-september-4-september-11-2026",
+          "elon-musk-of-tweets-september-11-september-18-2026",
+          "elon-musk-of-tweets-september-18-september-25-2026",
+          "elon-musk-of-tweets-september-25-october-2-2026",
+          "elon-musk-of-tweets-october-2-october-9-2026",
+          "elon-musk-of-tweets-october-9-october-16-2026",
+          "elon-musk-of-tweets-october-16-october-23-2026",
+          "elon-musk-of-tweets-october-23-october-30-2026",
+          "elon-musk-of-tweets-october-30-november-6-2026",
+          "elon-musk-of-tweets-november-6-november-13-2026",
+          "elon-musk-of-tweets-november-13-november-20-2026",
+          "elon-musk-of-tweets-november-20-november-27-2026",
+          "elon-musk-of-tweets-november-27-december-4-2026"
+        ],
+        "scores": {
+          "market": {
+            "categorical_brier": 0.8790716124261929,
+            "log_loss": 2.387262104062064,
+            "favorite_hits": 3,
+            "ranked_probability_score": 1.4884740625783073
+          },
+          "market_calibrated": {
+            "categorical_brier": 0.8724810982540466,
+            "log_loss": 2.323388776619759,
+            "favorite_hits": 3,
+            "ranked_probability_score": 1.4519875795040382,
+            "brier_skill_vs_market": 0.007497130016469122,
+            "brier_delta_95pct_interval": [
+              -0.03337501717613392,
+              0.019235261311233362
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.3000619149625552,
+              0.11948959981498651
+            ]
+          },
+          "negative_binomial": {
+            "categorical_brier": 0.8680886216354354,
+            "log_loss": 2.464089527889499,
+            "favorite_hits": 1,
+            "ranked_probability_score": 1.5186961208390821,
+            "brier_skill_vs_market": 0.012493852190773147,
+            "brier_delta_95pct_interval": [
+              -0.0454207801998548,
+              0.027781651179220993
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.02107715359863109,
+              0.16938076665851973
+            ]
+          },
+          "historical_analog": {
+            "categorical_brier": 0.8814482209019683,
+            "log_loss": 2.4742271269164577,
+            "favorite_hits": 2,
+            "ranked_probability_score": 1.534198486265742,
+            "brier_skill_vs_market": -0.0027035436501197108,
+            "brier_delta_95pct_interval": [
+              -0.046307341013652414,
+              0.04864277501875642
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.12891345676866944,
+              0.26345075344369884
+            ]
+          },
+          "blend_negative_binomial": {
+            "categorical_brier": 0.8741495728156813,
+            "log_loss": 2.3993435470799738,
+            "favorite_hits": 3,
+            "ranked_probability_score": 1.4820102854518493,
+            "brier_skill_vs_market": 0.005599133837261627,
+            "brier_delta_95pct_interval": [
+              -0.013069679584261128,
+              0.0035136545932614558
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.0068754526556878545,
+              0.03011735874504714
+            ]
+          },
+          "blend_development_weight": {
+            "categorical_brier": 0.8676404926311403,
+            "log_loss": 2.440751264425771,
+            "favorite_hits": 3,
+            "ranked_probability_score": 1.4964825725489512,
+            "brier_skill_vs_market": 0.013003627501408377,
+            "brier_delta_95pct_interval": [
+              -0.03858540057066095,
+              0.018535730487281334
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.018576914508934624,
+              0.12211212565772728
+            ]
+          },
+          "blend_historical_analog": {
+            "categorical_brier": 0.8756541751010374,
+            "log_loss": 2.396114190811152,
+            "favorite_hits": 3,
+            "ranked_probability_score": 1.484808516017231,
+            "brier_skill_vs_market": 0.003887552819187956,
+            "brier_delta_95pct_interval": [
+              -0.015246363161613164,
+              0.006614066241919292
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.036283564823028004,
+              0.04333705260448722
+            ]
+          },
+          "blend_calibrated_analog": {
+            "categorical_brier": 0.8713527097957474,
+            "log_loss": 2.3344847164563993,
+            "favorite_hits": 3,
+            "ranked_probability_score": 1.456354174103945,
+            "brier_skill_vs_market": 0.008780743822612735,
+            "brier_delta_95pct_interval": [
+              -0.037367765243330776,
+              0.021920286748903613
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.24727961574663174,
+              0.12147599808770493
+            ]
+          }
+        },
+        "weight_sensitivity": {
+          "0.0": {
+            "categorical_brier": 0.8790716124261929,
+            "log_loss": 2.387262104062064
+          },
+          "0.1": {
+            "categorical_brier": 0.8764402525301647,
+            "log_loss": 2.393116823967808
+          },
+          "0.2": {
+            "categorical_brier": 0.8741495728156813,
+            "log_loss": 2.3993435470799738
+          },
+          "0.25": {
+            "categorical_brier": 0.873131988026519,
+            "log_loss": 2.402599255515868
+          },
+          "0.35": {
+            "categorical_brier": 0.8713523285843533,
+            "log_loss": 2.4094019982809103
+          },
+          "0.5": {
+            "categorical_brier": 0.8693216147615016,
+            "log_loss": 2.4203578541961153
+          },
+          "0.75": {
+            "categorical_brier": 0.8676404926311403,
+            "log_loss": 2.440751264425771
+          },
+          "1.0": {
+            "categorical_brier": 0.8680886216354354,
+            "log_loss": 2.464089527889499
+          }
+        }
+      },
+      "24": {
+        "available": 13,
+        "matched": 13,
+        "matched_event_slugs": [
+          "elon-musk-of-tweets-september-4-september-11-2026",
+          "elon-musk-of-tweets-september-11-september-18-2026",
+          "elon-musk-of-tweets-september-18-september-25-2026",
+          "elon-musk-of-tweets-september-25-october-2-2026",
+          "elon-musk-of-tweets-october-2-october-9-2026",
+          "elon-musk-of-tweets-october-9-october-16-2026",
+          "elon-musk-of-tweets-october-16-october-23-2026",
+          "elon-musk-of-tweets-october-23-october-30-2026",
+          "elon-musk-of-tweets-october-30-november-6-2026",
+          "elon-musk-of-tweets-november-6-november-13-2026",
+          "elon-musk-of-tweets-november-13-november-20-2026",
+          "elon-musk-of-tweets-november-20-november-27-2026",
+          "elon-musk-of-tweets-november-27-december-4-2026"
+        ],
+        "scores": {
+          "market": {
+            "categorical_brier": 0.7422875009307511,
+            "log_loss": 1.4238795527917487,
+            "favorite_hits": 3,
+            "ranked_probability_score": 0.549338087129325
+          },
+          "market_calibrated": {
+            "categorical_brier": 0.7534292017524603,
+            "log_loss": 1.4403164381658202,
+            "favorite_hits": 3,
+            "ranked_probability_score": 0.555648288584164,
+            "brier_skill_vs_market": -0.015009953431438072,
+            "brier_delta_95pct_interval": [
+              -0.0007015672705824935,
+              0.021583332827821915
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.014506945960314389,
+              0.0542301957736441
+            ]
+          },
+          "negative_binomial": {
+            "categorical_brier": 0.799247399333528,
+            "log_loss": 2.457247569604875,
+            "favorite_hits": 4,
+            "ranked_probability_score": 1.1067339434243162,
+            "brier_skill_vs_market": -0.07673562916168608,
+            "brier_delta_95pct_interval": [
+              -0.08148059742707035,
+              0.23245664028493213
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.1088642091194545,
+              3.0998510735765716
+            ]
+          },
+          "historical_analog": {
+            "categorical_brier": 0.8297744740161545,
+            "log_loss": 2.537288743602964,
+            "favorite_hits": 3,
+            "ranked_probability_score": 1.1297851940639183,
+            "brier_skill_vs_market": -0.11786130438098952,
+            "brier_delta_95pct_interval": [
+              -0.051657336414967836,
+              0.24888845963324677
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.028621715933205734,
+              3.1606100956349823
+            ]
+          },
+          "blend_negative_binomial": {
+            "categorical_brier": 0.7329568898543397,
+            "log_loss": 1.4310609377263097,
+            "favorite_hits": 3,
+            "ranked_probability_score": 0.5806640047273691,
+            "brier_skill_vs_market": 0.012570077045230832,
+            "brier_delta_95pct_interval": [
+              -0.028827739956409186,
+              0.012435324436050709
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.06153696873381882,
+              0.08161026138171905
+            ]
+          },
+          "blend_development_weight": {
+            "categorical_brier": 0.799247399333528,
+            "log_loss": 2.457247569604875,
+            "favorite_hits": 4,
+            "ranked_probability_score": 1.1067339434243162,
+            "brier_skill_vs_market": -0.07673562916168608,
+            "brier_delta_95pct_interval": [
+              -0.08148059742707035,
+              0.23245664028493213
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.1088642091194545,
+              3.0998510735765716
+            ]
+          },
+          "blend_historical_analog": {
+            "categorical_brier": 0.7443724630018501,
+            "log_loss": 1.4572181131720021,
+            "favorite_hits": 3,
+            "ranked_probability_score": 0.5894522547556683,
+            "brier_skill_vs_market": -0.0028088335967999534,
+            "brier_delta_95pct_interval": [
+              -0.017111183120426792,
+              0.022358141101342155
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.015628022747877564,
+              0.09598334812057388
+            ]
+          },
+          "blend_calibrated_analog": {
+            "categorical_brier": 0.752272956071139,
+            "log_loss": 1.4678634746471622,
+            "favorite_hits": 3,
+            "ranked_probability_score": 0.5928871019833475,
+            "brier_skill_vs_market": -0.013452274392155461,
+            "brier_delta_95pct_interval": [
+              -0.008433799534084555,
+              0.03278126973321946
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.0100438826212077,
+              0.10713739313653475
+            ]
+          }
+        },
+        "weight_sensitivity": {
+          "0.0": {
+            "categorical_brier": 0.7422875009307511,
+            "log_loss": 1.4238795527917487
+          },
+          "0.1": {
+            "categorical_brier": 0.736327033470235,
+            "log_loss": 1.424762483041654
+          },
+          "0.2": {
+            "categorical_brier": 0.7329568898543397,
+            "log_loss": 1.4310609377263097
+          },
+          "0.25": {
+            "categorical_brier": 0.7322431894881247,
+            "log_loss": 1.4360833286213404
+          },
+          "0.35": {
+            "categorical_brier": 0.7327585316391608,
+            "log_loss": 1.4498177835200001
+          },
+          "0.5": {
+            "categorical_brier": 0.7383884020743788,
+            "log_loss": 1.480239596132642
+          },
+          "0.75": {
+            "categorical_brier": 0.7607231386895131,
+            "log_loss": 1.5671855901427663
+          },
+          "1.0": {
+            "categorical_brier": 0.799247399333528,
+            "log_loss": 2.457247569604875
+          }
+        }
+      },
+      "6": {
+        "available": 13,
+        "matched": 13,
+        "matched_event_slugs": [
+          "elon-musk-of-tweets-september-4-september-11-2026",
+          "elon-musk-of-tweets-september-11-september-18-2026",
+          "elon-musk-of-tweets-september-18-september-25-2026",
+          "elon-musk-of-tweets-september-25-october-2-2026",
+          "elon-musk-of-tweets-october-2-october-9-2026",
+          "elon-musk-of-tweets-october-9-october-16-2026",
+          "elon-musk-of-tweets-october-16-october-23-2026",
+          "elon-musk-of-tweets-october-23-october-30-2026",
+          "elon-musk-of-tweets-october-30-november-6-2026",
+          "elon-musk-of-tweets-november-6-november-13-2026",
+          "elon-musk-of-tweets-november-13-november-20-2026",
+          "elon-musk-of-tweets-november-20-november-27-2026",
+          "elon-musk-of-tweets-november-27-december-4-2026"
+        ],
+        "scores": {
+          "market": {
+            "categorical_brier": 0.413460237758332,
+            "log_loss": 0.7989853134393875,
+            "favorite_hits": 10,
+            "ranked_probability_score": 0.2623871224435473
+          },
+          "market_calibrated": {
+            "categorical_brier": 0.4104836509614401,
+            "log_loss": 0.9426312001084299,
+            "favorite_hits": 10,
+            "ranked_probability_score": 0.2668780380382251,
+            "brier_skill_vs_market": 0.007199209319450173,
+            "brier_delta_95pct_interval": [
+              -0.055889615700055545,
+              0.051772835711334675
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.10460929846910315,
+              0.40849455022406367
+            ]
+          },
+          "negative_binomial": {
+            "categorical_brier": 0.4137605110163152,
+            "log_loss": 1.1301002987584032,
+            "favorite_hits": 10,
+            "ranked_probability_score": 0.2840919833537331,
+            "brier_skill_vs_market": -0.000726244583061364,
+            "brier_delta_95pct_interval": [
+              -0.10035587228517585,
+              0.09354063493809261
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.22481687114206372,
+              1.2229649990526725
+            ]
+          },
+          "historical_analog": {
+            "categorical_brier": 0.4273346438467345,
+            "log_loss": 1.1386868541955246,
+            "favorite_hits": 9,
+            "ranked_probability_score": 0.2870671132692265,
+            "brier_skill_vs_market": -0.033556808663453896,
+            "brier_delta_95pct_interval": [
+              -0.08924823942847634,
+              0.11756625437136772
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.19171510171542153,
+              1.172006003983099
+            ]
+          },
+          "blend_negative_binomial": {
+            "categorical_brier": 0.40519870871518915,
+            "log_loss": 0.7861534338351717,
+            "favorite_hits": 10,
+            "ranked_probability_score": 0.261181126334252,
+            "brier_skill_vs_market": 0.019981435428796268,
+            "brier_delta_95pct_interval": [
+              -0.028342211686646947,
+              0.01106035971531522
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.07840231152435549,
+              0.04736318835301482
+            ]
+          },
+          "blend_development_weight": {
+            "categorical_brier": 0.4137605110163152,
+            "log_loss": 1.1301002987584032,
+            "favorite_hits": 10,
+            "ranked_probability_score": 0.2840919833537331,
+            "brier_skill_vs_market": -0.000726244583061364,
+            "brier_delta_95pct_interval": [
+              -0.10035587228517585,
+              0.09354063493809261
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.22481687114206372,
+              1.2229649990526725
+            ]
+          },
+          "blend_historical_analog": {
+            "categorical_brier": 0.40550463491695954,
+            "log_loss": 0.7867916285290584,
+            "favorite_hits": 10,
+            "ranked_probability_score": 0.26070722291616244,
+            "brier_skill_vs_market": 0.01924151856658718,
+            "brier_delta_95pct_interval": [
+              -0.029305552665758575,
+              0.012718731673384453
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.07773635641741276,
+              0.04631773454934891
+            ]
+          },
+          "blend_calibrated_analog": {
+            "categorical_brier": 0.40182080073928933,
+            "log_loss": 0.8809880328890456,
+            "favorite_hits": 10,
+            "ranked_probability_score": 0.2641955958919501,
+            "brier_skill_vs_market": 0.028151285071929766,
+            "brier_delta_95pct_interval": [
+              -0.045237880842283876,
+              0.029992597776528636
+            ],
+            "log_loss_delta_95pct_interval": [
+              -0.0823126274106367,
+              0.3645637723759
+            ]
+          }
+        },
+        "weight_sensitivity": {
+          "0.0": {
+            "categorical_brier": 0.413460237758332,
+            "log_loss": 0.7989853134393875
+          },
+          "0.1": {
+            "categorical_brier": 0.4088093742558394,
+            "log_loss": 0.7904295871881496
+          },
+          "0.2": {
+            "categorical_brier": 0.40519870871518915,
+            "log_loss": 0.7861534338351717
+          },
+          "0.25": {
+            "categorical_brier": 0.403783450180555,
+            "log_loss": 0.7853838767804682
+          },
+          "0.35": {
+            "categorical_brier": 0.40173308158266846,
+            "log_loss": 0.7863947668372903
+          },
+          "0.5": {
+            "categorical_brier": 0.4006078998642932,
+            "log_loss": 0.794475070789436
+          },
+          "0.75": {
+            "categorical_brier": 0.4039335868095466,
+            "log_loss": 0.8329663451364302
+          },
+          "1.0": {
+            "categorical_brier": 0.4137605110163152,
+            "log_loss": 1.1301002987584032
+          }
+        }
+      }
+    }
+  }
+}

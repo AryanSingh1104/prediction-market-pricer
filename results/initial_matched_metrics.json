@@ -1,0 +1,3934 @@
+[
+  {
+    "venue": "kalshi",
+    "family": "diesel",
+    "horizon": "24h before archived close",
+    "snapshot_first": "2026-10-04T05:00:00+00:00",
+    "snapshot_last": "2026-12-06T04:00:00+00:00",
+    "total_events": 10,
+    "total_rows": 50,
+    "market": {
+      "events": 3,
+      "rows": 7,
+      "brier": 0.061837500000000004,
+      "log_loss": 0.20208436050254966,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 3,
+          "mean_p": 0.04214285714285715,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 1,
+          "mean_p": 0.28,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.65,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 2,
+          "mean_p": 0.96,
+          "observed": 1.0
+        }
+      ]
+    },
+    "market_same_as_fundamental_baseline": {
+      "events": 3,
+      "rows": 7,
+      "brier": 0.061837500000000004,
+      "log_loss": 0.20208436050254966,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 3,
+          "mean_p": 0.04214285714285715,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 1,
+          "mean_p": 0.28,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.65,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 2,
+          "mean_p": 0.96,
+          "observed": 1.0
+        }
+      ]
+    },
+    "fundamental_baseline_on_matched": {
+      "events": 3,
+      "rows": 7,
+      "brier": 0.2942347254163568,
+      "log_loss": 0.7834431250588052,
+      "calibration": [
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 6,
+          "mean_p": 0.5511073866666666,
+          "observed": 0.4
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.63461481,
+          "observed": 0.0
+        }
+      ],
+      "brier_delta_vs_market": 0.2323972254163568,
+      "approx_calendar_week_bootstrap_interval": null,
+      "calendar_weeks": 3
+    },
+    "domain_model_all": {
+      "events": 10,
+      "rows": 50,
+      "brier": 0.19031476222179092,
+      "log_loss": 0.5618952197969351,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 4,
+          "mean_p": 0.14359825499999998,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 22,
+          "mean_p": 0.30583833409090905,
+          "observed": 0.09090909090909088
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 20,
+          "mean_p": 0.4925334204999999,
+          "observed": 0.29999999999999993
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 4,
+          "mean_p": 0.656919875,
+          "observed": 0.25
+        }
+      ]
+    },
+    "domain_model_on_matched": {
+      "events": 3,
+      "rows": 7,
+      "brier": 0.25796495816007914,
+      "log_loss": 0.7084455752423314,
+      "calibration": [
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 1,
+          "mean_p": 0.34187099,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 5,
+          "mean_p": 0.4621500638461538,
+          "observed": 0.46153846153846156
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.62117184,
+          "observed": 0.0
+        }
+      ],
+      "brier_delta_vs_market": 0.19612745816007915,
+      "approx_calendar_week_bootstrap_interval": null,
+      "calendar_weeks": 3
+    },
+    "fixed_25_percent_on_matched": {
+      "events": 3,
+      "rows": 7,
+      "brier": 0.08089508741729662,
+      "log_loss": 0.3000967139474747,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 2,
+          "mean_p": 0.11607564449999999,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 2,
+          "mean_p": 0.2734136185,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.64279296,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 2,
+          "mean_p": 0.8303657725,
+          "observed": 1.0
+        }
+      ],
+      "brier_delta_vs_market": 0.019057587417296604,
+      "approx_calendar_week_bootstrap_interval": null,
+      "calendar_weeks": 3
+    },
+    "market_same_as_quality_blend": {
+      "events": 3,
+      "rows": 7,
+      "brier": 0.061837500000000004,
+      "log_loss": 0.20208436050254966,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 3,
+          "mean_p": 0.04214285714285715,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 1,
+          "mean_p": 0.28,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.65,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 2,
+          "mean_p": 0.96,
+          "observed": 1.0
+        }
+      ]
+    },
+    "quality_blend_on_matched": {
+      "events": 3,
+      "rows": 7,
+      "brier": 0.07102609396237235,
+      "log_loss": 0.25430698731447615,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 2,
+          "mean_p": 0.04618118046,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 2,
+          "mean_p": 0.26124908698000004,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.64279296,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 2,
+          "mean_p": 0.8815860627000001,
+          "observed": 1.0
+        }
+      ],
+      "brier_delta_vs_market": 0.009188593962372331,
+      "approx_calendar_week_bootstrap_interval": null,
+      "calendar_weeks": 3
+    },
+    "walkforward_market": null,
+    "walkforward_model": null,
+    "walkforward_mean_model_share": null,
+    "quote_scenario_domain_model": {
+      "events_with_two_sided_interior_quotes": 3,
+      "signals": 3,
+      "pnl_usd": -0.2,
+      "mean_pnl_usd": -0.06666666666666667
+    },
+    "quote_scenario_fixed_25_percent": {
+      "events_with_two_sided_interior_quotes": 3,
+      "signals": 3,
+      "pnl_usd": -0.15,
+      "mean_pnl_usd": -0.05
+    },
+    "quote_scenario_quality_blend": {
+      "events_with_two_sided_interior_quotes": 3,
+      "signals": 1,
+      "pnl_usd": -0.11,
+      "mean_pnl_usd": -0.11
+    },
+    "quote_scenario_walkforward": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    }
+  },
+  {
+    "venue": "kalshi",
+    "family": "gasoline",
+    "horizon": "24h before archived close",
+    "snapshot_first": "2026-01-04T04:00:00+00:00",
+    "snapshot_last": "2026-12-06T04:00:00+00:00",
+    "total_events": 48,
+    "total_rows": 222,
+    "market": {
+      "events": 30,
+      "rows": 83,
+      "brier": 0.04622341666666667,
+      "log_loss": 0.17943539969616915,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 28,
+          "mean_p": 0.07508119079837619,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 10,
+          "mean_p": 0.29559322033898305,
+          "observed": 0.06779661016949153
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 8,
+          "mean_p": 0.4829090909090909,
+          "observed": 0.5363636363636364
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 8,
+          "mean_p": 0.6705140186915888,
+          "observed": 0.6355140186915889
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 29,
+          "mean_p": 0.9358170914542728,
+          "observed": 0.982008995502249
+        }
+      ]
+    },
+    "market_same_as_fundamental_baseline": {
+      "events": 30,
+      "rows": 83,
+      "brier": 0.04622341666666667,
+      "log_loss": 0.17943539969616915,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 28,
+          "mean_p": 0.07508119079837619,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 10,
+          "mean_p": 0.29559322033898305,
+          "observed": 0.06779661016949153
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 8,
+          "mean_p": 0.4829090909090909,
+          "observed": 0.5363636363636364
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 8,
+          "mean_p": 0.6705140186915888,
+          "observed": 0.6355140186915889
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 29,
+          "mean_p": 0.9358170914542728,
+          "observed": 0.982008995502249
+        }
+      ]
+    },
+    "fundamental_baseline_on_matched": {
+      "events": 30,
+      "rows": 83,
+      "brier": 0.32204972439168983,
+      "log_loss": 0.9458259540380136,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 23,
+          "mean_p": 0.11707974594690264,
+          "observed": 0.41061946902654856
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 16,
+          "mean_p": 0.3124641662264151,
+          "observed": 0.6037735849056604
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 20,
+          "mean_p": 0.5088806782692308,
+          "observed": 0.38461538461538464
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 18,
+          "mean_p": 0.695547187090909,
+          "observed": 0.5030303030303029
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 6,
+          "mean_p": 0.8543221160000002,
+          "observed": 0.3000000000000001
+        }
+      ],
+      "brier_delta_vs_market": 0.2758263077250232,
+      "approx_calendar_week_bootstrap_interval": [
+        0.18767429075714198,
+        0.37145298268943466
+      ],
+      "calendar_weeks": 30
+    },
+    "domain_model_all": {
+      "events": 48,
+      "rows": 222,
+      "brier": 0.14614618857912515,
+      "log_loss": 0.5239436302435855,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 61,
+          "mean_p": 0.05302056581151833,
+          "observed": 0.1361256544502619
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 34,
+          "mean_p": 0.29844794519230755,
+          "observed": 0.05769230769230766
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 60,
+          "mean_p": 0.5073946997297304,
+          "observed": 0.4189189189189197
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 28,
+          "mean_p": 0.6906136260714283,
+          "observed": 0.7142857142857142
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 39,
+          "mean_p": 0.9073602773949572,
+          "observed": 1.0
+        }
+      ]
+    },
+    "domain_model_on_matched": {
+      "events": 30,
+      "rows": 83,
+      "brier": 0.19147993504769584,
+      "log_loss": 0.5587054664180788,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 10,
+          "mean_p": 0.1356806697777778,
+          "observed": 0.2666666666666666
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 5,
+          "mean_p": 0.267966425,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 45,
+          "mean_p": 0.5077342015375859,
+          "observed": 0.38724373576309834
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 17,
+          "mean_p": 0.6795264537982194,
+          "observed": 0.6142433234421365
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 6,
+          "mean_p": 0.9235414802857143,
+          "observed": 1.0
+        }
+      ],
+      "brier_delta_vs_market": 0.14525651838102918,
+      "approx_calendar_week_bootstrap_interval": [
+        0.10486276966795624,
+        0.1935758666331719
+      ],
+      "calendar_weeks": 30
+    },
+    "fixed_25_percent_on_matched": {
+      "events": 30,
+      "rows": 83,
+      "brier": 0.06287248828775183,
+      "log_loss": 0.25104637918913997,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 19,
+          "mean_p": 0.11788790335086043,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 17,
+          "mean_p": 0.2630990659472934,
+          "observed": 0.034188034188034185
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 14,
+          "mean_p": 0.4942746494827586,
+          "observed": 0.40886699507389157
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 12,
+          "mean_p": 0.7446764914840179,
+          "observed": 0.8904109589041095
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 21,
+          "mean_p": 0.8985315867807536,
+          "observed": 1.0
+        }
+      ],
+      "brier_delta_vs_market": 0.016649071621085157,
+      "approx_calendar_week_bootstrap_interval": [
+        0.011913807835238842,
+        0.021798295361151247
+      ],
+      "calendar_weeks": 30
+    },
+    "market_same_as_quality_blend": {
+      "events": 30,
+      "rows": 83,
+      "brier": 0.04622341666666667,
+      "log_loss": 0.17943539969616915,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 28,
+          "mean_p": 0.07508119079837619,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 10,
+          "mean_p": 0.29559322033898305,
+          "observed": 0.06779661016949153
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 8,
+          "mean_p": 0.4829090909090909,
+          "observed": 0.5363636363636364
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 8,
+          "mean_p": 0.6705140186915888,
+          "observed": 0.6355140186915889
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 29,
+          "mean_p": 0.9358170914542728,
+          "observed": 0.982008995502249
+        }
+      ]
+    },
+    "quality_blend_on_matched": {
+      "events": 30,
+      "rows": 83,
+      "brier": 0.05207432621018194,
+      "log_loss": 0.20641296325251385,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 25,
+          "mean_p": 0.09015926750179373,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 11,
+          "mean_p": 0.2804599651331838,
+          "observed": 0.05381165919282511
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 13,
+          "mean_p": 0.49902484430404614,
+          "observed": 0.4104046242774566
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 7,
+          "mean_p": 0.6977746249956523,
+          "observed": 0.8695652173913043
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 27,
+          "mean_p": 0.917037913191135,
+          "observed": 0.9813374805598757
+        }
+      ],
+      "brier_delta_vs_market": 0.00585090954351527,
+      "approx_calendar_week_bootstrap_interval": [
+        0.003471585632935938,
+        0.00809235910271478
+      ],
+      "calendar_weeks": 30
+    },
+    "walkforward_market": {
+      "events": 10,
+      "rows": 29,
+      "brier": 0.043829958333333335,
+      "log_loss": 0.1694596876288177,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 9,
+          "mean_p": 0.08902061855670103,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 3,
+          "mean_p": 0.2594444444444445,
+          "observed": 0.22222222222222224
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 2,
+          "mean_p": 0.51,
+          "observed": 0.5555555555555556
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.7049999999999998,
+          "observed": 1.0
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 14,
+          "mean_p": 0.939632587859425,
+          "observed": 0.9616613418530353
+        }
+      ]
+    },
+    "walkforward_model": {
+      "events": 10,
+      "rows": 29,
+      "brier": 0.043829958333333335,
+      "log_loss": 0.1694596876288177,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 9,
+          "mean_p": 0.08902061855670103,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 3,
+          "mean_p": 0.2594444444444445,
+          "observed": 0.22222222222222224
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 2,
+          "mean_p": 0.51,
+          "observed": 0.5555555555555556
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.7049999999999998,
+          "observed": 1.0
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 14,
+          "mean_p": 0.939632587859425,
+          "observed": 0.9616613418530353
+        }
+      ],
+      "brier_delta_vs_market": 0.0,
+      "approx_calendar_week_bootstrap_interval": [
+        0.0,
+        0.0
+      ],
+      "calendar_weeks": 10
+    },
+    "walkforward_mean_model_share": 0,
+    "quote_scenario_domain_model": {
+      "events_with_two_sided_interior_quotes": 30,
+      "signals": 28,
+      "pnl_usd": -2.98,
+      "mean_pnl_usd": -0.10642857142857143
+    },
+    "quote_scenario_fixed_25_percent": {
+      "events_with_two_sided_interior_quotes": 30,
+      "signals": 24,
+      "pnl_usd": -2.54,
+      "mean_pnl_usd": -0.10583333333333333
+    },
+    "quote_scenario_quality_blend": {
+      "events_with_two_sided_interior_quotes": 30,
+      "signals": 3,
+      "pnl_usd": -0.49,
+      "mean_pnl_usd": -0.16333333333333333
+    },
+    "quote_scenario_walkforward": {
+      "events_with_two_sided_interior_quotes": 10,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    }
+  },
+  {
+    "venue": "kalshi",
+    "family": "jobless_claims",
+    "horizon": "24h before archived close",
+    "snapshot_first": "2026-01-07T13:00:00+00:00",
+    "snapshot_last": "2026-12-02T13:00:00+00:00",
+    "total_events": 46,
+    "total_rows": 230,
+    "market": {
+      "events": 46,
+      "rows": 179,
+      "brier": 0.1559216847826087,
+      "log_loss": 0.483344513781332,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 33,
+          "mean_p": 0.09134146341463413,
+          "observed": 0.09568480300187616
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 37,
+          "mean_p": 0.2851736111111111,
+          "observed": 0.22395833333333334
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 31,
+          "mean_p": 0.5021370967741935,
+          "observed": 0.3669354838709678
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 36,
+          "mean_p": 0.69,
+          "observed": 0.6558935361216729
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 42,
+          "mean_p": 0.8741096979332276,
+          "observed": 0.9109697933227346
+        }
+      ]
+    },
+    "market_same_as_fundamental_baseline": {
+      "events": 46,
+      "rows": 179,
+      "brier": 0.1559216847826087,
+      "log_loss": 0.483344513781332,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 33,
+          "mean_p": 0.09134146341463413,
+          "observed": 0.09568480300187616
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 37,
+          "mean_p": 0.2851736111111111,
+          "observed": 0.22395833333333334
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 31,
+          "mean_p": 0.5021370967741935,
+          "observed": 0.3669354838709678
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 36,
+          "mean_p": 0.69,
+          "observed": 0.6558935361216729
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 42,
+          "mean_p": 0.8741096979332276,
+          "observed": 0.9109697933227346
+        }
+      ]
+    },
+    "fundamental_baseline_on_matched": {
+      "events": 46,
+      "rows": 179,
+      "brier": 0.18084157390767658,
+      "log_loss": 0.542921823636144,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 33,
+          "mean_p": 0.11020418040084383,
+          "observed": 0.13291139240506325
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 38,
+          "mean_p": 0.29314658127243065,
+          "observed": 0.22512234910277332
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 41,
+          "mean_p": 0.49515408663507093,
+          "observed": 0.4723538704581358
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 38,
+          "mean_p": 0.6986126440394973,
+          "observed": 0.6193895870736087
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 29,
+          "mean_p": 0.8714547890476189,
+          "observed": 0.9006211180124224
+        }
+      ],
+      "brier_delta_vs_market": 0.02491988912506789,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.0020192254896995165,
+        0.05068941169273527
+      ],
+      "calendar_weeks": 46
+    },
+    "domain_model_all": {
+      "events": 46,
+      "rows": 230,
+      "brier": 0.17290974721576036,
+      "log_loss": 0.5233254442862222,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 36,
+          "mean_p": 0.12714398055555548,
+          "observed": 0.11111111111111106
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 52,
+          "mean_p": 0.30039103346153867,
+          "observed": 0.2500000000000001
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 49,
+          "mean_p": 0.4966343155102041,
+          "observed": 0.34693877551020424
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 58,
+          "mean_p": 0.7060485122413799,
+          "observed": 0.7758620689655179
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 35,
+          "mean_p": 0.8848096205714281,
+          "observed": 0.8857142857142857
+        }
+      ]
+    },
+    "domain_model_on_matched": {
+      "events": 46,
+      "rows": 179,
+      "brier": 0.17699848912206623,
+      "log_loss": 0.533451117475802,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 26,
+          "mean_p": 0.13515811957589285,
+          "observed": 0.10714285714285715
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 39,
+          "mean_p": 0.3043674296013866,
+          "observed": 0.2235701906412479
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 42,
+          "mean_p": 0.5011703419906687,
+          "observed": 0.3810264385692068
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 45,
+          "mean_p": 0.7112738369408372,
+          "observed": 0.7142857142857146
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 27,
+          "mean_p": 0.8801860849624057,
+          "observed": 0.9097744360902255
+        }
+      ],
+      "brier_delta_vs_market": 0.02107680433945753,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.00799836325291312,
+        0.050161769418681924
+      ],
+      "calendar_weeks": 46
+    },
+    "fixed_25_percent_on_matched": {
+      "events": 46,
+      "rows": 179,
+      "brier": 0.15732667155313865,
+      "log_loss": 0.48469123358585603,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 31,
+          "mean_p": 0.10960000961956519,
+          "observed": 0.09486166007905136
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 37,
+          "mean_p": 0.2926855860156251,
+          "observed": 0.20312500000000003
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 36,
+          "mean_p": 0.5066725384973404,
+          "observed": 0.3794326241134753
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 37,
+          "mean_p": 0.6917881830380329,
+          "observed": 0.7087198515769944
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 38,
+          "mean_p": 0.8678625270086954,
+          "observed": 0.9026086956521737
+        }
+      ],
+      "brier_delta_vs_market": 0.0014049867705299502,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.005980112813266312,
+        0.008231335586539363
+      ],
+      "calendar_weeks": 46
+    },
+    "market_same_as_quality_blend": {
+      "events": 46,
+      "rows": 179,
+      "brier": 0.1559216847826087,
+      "log_loss": 0.483344513781332,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 33,
+          "mean_p": 0.09134146341463413,
+          "observed": 0.09568480300187616
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 37,
+          "mean_p": 0.2851736111111111,
+          "observed": 0.22395833333333334
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 31,
+          "mean_p": 0.5021370967741935,
+          "observed": 0.3669354838709678
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 36,
+          "mean_p": 0.69,
+          "observed": 0.6558935361216729
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 42,
+          "mean_p": 0.8741096979332276,
+          "observed": 0.9109697933227346
+        }
+      ]
+    },
+    "quality_blend_on_matched": {
+      "events": 46,
+      "rows": 179,
+      "brier": 0.15497248980913586,
+      "log_loss": 0.4802787426599357,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 34,
+          "mean_p": 0.10383800067229355,
+          "observed": 0.11559633027522934
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 34,
+          "mean_p": 0.2891110565864059,
+          "observed": 0.18994413407821226
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 35,
+          "mean_p": 0.5011136048964617,
+          "observed": 0.34823091247672255
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 35,
+          "mean_p": 0.6865679373339658,
+          "observed": 0.7020872865275143
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 41,
+          "mean_p": 0.8710808221905537,
+          "observed": 0.9087947882736158
+        }
+      ],
+      "brier_delta_vs_market": -0.0009491949734728301,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.005059169655838818,
+        0.0025262815694044186
+      ],
+      "calendar_weeks": 46
+    },
+    "walkforward_market": {
+      "events": 26,
+      "rows": 95,
+      "brier": 0.1452697435897436,
+      "log_loss": 0.4608848079600821,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 22,
+          "mean_p": 0.08007712082262212,
+          "observed": 0.06169665809768638
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 21,
+          "mean_p": 0.28336795252225516,
+          "observed": 0.19584569732937682
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 20,
+          "mean_p": 0.515267857142857,
+          "observed": 0.425595238095238
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 16,
+          "mean_p": 0.6840528634361231,
+          "observed": 0.6123348017621143
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 16,
+          "mean_p": 0.8648154981549817,
+          "observed": 0.92619926199262
+        }
+      ]
+    },
+    "walkforward_model": {
+      "events": 26,
+      "rows": 95,
+      "brier": 0.1459653989981423,
+      "log_loss": 0.46248409282691294,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 22,
+          "mean_p": 0.08029754687555589,
+          "observed": 0.06169665809768638
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 21,
+          "mean_p": 0.28559933930678333,
+          "observed": 0.19584569732937682
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 20,
+          "mean_p": 0.5170759262381499,
+          "observed": 0.425595238095238
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 16,
+          "mean_p": 0.6837434712814727,
+          "observed": 0.6123348017621143
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 16,
+          "mean_p": 0.8646443554706952,
+          "observed": 0.92619926199262
+        }
+      ],
+      "brier_delta_vs_market": 0.0006956554083986883,
+      "approx_calendar_week_bootstrap_interval": [
+        0.0,
+        0.0019370322053396207
+      ],
+      "calendar_weeks": 26
+    },
+    "walkforward_mean_model_share": 0.007680614893610446,
+    "quote_scenario_domain_model": {
+      "events_with_two_sided_interior_quotes": 46,
+      "signals": 41,
+      "pnl_usd": -5.72,
+      "mean_pnl_usd": -0.13951219512195123
+    },
+    "quote_scenario_fixed_25_percent": {
+      "events_with_two_sided_interior_quotes": 46,
+      "signals": 6,
+      "pnl_usd": -0.75,
+      "mean_pnl_usd": -0.12500000000000003
+    },
+    "quote_scenario_quality_blend": {
+      "events_with_two_sided_interior_quotes": 46,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    },
+    "quote_scenario_walkforward": {
+      "events_with_two_sided_interior_quotes": 26,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    }
+  },
+  {
+    "venue": "kalshi",
+    "family": "musk_weekly_posts",
+    "horizon": "72h to window end",
+    "snapshot_first": "2025-03-18T16:00:00+00:00",
+    "snapshot_last": "2025-04-15T16:00:00+00:00",
+    "total_events": 5,
+    "total_rows": 63,
+    "market": {
+      "events": 5,
+      "rows": 20,
+      "brier": 0.19009291666666667,
+      "log_loss": 0.5662001896889975,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 12,
+          "mean_p": 0.07279411764705883,
+          "observed": 0.2352941176470588
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 3,
+          "mean_p": 0.33,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 2,
+          "mean_p": 0.425,
+          "observed": 0.5
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 2,
+          "mean_p": 0.68,
+          "observed": 0.3333333333333333
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 1,
+          "mean_p": 0.86,
+          "observed": 1.0
+        }
+      ]
+    },
+    "market_same_as_fundamental_baseline": {
+      "events": 5,
+      "rows": 20,
+      "brier": 0.19009291666666667,
+      "log_loss": 0.5662001896889975,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 12,
+          "mean_p": 0.07279411764705883,
+          "observed": 0.2352941176470588
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 3,
+          "mean_p": 0.33,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 2,
+          "mean_p": 0.425,
+          "observed": 0.5
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 2,
+          "mean_p": 0.68,
+          "observed": 0.3333333333333333
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 1,
+          "mean_p": 0.86,
+          "observed": 1.0
+        }
+      ]
+    },
+    "fundamental_baseline_on_matched": {
+      "events": 5,
+      "rows": 20,
+      "brier": 0.28587188774464034,
+      "log_loss": 0.9754695640498224,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 20,
+          "mean_p": 0.07317689516193528,
+          "observed": 0.31666666666666665
+        }
+      ],
+      "brier_delta_vs_market": 0.09577897107797367,
+      "approx_calendar_week_bootstrap_interval": null,
+      "calendar_weeks": 5
+    },
+    "domain_model_all": {
+      "events": 5,
+      "rows": 63,
+      "brier": 0.06961751602581531,
+      "log_loss": 0.25596699205439155,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 63,
+          "mean_p": 0.0797202797202797,
+          "observed": 0.07972027972027972
+        }
+      ]
+    },
+    "domain_model_on_matched": {
+      "events": 5,
+      "rows": 20,
+      "brier": 0.25342765144459883,
+      "log_loss": 0.7763438747897408,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 20,
+          "mean_p": 0.11009187423022344,
+          "observed": 0.31666666666666665
+        }
+      ],
+      "brier_delta_vs_market": 0.06333473477793218,
+      "approx_calendar_week_bootstrap_interval": null,
+      "calendar_weeks": 5
+    },
+    "fixed_25_percent_on_matched": {
+      "events": 5,
+      "rows": 20,
+      "brier": 0.18663292491717587,
+      "log_loss": 0.5661300459258948,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 12,
+          "mean_p": 0.0761596872719301,
+          "observed": 0.2352941176470588
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 5,
+          "mean_p": 0.29994694684169937,
+          "observed": 0.18181818181818182
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 2,
+          "mean_p": 0.5484446895130604,
+          "observed": 0.3333333333333333
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.6917133542219154,
+          "observed": 1.0
+        }
+      ],
+      "brier_delta_vs_market": -0.003459991749490819,
+      "approx_calendar_week_bootstrap_interval": null,
+      "calendar_weeks": 5
+    },
+    "market_same_as_quality_blend": {
+      "events": 5,
+      "rows": 20,
+      "brier": 0.19009291666666667,
+      "log_loss": 0.5662001896889975,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 12,
+          "mean_p": 0.07279411764705883,
+          "observed": 0.2352941176470588
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 3,
+          "mean_p": 0.33,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 2,
+          "mean_p": 0.425,
+          "observed": 0.5
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 2,
+          "mean_p": 0.68,
+          "observed": 0.3333333333333333
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 1,
+          "mean_p": 0.86,
+          "observed": 1.0
+        }
+      ]
+    },
+    "quality_blend_on_matched": {
+      "events": 5,
+      "rows": 20,
+      "brier": 0.18540599229214907,
+      "log_loss": 0.5575987987962481,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 12,
+          "mean_p": 0.07442369857671109,
+          "observed": 0.2352941176470588
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 5,
+          "mean_p": 0.32852947139640404,
+          "observed": 0.18181818181818182
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 1,
+          "mean_p": 0.5313823932602963,
+          "observed": 1.0
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 2,
+          "mean_p": 0.6884247698500865,
+          "observed": 0.5
+        }
+      ],
+      "brier_delta_vs_market": -0.004686924374517603,
+      "approx_calendar_week_bootstrap_interval": null,
+      "calendar_weeks": 5
+    },
+    "walkforward_market": null,
+    "walkforward_model": null,
+    "walkforward_mean_model_share": null,
+    "quote_scenario_domain_model": {
+      "events_with_two_sided_interior_quotes": 5,
+      "signals": 5,
+      "pnl_usd": -0.24,
+      "mean_pnl_usd": -0.048000000000000015
+    },
+    "quote_scenario_fixed_25_percent": {
+      "events_with_two_sided_interior_quotes": 5,
+      "signals": 5,
+      "pnl_usd": -0.24,
+      "mean_pnl_usd": -0.048000000000000015
+    },
+    "quote_scenario_quality_blend": {
+      "events_with_two_sided_interior_quotes": 5,
+      "signals": 2,
+      "pnl_usd": 0.46,
+      "mean_pnl_usd": 0.22999999999999998
+    },
+    "quote_scenario_walkforward": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    }
+  },
+  {
+    "venue": "kalshi",
+    "family": "nyc_central_park_daily_high",
+    "horizon": "12:00 UTC on target day",
+    "snapshot_first": "2026-04-01T12:00:00+00:00",
+    "snapshot_last": "2026-08-11T12:00:00+00:00",
+    "total_events": 41,
+    "total_rows": 183,
+    "market": {
+      "events": 41,
+      "rows": 183,
+      "brier": 0.1394762906504065,
+      "log_loss": 0.4185861635919033,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 99,
+          "mean_p": 0.07179922779922779,
+          "observed": 0.057142857142857176
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 40,
+          "mean_p": 0.2995681381957773,
+          "observed": 0.3896353166986564
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 37,
+          "mean_p": 0.49730097087378644,
+          "observed": 0.37475728155339816
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 5,
+          "mean_p": 0.669620253164557,
+          "observed": 0.810126582278481
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 2,
+          "mean_p": 0.905,
+          "observed": 1.0
+        }
+      ]
+    },
+    "market_same_as_fundamental_baseline": {
+      "events": 41,
+      "rows": 183,
+      "brier": 0.1394762906504065,
+      "log_loss": 0.4185861635919033,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 99,
+          "mean_p": 0.07179922779922779,
+          "observed": 0.057142857142857176
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 40,
+          "mean_p": 0.2995681381957773,
+          "observed": 0.3896353166986564
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 37,
+          "mean_p": 0.49730097087378644,
+          "observed": 0.37475728155339816
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 5,
+          "mean_p": 0.669620253164557,
+          "observed": 0.810126582278481
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 2,
+          "mean_p": 0.905,
+          "observed": 1.0
+        }
+      ]
+    },
+    "fundamental_baseline_on_matched": {
+      "events": 41,
+      "rows": 183,
+      "brier": 0.1687025184364016,
+      "log_loss": 0.5710366127815864,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 95,
+          "mean_p": 0.09801281511302812,
+          "observed": 0.13050440352281834
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 78,
+          "mean_p": 0.2584957135182105,
+          "observed": 0.3076181292189008
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 5,
+          "mean_p": 0.5154099407134941,
+          "observed": 0.43243243243243246
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 4,
+          "mean_p": 0.7288677272503293,
+          "observed": 0.8235294117647058
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 1,
+          "mean_p": 0.8003008976250527,
+          "observed": 0.0
+        }
+      ],
+      "brier_delta_vs_market": 0.02922622778599511,
+      "approx_calendar_week_bootstrap_interval": [
+        0.0036575286888067796,
+        0.056641257518641734
+      ],
+      "calendar_weeks": 20
+    },
+    "domain_model_all": {
+      "events": 41,
+      "rows": 183,
+      "brier": 0.1622677113288928,
+      "log_loss": 0.5378234869891442,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 100,
+          "mean_p": 0.09702624435230567,
+          "observed": 0.131975867269985
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 67,
+          "mean_p": 0.2615047075933657,
+          "observed": 0.2845622119815669
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 6,
+          "mean_p": 0.5184899126834872,
+          "observed": 0.6701030927835052
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 9,
+          "mean_p": 0.6925364796839302,
+          "observed": 0.4820143884892087
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 1,
+          "mean_p": 0.9486739752074242,
+          "observed": 1.0
+        }
+      ]
+    },
+    "domain_model_on_matched": {
+      "events": 41,
+      "rows": 183,
+      "brier": 0.1622677113288928,
+      "log_loss": 0.5378234869891442,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 100,
+          "mean_p": 0.09702624435230567,
+          "observed": 0.131975867269985
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 67,
+          "mean_p": 0.2615047075933657,
+          "observed": 0.2845622119815669
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 6,
+          "mean_p": 0.5184899126834872,
+          "observed": 0.6701030927835052
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 9,
+          "mean_p": 0.6925364796839302,
+          "observed": 0.4820143884892087
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 1,
+          "mean_p": 0.9486739752074242,
+          "observed": 1.0
+        }
+      ],
+      "brier_delta_vs_market": 0.022791420678486298,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.0069457637755636304,
+        0.05238453375271311
+      ],
+      "calendar_weeks": 20
+    },
+    "fixed_25_percent_on_matched": {
+      "events": 41,
+      "rows": 183,
+      "brier": 0.13689816064736884,
+      "log_loss": 0.4223206582856329,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 94,
+          "mean_p": 0.0833857110580045,
+          "observed": 0.036704730831973925
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 58,
+          "mean_p": 0.3027654611387223,
+          "observed": 0.3689839572192514
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 27,
+          "mean_p": 0.46693541526525534,
+          "observed": 0.43686868686868685
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 3,
+          "mean_p": 0.7269603911370321,
+          "observed": 1.0
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 1,
+          "mean_p": 0.9309184938018561,
+          "observed": 1.0
+        }
+      ],
+      "brier_delta_vs_market": -0.002578130003037652,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.009825516203294358,
+        0.004553909305877347
+      ],
+      "calendar_weeks": 20
+    },
+    "market_same_as_quality_blend": {
+      "events": 41,
+      "rows": 183,
+      "brier": 0.1394762906504065,
+      "log_loss": 0.4185861635919033,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 99,
+          "mean_p": 0.07179922779922779,
+          "observed": 0.057142857142857176
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 40,
+          "mean_p": 0.2995681381957773,
+          "observed": 0.3896353166986564
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 37,
+          "mean_p": 0.49730097087378644,
+          "observed": 0.37475728155339816
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 5,
+          "mean_p": 0.669620253164557,
+          "observed": 0.810126582278481
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 2,
+          "mean_p": 0.905,
+          "observed": 1.0
+        }
+      ]
+    },
+    "quality_blend_on_matched": {
+      "events": 41,
+      "rows": 183,
+      "brier": 0.13779971805196756,
+      "log_loss": 0.41782275729903523,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 97,
+          "mean_p": 0.07629698746108171,
+          "observed": 0.04084838963079343
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 49,
+          "mean_p": 0.3048426604452336,
+          "observed": 0.4551282051282053
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 32,
+          "mean_p": 0.490845647376301,
+          "observed": 0.34497816593886466
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 3,
+          "mean_p": 0.6788465790896283,
+          "observed": 0.7272727272727273
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 2,
+          "mean_p": 0.8958214878482315,
+          "observed": 1.0
+        }
+      ],
+      "brier_delta_vs_market": -0.001676572598438941,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.004582578543514253,
+        0.0011779416418705212
+      ],
+      "calendar_weeks": 20
+    },
+    "walkforward_market": {
+      "events": 41,
+      "rows": 183,
+      "brier": 0.1394762906504065,
+      "log_loss": 0.4185861635919033,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 99,
+          "mean_p": 0.07179922779922779,
+          "observed": 0.057142857142857176
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 40,
+          "mean_p": 0.2995681381957773,
+          "observed": 0.3896353166986564
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 37,
+          "mean_p": 0.49730097087378644,
+          "observed": 0.37475728155339816
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 5,
+          "mean_p": 0.669620253164557,
+          "observed": 0.810126582278481
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 2,
+          "mean_p": 0.905,
+          "observed": 1.0
+        }
+      ]
+    },
+    "walkforward_model": {
+      "events": 41,
+      "rows": 183,
+      "brier": 0.1394466693773456,
+      "log_loss": 0.41873502691435066,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 99,
+          "mean_p": 0.07213747822559434,
+          "observed": 0.057142857142857176
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 40,
+          "mean_p": 0.299812434337773,
+          "observed": 0.3896353166986564
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 37,
+          "mean_p": 0.49685634187086075,
+          "observed": 0.37475728155339816
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 5,
+          "mean_p": 0.6682060267668148,
+          "observed": 0.810126582278481
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 2,
+          "mean_p": 0.8972464369125807,
+          "observed": 1.0
+        }
+      ],
+      "brier_delta_vs_market": -2.9621273060913083e-05,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.00024990582328988817,
+        0.00018753138058240335
+      ],
+      "calendar_weeks": 20
+    },
+    "walkforward_mean_model_share": 0.0034164635461919517,
+    "quote_scenario_domain_model": {
+      "events_with_two_sided_interior_quotes": 41,
+      "signals": 40,
+      "pnl_usd": 1.7,
+      "mean_pnl_usd": 0.04249999999999999
+    },
+    "quote_scenario_fixed_25_percent": {
+      "events_with_two_sided_interior_quotes": 41,
+      "signals": 31,
+      "pnl_usd": 1.66,
+      "mean_pnl_usd": 0.05354838709677418
+    },
+    "quote_scenario_quality_blend": {
+      "events_with_two_sided_interior_quotes": 41,
+      "signals": 3,
+      "pnl_usd": 0.26,
+      "mean_pnl_usd": 0.08666666666666666
+    },
+    "quote_scenario_walkforward": {
+      "events_with_two_sided_interior_quotes": 41,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    }
+  },
+  {
+    "venue": "polymarket",
+    "family": "musk_weekly_posts",
+    "horizon": "24h to window end",
+    "snapshot_first": "2026-09-10T16:00:00+00:00",
+    "snapshot_last": "2026-12-03T17:00:00+00:00",
+    "total_events": 13,
+    "total_rows": 362,
+    "market": {
+      "events": 13,
+      "rows": 223,
+      "brier": 0.04479601887210012,
+      "log_loss": 0.13814900780150854,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 197,
+          "mean_p": 0.01560282306719128,
+          "observed": 0.025800949218978585
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 14,
+          "mean_p": 0.3047981313637317,
+          "observed": 0.2990400521913372
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 11,
+          "mean_p": 0.4655220428308517,
+          "observed": 0.33863142044503936
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.615,
+          "observed": 0.0
+        }
+      ]
+    },
+    "market_same_as_fundamental_baseline": {
+      "events": 13,
+      "rows": 223,
+      "brier": 0.04479601887210012,
+      "log_loss": 0.13814900780150854,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 197,
+          "mean_p": 0.01560282306719128,
+          "observed": 0.025800949218978585
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 14,
+          "mean_p": 0.3047981313637317,
+          "observed": 0.2990400521913372
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 11,
+          "mean_p": 0.4655220428308517,
+          "observed": 0.33863142044503936
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.615,
+          "observed": 0.0
+        }
+      ]
+    },
+    "fundamental_baseline_on_matched": {
+      "events": 13,
+      "rows": 223,
+      "brier": 0.05717223481931181,
+      "log_loss": 0.29241679964819406,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 204,
+          "mean_p": 0.005791068842978406,
+          "observed": 0.03707508429550758
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 5,
+          "mean_p": 0.33446556156091084,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 3,
+          "mean_p": 0.5376945700562343,
+          "observed": 0.30434782608695654
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 4,
+          "mean_p": 0.6838448131814069,
+          "observed": 0.46545454545454545
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 7,
+          "mean_p": 0.8429391884605567,
+          "observed": 0.41171491450821057
+        }
+      ],
+      "brier_delta_vs_market": 0.012376215947211685,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.005787718576824453,
+        0.029952248370945327
+      ],
+      "calendar_weeks": 13
+    },
+    "domain_model_all": {
+      "events": 13,
+      "rows": 362,
+      "brier": 0.028913919974089482,
+      "log_loss": 0.12359739418897045,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 340,
+          "mean_p": 0.015518284850106456,
+          "observed": 0.012169534200587528
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 17,
+          "mean_p": 0.25065984409918624,
+          "observed": 0.4148471615720524
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 5,
+          "mean_p": 0.6885166680757225,
+          "observed": 0.4
+        }
+      ]
+    },
+    "domain_model_on_matched": {
+      "events": 13,
+      "rows": 223,
+      "brier": 0.047607652644908585,
+      "log_loss": 0.19577406734258038,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 201,
+          "mean_p": 0.028320246465163155,
+          "observed": 0.02172121303040618
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 17,
+          "mean_p": 0.24728300784622473,
+          "observed": 0.3957783907767236
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 5,
+          "mean_p": 0.6891729336713169,
+          "observed": 0.40860215053763443
+        }
+      ],
+      "brier_delta_vs_market": 0.0028116337728084644,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.006368870379123634,
+        0.013112634020562468
+      ],
+      "calendar_weeks": 13
+    },
+    "fixed_25_percent_on_matched": {
+      "events": 13,
+      "rows": 223,
+      "brier": 0.04411934431825338,
+      "log_loss": 0.1380140050941768,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 199,
+          "mean_p": 0.02081676613692141,
+          "observed": 0.025558900021008617
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 16,
+          "mean_p": 0.3081777105721135,
+          "observed": 0.25842662693298973
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 6,
+          "mean_p": 0.4532412260097552,
+          "observed": 0.4875816993464053
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 2,
+          "mean_p": 0.6401765697555176,
+          "observed": 0.5
+        }
+      ],
+      "brier_delta_vs_market": -0.0006766745538467441,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.0026449513229465835,
+        0.0013913384844217458
+      ],
+      "calendar_weeks": 13
+    },
+    "market_same_as_quality_blend": {
+      "events": 13,
+      "rows": 223,
+      "brier": 0.04479601887210012,
+      "log_loss": 0.13814900780150854,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 197,
+          "mean_p": 0.01560282306719128,
+          "observed": 0.025800949218978585
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 14,
+          "mean_p": 0.3047981313637317,
+          "observed": 0.2990400521913372
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 11,
+          "mean_p": 0.4655220428308517,
+          "observed": 0.33863142044503936
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.615,
+          "observed": 0.0
+        }
+      ]
+    },
+    "quality_blend_on_matched": {
+      "events": 13,
+      "rows": 223,
+      "brier": 0.0445479004020192,
+      "log_loss": 0.1378494674411434,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 197,
+          "mean_p": 0.016490796570106162,
+          "observed": 0.025800949218978585
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 15,
+          "mean_p": 0.3037754503254553,
+          "observed": 0.28245559981513685
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 10,
+          "mean_p": 0.4633078741093616,
+          "observed": 0.3698154577014434
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.6230149357318454,
+          "observed": 0.0
+        }
+      ],
+      "brier_delta_vs_market": -0.00024811847008092153,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.0007138617877168929,
+        0.00025416020437406196
+      ],
+      "calendar_weeks": 13
+    },
+    "walkforward_market": {
+      "events": 13,
+      "rows": 223,
+      "brier": 0.04479601887210012,
+      "log_loss": 0.13814900780150854,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 197,
+          "mean_p": 0.01560282306719128,
+          "observed": 0.025800949218978585
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 14,
+          "mean_p": 0.3047981313637317,
+          "observed": 0.2990400521913372
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 11,
+          "mean_p": 0.4655220428308517,
+          "observed": 0.33863142044503936
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.615,
+          "observed": 0.0
+        }
+      ]
+    },
+    "walkforward_model": {
+      "events": 13,
+      "rows": 223,
+      "brier": 0.044582097697068584,
+      "log_loss": 0.1379493401458519,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 197,
+          "mean_p": 0.016497579028250317,
+          "observed": 0.025800949218978585
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 15,
+          "mean_p": 0.3038091171961755,
+          "observed": 0.28245559981513685
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 10,
+          "mean_p": 0.4631195801532002,
+          "observed": 0.3698154577014434
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 1,
+          "mean_p": 0.6232843591351939,
+          "observed": 0.0
+        }
+      ],
+      "brier_delta_vs_market": -0.0002139211750315365,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.0006964506335244995,
+        0.0002875633998278498
+      ],
+      "calendar_weeks": 13
+    },
+    "walkforward_mean_model_share": 0.059496434628514325,
+    "quote_scenario_domain_model": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    },
+    "quote_scenario_fixed_25_percent": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    },
+    "quote_scenario_quality_blend": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    },
+    "quote_scenario_walkforward": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    }
+  },
+  {
+    "venue": "polymarket",
+    "family": "musk_weekly_posts",
+    "horizon": "6h to window end",
+    "snapshot_first": "2026-09-11T10:00:00+00:00",
+    "snapshot_last": "2026-12-04T11:00:00+00:00",
+    "total_events": 13,
+    "total_rows": 362,
+    "market": {
+      "events": 13,
+      "rows": 195,
+      "brier": 0.02852254352028261,
+      "log_loss": 0.09795121015877928,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 175,
+          "mean_p": 0.006166114532721739,
+          "observed": 0.011716647131172354
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 6,
+          "mean_p": 0.2995226173390741,
+          "observed": 0.18178918832722057
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 2,
+          "mean_p": 0.48024999999999995,
+          "observed": 0.5
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 6,
+          "mean_p": 0.6677767501195981,
+          "observed": 0.6364216233455589
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 6,
+          "mean_p": 0.8782370624048708,
+          "observed": 0.8579401319127347
+        }
+      ]
+    },
+    "market_same_as_fundamental_baseline": {
+      "events": 13,
+      "rows": 195,
+      "brier": 0.02852254352028261,
+      "log_loss": 0.09795121015877928,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 175,
+          "mean_p": 0.006166114532721739,
+          "observed": 0.011716647131172354
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 6,
+          "mean_p": 0.2995226173390741,
+          "observed": 0.18178918832722057
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 2,
+          "mean_p": 0.48024999999999995,
+          "observed": 0.5
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 6,
+          "mean_p": 0.6677767501195981,
+          "observed": 0.6364216233455589
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 6,
+          "mean_p": 0.8782370624048708,
+          "observed": 0.8579401319127347
+        }
+      ]
+    },
+    "fundamental_baseline_on_matched": {
+      "events": 13,
+      "rows": 195,
+      "brier": 0.04308655003363179,
+      "log_loss": 0.25779952227396563,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 178,
+          "mean_p": 0.002906426492427992,
+          "observed": 0.024563334332196755
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 2,
+          "mean_p": 0.32433745312498063,
+          "observed": 0.0
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 4,
+          "mean_p": 0.4999991540508324,
+          "observed": 0.203125
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 2,
+          "mean_p": 0.675662318828102,
+          "observed": 1.0
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 9,
+          "mean_p": 0.944547266596204,
+          "observed": 0.6558307398592985
+        }
+      ],
+      "brier_delta_vs_market": 0.014564006513349189,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.0008865153588892072,
+        0.03419714769961643
+      ],
+      "calendar_weeks": 13
+    },
+    "domain_model_all": {
+      "events": 13,
+      "rows": 362,
+      "brier": 0.014671713299115825,
+      "log_loss": 0.06145218514885283,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 341,
+          "mean_p": 0.002521099002701192,
+          "observed": 0.0027225130890052435
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 7,
+          "mean_p": 0.271464975422252,
+          "observed": 0.30303030303030304
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 5,
+          "mean_p": 0.5240050195358125,
+          "observed": 0.5942028985507246
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 5,
+          "mean_p": 0.7388317483249297,
+          "observed": 0.7826086956521738
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 4,
+          "mean_p": 0.9819134950501328,
+          "observed": 0.7758620689655172
+        }
+      ]
+    },
+    "domain_model_on_matched": {
+      "events": 13,
+      "rows": 195,
+      "brier": 0.028432486759628058,
+      "log_loss": 0.12477104066880608,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 174,
+          "mean_p": 0.004415006063402064,
+          "observed": 0.0066472026084153585
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 7,
+          "mean_p": 0.27342483670147016,
+          "observed": 0.3108564404405531
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 5,
+          "mean_p": 0.5170529264862456,
+          "observed": 0.5461181154611812
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 5,
+          "mean_p": 0.740564184431933,
+          "observed": 0.8049460118425634
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 4,
+          "mean_p": 0.984372786479701,
+          "observed": 0.7805547089302042
+        }
+      ],
+      "brier_delta_vs_market": -9.005676065455302e-05,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.007989299581427578,
+        0.008692187358384434
+      ],
+      "calendar_weeks": 13
+    },
+    "fixed_25_percent_on_matched": {
+      "events": 13,
+      "rows": 195,
+      "brier": 0.0277466132518331,
+      "log_loss": 0.09495031169263468,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 176,
+          "mean_p": 0.008621172586188379,
+          "observed": 0.011605348443275102
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 5,
+          "mean_p": 0.2897689031374744,
+          "observed": 0.24652202119224392
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 4,
+          "mean_p": 0.5323397192858156,
+          "observed": 0.46268656716417916
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 5,
+          "mean_p": 0.7455749651489177,
+          "observed": 0.7875606747655093
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 5,
+          "mean_p": 0.8860503630537684,
+          "observed": 0.8283261802575107
+        }
+      ],
+      "brier_delta_vs_market": -0.0007759302684495102,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.0029405755943002257,
+        0.0014029611530554892
+      ],
+      "calendar_weeks": 13
+    },
+    "market_same_as_quality_blend": {
+      "events": 13,
+      "rows": 195,
+      "brier": 0.02852254352028261,
+      "log_loss": 0.09795121015877928,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 175,
+          "mean_p": 0.006166114532721739,
+          "observed": 0.011716647131172354
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 6,
+          "mean_p": 0.2995226173390741,
+          "observed": 0.18178918832722057
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 2,
+          "mean_p": 0.48024999999999995,
+          "observed": 0.5
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 6,
+          "mean_p": 0.6677767501195981,
+          "observed": 0.6364216233455589
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 6,
+          "mean_p": 0.8782370624048708,
+          "observed": 0.8579401319127347
+        }
+      ]
+    },
+    "quality_blend_on_matched": {
+      "events": 13,
+      "rows": 195,
+      "brier": 0.02829294710341143,
+      "log_loss": 0.0968851642991046,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 175,
+          "mean_p": 0.006323314644643939,
+          "observed": 0.011716647131172354
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 6,
+          "mean_p": 0.29147169120718647,
+          "observed": 0.18178918832722057
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 3,
+          "mean_p": 0.5193113468179079,
+          "observed": 0.3333333333333333
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 6,
+          "mean_p": 0.7084430967382417,
+          "observed": 0.815819235118979
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 5,
+          "mean_p": 0.8922476985166606,
+          "observed": 0.8283261802575107
+        }
+      ],
+      "brier_delta_vs_market": -0.0002295964168711786,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.0007631191622743098,
+        0.00029118650656028523
+      ],
+      "calendar_weeks": 13
+    },
+    "walkforward_market": {
+      "events": 13,
+      "rows": 195,
+      "brier": 0.02852254352028261,
+      "log_loss": 0.09795121015877928,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 175,
+          "mean_p": 0.006166114532721739,
+          "observed": 0.011716647131172354
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 6,
+          "mean_p": 0.2995226173390741,
+          "observed": 0.18178918832722057
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 2,
+          "mean_p": 0.48024999999999995,
+          "observed": 0.5
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 6,
+          "mean_p": 0.6677767501195981,
+          "observed": 0.6364216233455589
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 6,
+          "mean_p": 0.8782370624048708,
+          "observed": 0.8579401319127347
+        }
+      ]
+    },
+    "walkforward_model": {
+      "events": 13,
+      "rows": 195,
+      "brier": 0.028363618513595586,
+      "log_loss": 0.09741871557986828,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 175,
+          "mean_p": 0.006309932832489375,
+          "observed": 0.011716647131172354
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 6,
+          "mean_p": 0.2899920472248274,
+          "observed": 0.18178918832722057
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 3,
+          "mean_p": 0.5190691146491349,
+          "observed": 0.3333333333333333
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 6,
+          "mean_p": 0.7102629113240562,
+          "observed": 0.815819235118979
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "rows": 5,
+          "mean_p": 0.8925321575469413,
+          "observed": 0.8283261802575107
+        }
+      ],
+      "brier_delta_vs_market": -0.00015892500668702122,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.000716264487392619,
+        0.0004289770512770886
+      ],
+      "calendar_weeks": 13
+    },
+    "walkforward_mean_model_share": 0.06678659800080253,
+    "quote_scenario_domain_model": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    },
+    "quote_scenario_fixed_25_percent": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    },
+    "quote_scenario_quality_blend": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    },
+    "quote_scenario_walkforward": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    }
+  },
+  {
+    "venue": "polymarket",
+    "family": "musk_weekly_posts",
+    "horizon": "72h to window end",
+    "snapshot_first": "2026-09-08T16:00:00+00:00",
+    "snapshot_last": "2026-12-01T17:00:00+00:00",
+    "total_events": 13,
+    "total_rows": 362,
+    "market": {
+      "events": 13,
+      "rows": 272,
+      "brier": 0.04213587620400195,
+      "log_loss": 0.15903609191011875,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 249,
+          "mean_p": 0.031301294115270675,
+          "observed": 0.03248046567483612
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 23,
+          "mean_p": 0.25110740103970475,
+          "observed": 0.21855103257351624
+        }
+      ]
+    },
+    "market_same_as_fundamental_baseline": {
+      "events": 13,
+      "rows": 272,
+      "brier": 0.04213587620400195,
+      "log_loss": 0.15903609191011875,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 249,
+          "mean_p": 0.031301294115270675,
+          "observed": 0.03248046567483612
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 23,
+          "mean_p": 0.25110740103970475,
+          "observed": 0.21855103257351624
+        }
+      ]
+    },
+    "fundamental_baseline_on_matched": {
+      "events": 13,
+      "rows": 272,
+      "brier": 0.05591086380059434,
+      "log_loss": 0.29368382808644256,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 250,
+          "mean_p": 0.008386062866439949,
+          "observed": 0.03964676900683987
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 5,
+          "mean_p": 0.3237653217614666,
+          "observed": 0.20335168588996502
+        },
+        {
+          "range": [
+            0.4,
+            0.6
+          ],
+          "rows": 11,
+          "mean_p": 0.4738023197876589,
+          "observed": 0.19225940782020273
+        },
+        {
+          "range": [
+            0.6,
+            0.8
+          ],
+          "rows": 6,
+          "mean_p": 0.6806552935103133,
+          "observed": 0.0
+        }
+      ],
+      "brier_delta_vs_market": 0.013774987596592392,
+      "approx_calendar_week_bootstrap_interval": [
+        0.003960707117730375,
+        0.02174667563671497
+      ],
+      "calendar_weeks": 13
+    },
+    "domain_model_all": {
+      "events": 13,
+      "rows": 362,
+      "brier": 0.03133048453058514,
+      "log_loss": 0.12310099880251478,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 349,
+          "mean_p": 0.028072392831580188,
+          "observed": 0.028307692307692384
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 13,
+          "mean_p": 0.23665171767203563,
+          "observed": 0.23076923076923084
+        }
+      ]
+    },
+    "domain_model_on_matched": {
+      "events": 13,
+      "rows": 272,
+      "brier": 0.041626728441850766,
+      "log_loss": 0.16244523986857104,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 259,
+          "mean_p": 0.0386279006086273,
+          "observed": 0.03883843869881988
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 13,
+          "mean_p": 0.2363731982341756,
+          "observed": 0.23213624583487596
+        }
+      ],
+      "brier_delta_vs_market": -0.0005091477621511857,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.0019256907738178836,
+        0.0009690166464771722
+      ],
+      "calendar_weeks": 13
+    },
+    "fixed_25_percent_on_matched": {
+      "events": 13,
+      "rows": 272,
+      "brier": 0.04183782078731183,
+      "log_loss": 0.15956272678742112,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 254,
+          "mean_p": 0.03507501106988139,
+          "observed": 0.03920807431242365
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 18,
+          "mean_p": 0.24879309651938525,
+          "observed": 0.1719409270549803
+        }
+      ],
+      "brier_delta_vs_market": -0.0002980554166901151,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.0006949540204800572,
+        0.00010922077506306927
+      ],
+      "calendar_weeks": 13
+    },
+    "market_same_as_quality_blend": {
+      "events": 13,
+      "rows": 272,
+      "brier": 0.04213587620400195,
+      "log_loss": 0.15903609191011875,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 249,
+          "mean_p": 0.031301294115270675,
+          "observed": 0.03248046567483612
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 23,
+          "mean_p": 0.25110740103970475,
+          "observed": 0.21855103257351624
+        }
+      ]
+    },
+    "quality_blend_on_matched": {
+      "events": 13,
+      "rows": 272,
+      "brier": 0.042056254268472405,
+      "log_loss": 0.1591449382363684,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 250,
+          "mean_p": 0.03208636606879269,
+          "observed": 0.035997705004825714
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 22,
+          "mean_p": 0.25005208365367404,
+          "observed": 0.185882794447376
+        }
+      ],
+      "brier_delta_vs_market": -7.96219355295459e-05,
+      "approx_calendar_week_bootstrap_interval": [
+        -0.0001764679634261484,
+        1.8472890735305757e-05
+      ],
+      "calendar_weeks": 13
+    },
+    "walkforward_market": {
+      "events": 13,
+      "rows": 272,
+      "brier": 0.04213587620400195,
+      "log_loss": 0.15903609191011875,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 249,
+          "mean_p": 0.031301294115270675,
+          "observed": 0.03248046567483612
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 23,
+          "mean_p": 0.25110740103970475,
+          "observed": 0.21855103257351624
+        }
+      ]
+    },
+    "walkforward_model": {
+      "events": 13,
+      "rows": 272,
+      "brier": 0.0420975894426986,
+      "log_loss": 0.1590950933739817,
+      "calibration": [
+        {
+          "range": [
+            0.0,
+            0.2
+          ],
+          "rows": 250,
+          "mean_p": 0.03199816825805845,
+          "observed": 0.035997705004825714
+        },
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "rows": 22,
+          "mean_p": 0.2516713441419462,
+          "observed": 0.185882794447376
+        }
+      ],
+      "brier_delta_vs_market": -3.8286761303350885e-05,
+      "approx_calendar_week_bootstrap_interval": [
+        -8.840881351532674e-05,
+        1.1439361667788759e-05
+      ],
+      "calendar_weeks": 13
+    },
+    "walkforward_mean_model_share": 0.029997460717665944,
+    "quote_scenario_domain_model": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    },
+    "quote_scenario_fixed_25_percent": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    },
+    "quote_scenario_quality_blend": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    },
+    "quote_scenario_walkforward": {
+      "events_with_two_sided_interior_quotes": 0,
+      "signals": 0,
+      "pnl_usd": null,
+      "mean_pnl_usd": null
+    }
+  }
+]

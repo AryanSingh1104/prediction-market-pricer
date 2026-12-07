@@ -1,0 +1,377 @@
+{
+  "target": "YES exit price minus YES entry price, with decision cutoffs 24 hours apart at 48/24 hours before expiry",
+  "sources": {
+    "market_price_history": "https://docs.polymarket.com/api-reference/markets/get-batch-prices-history",
+    "post_data": "https://xtracker.polymarket.com/docs"
+  },
+  "holdout_from_event_start": "2026-09-04",
+  "max_mark_age_seconds": 900,
+  "interior_entry_range": [
+    0.02,
+    0.98
+  ],
+  "ridge": 0.05,
+  "coverage": {
+    "friday_development": {
+      "listed_buckets": 596,
+      "open_at_entry": 447,
+      "with_entry_mark": 447,
+      "closed_before_exit": 39,
+      "matched": 408,
+      "interior_with_entry_mark": 120,
+      "matched_interior": 111,
+      "interior_closed_before_exit": 9,
+      "total_events": 22
+    },
+    "tuesday_development": {
+      "listed_buckets": 566,
+      "open_at_entry": 419,
+      "with_entry_mark": 419,
+      "closed_before_exit": 27,
+      "interior_with_entry_mark": 111,
+      "interior_closed_before_exit": 6,
+      "matched": 371,
+      "matched_interior": 99,
+      "missing_exit_mark_open": 21,
+      "interior_missing_exit_mark_open": 6,
+      "total_events": 21
+    },
+    "friday_holdout": {
+      "listed_buckets": 362,
+      "open_at_entry": 249,
+      "with_entry_mark": 249,
+      "closed_before_exit": 26,
+      "interior_with_entry_mark": 79,
+      "matched": 223,
+      "matched_interior": 75,
+      "interior_closed_before_exit": 4,
+      "total_events": 13
+    },
+    "tuesday_holdout": {
+      "listed_buckets": 306,
+      "open_at_entry": 196,
+      "with_entry_mark": 196,
+      "closed_before_exit": 20,
+      "interior_with_entry_mark": 67,
+      "interior_closed_before_exit": 2,
+      "matched": 176,
+      "matched_interior": 65,
+      "total_events": 11
+    }
+  },
+  "transfer_fetch_exclusions": [],
+  "training": {
+    "matched_rows": 111,
+    "matched_events": 22,
+    "material_move_rows": 109,
+    "material_move_events": 22,
+    "mean_target_change_cents": 1.0407738095238097,
+    "first_prediction_utc": "2026-03-25T16:00:00Z",
+    "last_prediction_utc": "2026-09-02T16:00:00Z",
+    "models": {
+      "zero_change": {
+        "r2_vs_zero_change": 0.0,
+        "centered_r2": -0.0038104375286076575,
+        "rmse_cents": 16.892533371644443,
+        "mae_cents": 12.817440476190479,
+        "direction_accuracy_on_material_moves": null,
+        "direction_call_coverage_on_material_moves": 0.0,
+        "direction_accuracy_when_called": null,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "market_only_ridge": {
+        "r2_vs_zero_change": 0.019279554950698774,
+        "centered_r2": 0.015542580961810049,
+        "rmse_cents": 16.728900578591208,
+        "mae_cents": 13.531826410477635,
+        "direction_accuracy_on_material_moves": 0.30573593073593075,
+        "direction_call_coverage_on_material_moves": 0.8809523809523809,
+        "direction_accuracy_when_called": 0.3515151515151515,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          -0.04466157268409221,
+          0.057229365426762824
+        ]
+      },
+      "market_plus_tracker_ridge": {
+        "r2_vs_zero_change": 0.07519942533715795,
+        "centered_r2": 0.07167553052098474,
+        "rmse_cents": 16.24496690921306,
+        "mae_cents": 13.10387890477549,
+        "direction_accuracy_on_material_moves": 0.39935064935064934,
+        "direction_call_coverage_on_material_moves": 0.8632034632034632,
+        "direction_accuracy_when_called": 0.46136363636363636,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          -0.03774900142159332,
+          0.14120042290315693
+        ]
+      }
+    }
+  },
+  "fitted_models": {
+    "market_only_ridge": {
+      "intercept": 0.010407738095238098,
+      "fields": [
+        "entry_price",
+        "momentum_24h",
+        "momentum_missing"
+      ],
+      "means": [
+        0.1859152056277056,
+        0.030675919913419912,
+        0.0
+      ],
+      "scales": [
+        0.1311910553327031,
+        0.10977220820389355,
+        1
+      ],
+      "coefs": [
+        -0.012635515181169892,
+        -0.009636780126220643,
+        0.0
+      ]
+    },
+    "market_plus_tracker_ridge": {
+      "intercept": 0.010407738095238102,
+      "fields": [
+        "entry_price",
+        "momentum_24h",
+        "momentum_missing",
+        "model_market_gap",
+        "posts_6h_surprise",
+        "posts_24h_surprise",
+        "next_10_post_sensitivity"
+      ],
+      "means": [
+        0.1859152056277056,
+        0.030675919913419912,
+        0.0,
+        -0.004961685767830847,
+        1.4318181818181819,
+        1.75,
+        0.00212395329573992
+      ],
+      "scales": [
+        0.1311910553327031,
+        0.10977220820389355,
+        1,
+        0.07198658078960005,
+        8.650138536128475,
+        18.7990268123355,
+        0.06792863931102976
+      ],
+      "coefs": [
+        -0.03936346979918496,
+        -0.003697836270733716,
+        0.0,
+        -0.038159913182170754,
+        -0.0051908054174634646,
+        -0.007770599352561825,
+        -0.009631910007566443
+      ]
+    }
+  },
+  "friday_holdout": {
+    "matched_rows": 75,
+    "matched_events": 13,
+    "material_move_rows": 75,
+    "material_move_events": 13,
+    "mean_target_change_cents": -0.2513278388278389,
+    "first_prediction_utc": "2026-09-09T16:00:00Z",
+    "last_prediction_utc": "2026-12-02T17:00:00Z",
+    "models": {
+      "zero_change": {
+        "r2_vs_zero_change": 0.0,
+        "centered_r2": -0.00032119634264171637,
+        "rmse_cents": 14.025715867152044,
+        "mae_cents": 10.619001831501832,
+        "direction_accuracy_on_material_moves": null,
+        "direction_call_coverage_on_material_moves": 0.0,
+        "direction_accuracy_when_called": null,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "market_only_ridge": {
+        "r2_vs_zero_change": -0.029901839155301202,
+        "centered_r2": -0.03023263985931779,
+        "rmse_cents": 14.23386864078185,
+        "mae_cents": 11.508502196907694,
+        "direction_accuracy_on_material_moves": 0.31886446886446884,
+        "direction_call_coverage_on_material_moves": 0.8591575091575092,
+        "direction_accuracy_when_called": 0.36538461538461536,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          -0.17375400023402165,
+          0.035348859975103286
+        ]
+      },
+      "market_plus_tracker_ridge": {
+        "r2_vs_zero_change": -0.17993751859686746,
+        "centered_r2": -0.18031651021238648,
+        "rmse_cents": 15.235423893212321,
+        "mae_cents": 11.798459632604272,
+        "direction_accuracy_on_material_moves": 0.4617216117216117,
+        "direction_call_coverage_on_material_moves": 0.9871794871794872,
+        "direction_accuracy_when_called": 0.46684981684981686,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          -0.42872090570265264,
+          0.008542879618439692
+        ]
+      }
+    }
+  },
+  "friday_holdout_all_matched_sensitivity": {
+    "matched_rows": 223,
+    "matched_events": 13,
+    "material_move_rows": 100,
+    "material_move_events": 13,
+    "mean_target_change_cents": 0.306861705545916,
+    "first_prediction_utc": "2026-09-09T16:00:00Z",
+    "last_prediction_utc": "2026-12-02T17:00:00Z",
+    "models": {
+      "zero_change": {
+        "r2_vs_zero_change": 0.0,
+        "centered_r2": -0.0011986835450981115,
+        "rmse_cents": 8.868507909206942,
+        "mae_cents": 4.205298020692757,
+        "direction_accuracy_on_material_moves": null,
+        "direction_call_coverage_on_material_moves": 0.0,
+        "direction_accuracy_when_called": null,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "market_only_ridge": {
+        "r2_vs_zero_change": -0.07503648350044845,
+        "centered_r2": -0.07632511204360037,
+        "rmse_cents": 9.195220737912264,
+        "mae_cents": 6.337287490310328,
+        "direction_accuracy_on_material_moves": 0.2945970695970696,
+        "direction_call_coverage_on_material_moves": 0.8874542124542124,
+        "direction_accuracy_when_called": 0.32170329670329667,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          -0.3610084005238783,
+          0.024530831329818148
+        ]
+      },
+      "market_plus_tracker_ridge": {
+        "r2_vs_zero_change": -0.3811066591509922,
+        "centered_r2": -0.3827621689773417,
+        "rmse_cents": 10.422314336082668,
+        "mae_cents": 8.11017493970966,
+        "direction_accuracy_on_material_moves": 0.42234432234432234,
+        "direction_call_coverage_on_material_moves": 0.9935897435897436,
+        "direction_accuracy_when_called": 0.427006327006327,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          -0.938251844342618,
+          -0.16519866390474536
+        ]
+      }
+    }
+  },
+  "tuesday_holdout": {
+    "matched_rows": 65,
+    "matched_events": 11,
+    "material_move_rows": 65,
+    "material_move_events": 11,
+    "mean_target_change_cents": 0.3098845598845598,
+    "first_prediction_utc": "2026-09-13T16:00:00Z",
+    "last_prediction_utc": "2026-11-29T17:00:00Z",
+    "models": {
+      "zero_change": {
+        "r2_vs_zero_change": 0.0,
+        "centered_r2": -0.00044844109999586657,
+        "rmse_cents": 14.636747782281953,
+        "mae_cents": 11.196962481962482,
+        "direction_accuracy_on_material_moves": null,
+        "direction_call_coverage_on_material_moves": 0.0,
+        "direction_accuracy_when_called": null,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "market_only_ridge": {
+        "r2_vs_zero_change": 0.006101745872800768,
+        "centered_r2": 0.005656041046435911,
+        "rmse_cents": 14.592024597831918,
+        "mae_cents": 11.967541849678552,
+        "direction_accuracy_on_material_moves": 0.2948051948051948,
+        "direction_call_coverage_on_material_moves": 0.8753246753246753,
+        "direction_accuracy_when_called": 0.33636363636363636,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          -0.1856068926879746,
+          0.07398272804305839
+        ]
+      },
+      "market_plus_tracker_ridge": {
+        "r2_vs_zero_change": -0.1620669596367681,
+        "centered_r2": -0.16258807822241672,
+        "rmse_cents": 15.778298424507234,
+        "mae_cents": 13.167836666630727,
+        "direction_accuracy_on_material_moves": 0.3603174603174603,
+        "direction_call_coverage_on_material_moves": 1.0,
+        "direction_accuracy_when_called": 0.3603174603174603,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          -1.2223959651247136,
+          0.21428392641439464
+        ]
+      }
+    }
+  },
+  "tuesday_holdout_all_matched_sensitivity": {
+    "matched_rows": 176,
+    "matched_events": 11,
+    "material_move_rows": 78,
+    "material_move_events": 11,
+    "mean_target_change_cents": 0.018464456861585998,
+    "first_prediction_utc": "2026-09-13T16:00:00Z",
+    "last_prediction_utc": "2026-11-29T17:00:00Z",
+    "models": {
+      "zero_change": {
+        "r2_vs_zero_change": 0.0,
+        "centered_r2": -4.933088136649388e-06,
+        "rmse_cents": 8.313390312520834,
+        "mae_cents": 4.060010855704635,
+        "direction_accuracy_on_material_moves": null,
+        "direction_call_coverage_on_material_moves": 0.0,
+        "direction_accuracy_when_called": null,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "market_only_ridge": {
+        "r2_vs_zero_change": -0.12486015882325763,
+        "centered_r2": -0.12486570785756235,
+        "rmse_cents": 8.817133946574254,
+        "mae_cents": 6.299424603425598,
+        "direction_accuracy_on_material_moves": 0.2876984126984127,
+        "direction_call_coverage_on_material_moves": 0.8922077922077922,
+        "direction_accuracy_when_called": 0.31767676767676767,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          -0.30763670595993386,
+          -0.011419747359767696
+        ]
+      },
+      "market_plus_tracker_ridge": {
+        "r2_vs_zero_change": -0.7696276802257553,
+        "centered_r2": -0.7696364099550708,
+        "rmse_cents": 11.059083126072258,
+        "mae_cents": 8.959774989291601,
+        "direction_accuracy_on_material_moves": 0.338023088023088,
+        "direction_call_coverage_on_material_moves": 1.0,
+        "direction_accuracy_when_called": 0.338023088023088,
+        "r2_vs_zero_change_95_percent_block_interval": [
+          -1.6618100053724079,
+          -0.16693085393520057
+        ]
+      }
+    }
+  }
+}

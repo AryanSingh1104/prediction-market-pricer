@@ -1,0 +1,32 @@
+{
+  "diesel": {
+    "events": 3,
+    "markets": 7,
+    "nonmonotone_events": 0,
+    "max_midpoint_inversion": 0,
+    "raw_midpoint_brier": 0.061837500000000004,
+    "ordered_brier": 0.061837500000000004,
+    "raw_midpoint_log_loss": 0.20208436050254966,
+    "ordered_log_loss": 0.20208436050254966
+  },
+  "gasoline": {
+    "events": 23,
+    "markets": 76,
+    "nonmonotone_events": 2,
+    "max_midpoint_inversion": 0.010000000000000009,
+    "raw_midpoint_brier": 0.058804456521739136,
+    "ordered_brier": 0.05875934344452837,
+    "raw_midpoint_log_loss": 0.21499199570537716,
+    "ordered_log_loss": 0.21486232638342367
+  },
+  "jobless_claims": {
+    "events": 45,
+    "markets": 178,
+    "nonmonotone_events": 3,
+    "max_midpoint_inversion": 0.33499999999999996,
+    "raw_midpoint_brier": 0.15906661111111112,
+    "ordered_brier": 0.15784250101246255,
+    "raw_midpoint_log_loss": 0.4912447613873641,
+    "ordered_log_loss": 0.4884923859675843
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "strategy_totals": {
+    "p_model": {
+      "entries": 6,
+      "quoted_exits": 3,
+      "failed_exits": 3,
+      "completed_exit_per_share_net_sum": 1.13984,
+      "failed_exits_settled_per_share_net_sum": -0.14839,
+      "all_entries_exit_or_settle_net_sum": 0.99145,
+      "all_entries_hold_to_settlement_net_sum": 1.47539
+    },
+    "p_adjusted": {
+      "entries": 2,
+      "quoted_exits": 0,
+      "failed_exits": 2,
+      "completed_exit_per_share_net_sum": null,
+      "failed_exits_settled_per_share_net_sum": -0.12617,
+      "all_entries_exit_or_settle_net_sum": -0.12617,
+      "all_entries_hold_to_settlement_net_sum": -0.12617
+    }
+  },
+  "min_displayed_shares": 5,
+  "exit_after_entry_hours": 18,
+  "exit_hours_before_end": 6,
+  "settings": {
+    "quote_age_limit_seconds": 120.0,
+    "fee_scenario": "1% * price * (1-price), rounded to 5 decimals on each leg",
+    "failed_exit_fallback": "Hold the position to its observed settlement",
+    "fill_basis": "Hypothetical at archived displayed bid; no fill or execution claim"
+  },
+  "sources": {
+    "2026-11-06T11:00:00+00:00": {
+      "manifest": "https://dl.pendulumflow.com/v3.1/2026-11-06/10/2026-11-06T10.manifest.json",
+      "generation": "b3633f91-abe3-400b-b8f2-13cfeb4947b4",
+      "sources": [
+        {
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-06/10/2026-11-06T10.pop-culture.parquet",
+          "sha256": "ae066e4aeade988a533e1566b48f614e7a9e6fb0d8395f84fecfdef66dca6769"
+        }
+      ]
+    },
+    "2026-11-13T11:00:00+00:00": {
+      "manifest": "https://dl.pendulumflow.com/v3.1/2026-11-13/10/2026-11-13T10.manifest.json",
+      "generation": "f88ff6f7-0968-4540-8842-def4d727a1a9",
+      "sources": [
+        {
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-13/10/2026-11-13T10.pop-culture.parquet",
+          "sha256": "1992d6fe82a5f9d8a8b1bd0394e3b8786d0fc4d3e6b945b0b4ad51986646770a"
+        }
+      ]
+    },
+    "2026-11-20T11:00:00+00:00": {
+      "manifest": "https://dl.pendulumflow.com/v3.1/2026-11-20/10/2026-11-20T10.manifest.json",
+      "generation": "d0889ac2-7970-4d0f-9154-20519b46cf85",
+      "sources": [
+        {
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-20/10/2026-11-20T10.pop-culture.parquet",
+          "sha256": "94b43f840ce947bab0012f273e2a67dba548b4baa41e2bd9c9f24cb3832bd0ed"
+        }
+      ]
+    },
+    "2026-11-27T11:00:00+00:00": {
+      "manifest": "https://dl.pendulumflow.com/v3.1/2026-11-27/10/2026-11-27T10.manifest.json",
+      "generation": "5f867eb3-8427-4d24-b809-2dd1d8979080",
+      "sources": [
+        {
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-27/10/2026-11-27T10.pop-culture.parquet",
+          "sha256": "77d2e22d91151a34a86b15462604309632b855f9bf555c867b2334ad5faf6b8f"
+        }
+      ]
+    }
+  }
+}

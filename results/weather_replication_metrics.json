@@ -1,0 +1,78 @@
+{
+  "test_first": "2026-04-05",
+  "test_last": "2026-08-12",
+  "test_events": 37,
+  "test_contracts": 163,
+  "eligible_test_events": 38,
+  "eligible_test_contracts": 228,
+  "event_date_stride": 3,
+  "event_date_offset": 1,
+  "overlap_with_original_sample": 0,
+  "original_frozen_blend_model_weight": 0.0,
+  "forecast_as_of": "12:00 UTC on climate date",
+  "training_fit": {
+    "training_events": 235,
+    "global_bias_f": 0.4048936170212768,
+    "global_sigma_f": 2.853807527350822,
+    "metar_training_events": 235,
+    "morning_adjustment_beta": 0.3262227972913794
+  },
+  "full_period_source_exclusions": {
+    "missing_or_inconsistent_outcome": 163,
+    "settlement_source_excluded": 47
+  },
+  "scores": {
+    "p_climatology": {
+      "brier": 0.204563636025333,
+      "log_loss": 0.6729959097580219,
+      "test_minus_market_brier_ci95": [
+        0.04365549636857366,
+        0.11750032964373307
+      ]
+    },
+    "p_baseline": {
+      "brier": 0.17984975486038235,
+      "log_loss": 0.5922796766722037,
+      "test_minus_market_brier_ci95": [
+        0.027468523967714972,
+        0.07359433109085392
+      ]
+    },
+    "p_weather_only": {
+      "brier": 0.17299451423553572,
+      "log_loss": 0.5695449394861636,
+      "test_minus_market_brier_ci95": [
+        0.022183779482323435,
+        0.06524977671328638
+      ]
+    },
+    "p_model": {
+      "brier": 0.16860132566922056,
+      "log_loss": 0.5436747606041432,
+      "test_minus_market_brier_ci95": [
+        0.019990905419299924,
+        0.06064462595761119
+      ]
+    },
+    "market_price": {
+      "brier": 0.12897027027027028,
+      "log_loss": 0.39424985278314273,
+      "test_minus_market_brier_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "p_blend": {
+      "brier": 0.12897027027027028,
+      "log_loss": 0.39424985278314273,
+      "test_minus_market_brier_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "morning_update_minus_weather_only_brier_ci95": [
+    -0.009347387905058756,
+    0.0017467990208177876
+  ]
+}

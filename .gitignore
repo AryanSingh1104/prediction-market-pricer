@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env
+/data/*
+/musk_live_snapshot*.json
+/sources/macro/macro_cache/
+/sources/weather/raw/
+/sources/weather/results/
