@@ -4,6 +4,8 @@ Research software for modeling contract settlement probabilities on Kalshi and P
 
 The [performance report](reports/performance.md) contains the December 7 Musk forecasts, the Tuesday-window transfer test, the independent-date Kalshi weather replay, and the historical quote checks. The [initial study](reports/initial-study.md) gives the original four-family benchmark.
 
+The [post-count signal report](reports/post-signal-validation.md) compares Polymarket and Kalshi across tracked accounts, tests the two-hour burst feature, and gives commands for the six-hour live paper recorder and settlement grading.
+
 ## Run the tests
 
 Python 3.10 or newer is enough for the pricer, live snapshot and tests. The optional chart generator uses Matplotlib. The macro collector uses curl.

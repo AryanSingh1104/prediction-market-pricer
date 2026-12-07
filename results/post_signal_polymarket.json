@@ -1,0 +1,2462 @@
+{
+  "params": {
+    "clock": 0.20540111554896612,
+    "burst": 0.17738940688877847,
+    "market_power": 1,
+    "development_events": 115,
+    "holdout_start": "2026-10-01T00:00:00Z"
+  },
+  "musk_48h": {
+    "coverage_all_dates": {
+      "nonoverlapping": 145,
+      "matched": 144,
+      "tracker_payout_mismatch": 1,
+      "listed": 147
+    },
+    "holdout": {
+      "events": 29,
+      "scores": {
+        "market": {
+          "brier": 0.3806599947808595,
+          "log_loss": 0.5794868041375334,
+          "hits": 21,
+          "log_delta_vs_market_interval": null,
+          "log_delta_vs_clock_interval": null
+        },
+        "pace_only": {
+          "brier": 0.4210576367760709,
+          "log_loss": 0.918546573316522,
+          "hits": 21,
+          "log_delta_vs_market_interval": [
+            -0.09716679678423643,
+            1.0424836556387151
+          ],
+          "log_delta_vs_clock_interval": null
+        },
+        "clock_tilt": {
+          "brier": 0.3707750296173591,
+          "log_loss": 0.5709479578543055,
+          "hits": 21,
+          "log_delta_vs_market_interval": [
+            -0.03399680283255539,
+            0.023810573395356964
+          ],
+          "log_delta_vs_clock_interval": null,
+          "log_delta_vs_market_by_time": [
+            {
+              "events": 9,
+              "first_start": "2026-10-01T16:00:00Z",
+              "last_end": "2026-10-21T16:00:00Z",
+              "mean_log_loss_delta": -0.015450356236613734
+            },
+            {
+              "events": 10,
+              "first_start": "2026-10-22T16:00:00Z",
+              "last_end": "2026-11-14T17:00:00Z",
+              "mean_log_loss_delta": 0.02576821230321677
+            },
+            {
+              "events": 10,
+              "first_start": "2026-11-14T17:00:00Z",
+              "last_end": "2026-12-07T17:00:00Z",
+              "mean_log_loss_delta": -0.036625545911625305
+            }
+          ]
+        },
+        "burst_tilt": {
+          "brier": 0.3763055071086867,
+          "log_loss": 0.5769173177581333,
+          "hits": 21,
+          "log_delta_vs_market_interval": [
+            -0.03259232194878268,
+            0.028593558113928816
+          ],
+          "log_delta_vs_clock_interval": [
+            -0.03564867407105858,
+            0.045617027673472296
+          ],
+          "log_delta_vs_market_by_time": [
+            {
+              "events": 9,
+              "first_start": "2026-10-01T16:00:00Z",
+              "last_end": "2026-10-21T16:00:00Z",
+              "mean_log_loss_delta": -0.033912455055254094
+            },
+            {
+              "events": 10,
+              "first_start": "2026-10-22T16:00:00Z",
+              "last_end": "2026-11-14T17:00:00Z",
+              "mean_log_loss_delta": 0.026715808616498304
+            },
+            {
+              "events": 10,
+              "first_start": "2026-11-14T17:00:00Z",
+              "last_end": "2026-12-07T17:00:00Z",
+              "mean_log_loss_delta": -0.0036461095670301267
+            }
+          ]
+        },
+        "market_calibrated": {
+          "brier": 0.3806599947808595,
+          "log_loss": 0.5794868041375334,
+          "hits": 21,
+          "log_delta_vs_market_interval": [
+            0.0,
+            0.0
+          ],
+          "log_delta_vs_clock_interval": null
+        }
+      }
+    },
+    "book_midpoint_check": {
+      "two_sided_events": 29,
+      "paired_binary_brier": {
+        "midpoint": 0.1185330639367816,
+        "market": 0.11781956819764224,
+        "pace_only": 0.12541791053664483,
+        "clock_tilt": 0.11459109278141963,
+        "burst_tilt": 0.11630140451009087,
+        "market_calibrated": 0.11781956819764224
+      },
+      "complete_midpoint_ladder": {
+        "events": 1,
+        "scores": {
+          "market": {
+            "brier": 0.05551690291114158,
+            "log_loss": 0.2194466894328836,
+            "hits": 1,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "pace_only": {
+            "brier": 0.0023862803586351044,
+            "log_loss": 0.039443994568462884,
+            "hits": 1,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "clock_tilt": {
+            "brier": 0.033567440219378034,
+            "log_loss": 0.1661981161302116,
+            "hits": 1,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 1,
+                "first_start": "2026-10-29T16:00:00Z",
+                "last_end": "2026-10-31T16:00:00Z",
+                "mean_log_loss_delta": -0.05324857330267199
+              }
+            ]
+          },
+          "burst_tilt": {
+            "brier": 0.03880440436239512,
+            "log_loss": 0.17843214549969255,
+            "hits": 1,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 1,
+                "first_start": "2026-10-29T16:00:00Z",
+                "last_end": "2026-10-31T16:00:00Z",
+                "mean_log_loss_delta": -0.04101454393319104
+              }
+            ]
+          },
+          "market_calibrated": {
+            "brier": 0.05551690291114158,
+            "log_loss": 0.2194466894328836,
+            "hits": 1,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          }
+        }
+      }
+    }
+  },
+  "paper": {
+    "historical_fee_rate_assumption": 0.01,
+    "quantity_units_per_event": 1,
+    "actual_fills": false,
+    "quotes_at_decision": {
+      "clock_tilt": {
+        "covered_events": 29,
+        "archive_gap_events": 0,
+        "selected_at_decision": 7,
+        "signals": 7,
+        "wins": 6,
+        "expected_profit": 0.19771781355550483,
+        "weeks": 11,
+        "weekly_sharpe": 0.4567171142748188,
+        "weekly_sharpe_interval": [
+          0.0361151316009285,
+          0.9903675027499201
+        ],
+        "total_pnl": 1.7004631200000002,
+        "pnl_without_biggest_winner": 0.8819391200000002,
+        "pnl_by_third": [
+          0.57080736,
+          0.4819307600000001,
+          0.647725
+        ],
+        "weekly_pnl": {
+          "2026-09-28": 0.0,
+          "2026-10-05": 0.15468336000000002,
+          "2026-10-12": -0.40240000000000004,
+          "2026-10-19": 0.818524,
+          "2026-10-26": 0.3332057600000001,
+          "2026-11-02": 0.14872500000000002,
+          "2026-11-09": 0.0,
+          "2026-11-16": 0.0,
+          "2026-11-23": 0.647725,
+          "2026-11-30": 0.0,
+          "2026-12-07": 0.0
+        }
+      },
+      "burst_tilt": {
+        "covered_events": 29,
+        "archive_gap_events": 0,
+        "selected_at_decision": 12,
+        "signals": 12,
+        "wins": 8,
+        "expected_profit": 0.5201483981666669,
+        "weeks": 11,
+        "weekly_sharpe": 0.19039316853856916,
+        "weekly_sharpe_interval": [
+          -0.32238991294322644,
+          0.7022690903394041
+        ],
+        "total_pnl": 0.8547573599999999,
+        "pnl_without_biggest_winner": 0.19700136000000001,
+        "pnl_by_third": [
+          1.21003936,
+          -0.533963,
+          0.17868099999999998
+        ],
+        "weekly_pnl": {
+          "2026-09-28": 0.0,
+          "2026-10-05": 0.15468336000000002,
+          "2026-10-12": 0.3976,
+          "2026-10-19": -0.18358800000000008,
+          "2026-10-26": 0.15865600000000002,
+          "2026-11-02": 0.14872500000000002,
+          "2026-11-09": 0.0,
+          "2026-11-16": -0.45422500000000005,
+          "2026-11-23": 1.045325,
+          "2026-11-30": -0.412419,
+          "2026-12-07": 0.0
+        }
+      }
+    },
+    "five_second_recheck": {
+      "clock_tilt": {
+        "covered_events": 18,
+        "archive_gap_events": 11,
+        "selected_at_decision": 7,
+        "signals": 7,
+        "wins": 6,
+        "expected_profit": 0.19771781355550483,
+        "weeks": 11,
+        "weekly_sharpe": 0.4567171142748188,
+        "weekly_sharpe_interval": [
+          0.0361151316009285,
+          0.9903675027499201
+        ],
+        "total_pnl": 1.7004631200000002,
+        "pnl_without_biggest_winner": 0.8819391200000002,
+        "pnl_by_third": [
+          0.15468336000000002,
+          0.5747800000000001,
+          0.9709997600000001
+        ],
+        "weekly_pnl": {
+          "2026-09-28": 0.0,
+          "2026-10-05": 0.15468336000000002,
+          "2026-10-12": -0.40240000000000004,
+          "2026-10-19": 0.818524,
+          "2026-10-26": 0.3332057600000001,
+          "2026-11-02": 0.14872500000000002,
+          "2026-11-09": 0.0,
+          "2026-11-16": 0.0,
+          "2026-11-23": 0.647725,
+          "2026-11-30": 0.0,
+          "2026-12-07": 0.0
+        }
+      },
+      "burst_tilt": {
+        "covered_events": 18,
+        "archive_gap_events": 11,
+        "selected_at_decision": 7,
+        "signals": 7,
+        "wins": 6,
+        "expected_profit": 0.2974638139776993,
+        "weeks": 11,
+        "weekly_sharpe": 0.526112693179055,
+        "weekly_sharpe_interval": [
+          0.17719404541661368,
+          0.9941740578093241
+        ],
+        "total_pnl": 1.32380136,
+        "pnl_without_biggest_winner": 0.6660453600000001,
+        "pnl_by_third": [
+          0.15468336000000002,
+          0.372668,
+          0.79645
+        ],
+        "weekly_pnl": {
+          "2026-09-28": 0.0,
+          "2026-10-05": 0.15468336000000002,
+          "2026-10-12": 0.3976,
+          "2026-10-19": -0.18358800000000008,
+          "2026-10-26": 0.15865600000000002,
+          "2026-11-02": 0.14872500000000002,
+          "2026-11-09": 0.0,
+          "2026-11-16": 0.0,
+          "2026-11-23": 0.647725,
+          "2026-11-30": 0.0,
+          "2026-12-07": 0.0
+        }
+      }
+    },
+    "five_second_recheck_plus_1_cent": {
+      "clock_tilt": {
+        "covered_events": 18,
+        "archive_gap_events": 11,
+        "selected_at_decision": 2,
+        "signals": 2,
+        "wins": 2,
+        "expected_profit": 0.05911847346357473,
+        "weeks": 11,
+        "weekly_sharpe": 0.44568395591464505,
+        "weekly_sharpe_interval": [
+          0.30151134457776363,
+          0.720749970156447
+        ],
+        "total_pnl": 1.446249,
+        "pnl_without_biggest_winner": 0.6377249999999999,
+        "pnl_by_third": [
+          0.0,
+          0.808524,
+          0.637725
+        ],
+        "weekly_pnl": {
+          "2026-09-28": 0.0,
+          "2026-10-05": 0.0,
+          "2026-10-12": 0.0,
+          "2026-10-19": 0.808524,
+          "2026-10-26": 0.0,
+          "2026-11-02": 0.0,
+          "2026-11-09": 0.0,
+          "2026-11-16": 0.0,
+          "2026-11-23": 0.637725,
+          "2026-11-30": 0.0,
+          "2026-12-07": 0.0
+        }
+      },
+      "burst_tilt": {
+        "covered_events": 18,
+        "archive_gap_events": 11,
+        "selected_at_decision": 5,
+        "signals": 5,
+        "wins": 5,
+        "expected_profit": 0.1961140691659616,
+        "weeks": 11,
+        "weekly_sharpe": 0.6418299845722241,
+        "weekly_sharpe_interval": [
+          0.3983233604527543,
+          1.1129222728881218
+        ],
+        "total_pnl": 1.45738936,
+        "pnl_without_biggest_winner": 0.8196643600000001,
+        "pnl_by_third": [
+          0.14468336,
+          0.5362560000000001,
+          0.77645
+        ],
+        "weekly_pnl": {
+          "2026-09-28": 0.0,
+          "2026-10-05": 0.14468336,
+          "2026-10-12": 0.3876,
+          "2026-10-19": 0.0,
+          "2026-10-26": 0.148656,
+          "2026-11-02": 0.13872500000000001,
+          "2026-11-09": 0.0,
+          "2026-11-16": 0.0,
+          "2026-11-23": 0.637725,
+          "2026-11-30": 0.0,
+          "2026-12-07": 0.0
+        }
+      }
+    }
+  },
+  "polymarket_transfer": [
+    {
+      "account": "Cobratate",
+      "window_days": 7.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 4,
+        "insufficient_tracker_warmup": 3,
+        "matched": 1,
+        "listed": 8
+      },
+      "holdout": null
+    },
+    {
+      "account": "NYCMayor",
+      "window_days": 7.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 35,
+        "insufficient_tracker_warmup": 6,
+        "matched": 29,
+        "listed": 70
+      },
+      "holdout": {
+        "events": 7,
+        "scores": {
+          "market": {
+            "brier": 0.00345085221968131,
+            "log_loss": 0.03851187082220897,
+            "hits": 7,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "pace_only": {
+            "brier": 1.4869802445711666e-07,
+            "log_loss": 0.00014893929684971547,
+            "hits": 7,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "clock_tilt": {
+            "brier": 0.001968126362289946,
+            "log_loss": 0.028820059613513423,
+            "hits": 7,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 2,
+                "first_start": "2026-10-06T16:00:00Z",
+                "last_end": "2026-10-20T16:00:00Z",
+                "mean_log_loss_delta": -0.007153828060761298
+              },
+              {
+                "events": 2,
+                "first_start": "2026-10-20T16:00:00Z",
+                "last_end": "2026-11-03T17:00:00Z",
+                "mean_log_loss_delta": -0.022023997327357256
+              },
+              {
+                "events": 3,
+                "first_start": "2026-11-03T17:00:00Z",
+                "last_end": "2026-11-24T17:00:00Z",
+                "mean_log_loss_delta": -0.0031623425615439128
+              }
+            ]
+          },
+          "burst_tilt": {
+            "brier": 0.0019863897308349944,
+            "log_loss": 0.03074279318668715,
+            "hits": 7,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 2,
+                "first_start": "2026-10-06T16:00:00Z",
+                "last_end": "2026-10-20T16:00:00Z",
+                "mean_log_loss_delta": -0.005127721569904679
+              },
+              {
+                "events": 2,
+                "first_start": "2026-10-20T16:00:00Z",
+                "last_end": "2026-11-03T17:00:00Z",
+                "mean_log_loss_delta": -0.02127810114377041
+              },
+              {
+                "events": 3,
+                "first_start": "2026-11-03T17:00:00Z",
+                "last_end": "2026-11-24T17:00:00Z",
+                "mean_log_loss_delta": -0.0005239660071008652
+              }
+            ]
+          },
+          "market_calibrated": {
+            "brier": 0.00345085221968131,
+            "log_loss": 0.03851187082220897,
+            "hits": 7,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          }
+        }
+      },
+      "book_midpoint_check": {
+        "two_sided_events": 0,
+        "paired_binary_brier": {},
+        "complete_midpoint_ladder": null
+      },
+      "paper_five_second": {
+        "clock_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        }
+      },
+      "paper_five_second_plus_1_cent": {
+        "clock_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        }
+      }
+    },
+    {
+      "account": "WhiteHouse",
+      "window_days": 7.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 36,
+        "matched": 25,
+        "tracker_payout_mismatch": 1,
+        "missing_feasible_prices": 10,
+        "listed": 71
+      },
+      "holdout": {
+        "events": 3,
+        "scores": {
+          "market": {
+            "brier": 0.12030576835359096,
+            "log_loss": 0.23395666986860073,
+            "hits": 3,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "pace_only": {
+            "brier": 0.4391884879826141,
+            "log_loss": 0.5790591853063842,
+            "hits": 2,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "clock_tilt": {
+            "brier": 0.16748153594249146,
+            "log_loss": 0.28681996351914485,
+            "hits": 3,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 1,
+                "first_start": "2026-10-06T16:00:00Z",
+                "last_end": "2026-10-13T16:00:00Z",
+                "mean_log_loss_delta": -7.973739261140874e-05
+              },
+              {
+                "events": 1,
+                "first_start": "2026-11-03T17:00:00Z",
+                "last_end": "2026-11-10T17:00:00Z",
+                "mean_log_loss_delta": 0.04360858306295981
+              },
+              {
+                "events": 1,
+                "first_start": "2026-11-10T17:00:00Z",
+                "last_end": "2026-11-17T17:00:00Z",
+                "mean_log_loss_delta": 0.11506103528128397
+              }
+            ]
+          },
+          "burst_tilt": {
+            "brier": 0.20049502873245545,
+            "log_loss": 0.31215792794408437,
+            "hits": 2,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 1,
+                "first_start": "2026-10-06T16:00:00Z",
+                "last_end": "2026-10-13T16:00:00Z",
+                "mean_log_loss_delta": 0.0001740198692215659
+              },
+              {
+                "events": 1,
+                "first_start": "2026-11-03T17:00:00Z",
+                "last_end": "2026-11-10T17:00:00Z",
+                "mean_log_loss_delta": -0.027562928940102427
+              },
+              {
+                "events": 1,
+                "first_start": "2026-11-10T17:00:00Z",
+                "last_end": "2026-11-17T17:00:00Z",
+                "mean_log_loss_delta": 0.26199268329733183
+              }
+            ]
+          },
+          "market_calibrated": {
+            "brier": 0.12030576835359096,
+            "log_loss": 0.23395666986860073,
+            "hits": 3,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          }
+        }
+      },
+      "book_midpoint_check": {
+        "two_sided_events": 0,
+        "paired_binary_brier": {},
+        "complete_midpoint_ladder": null
+      },
+      "paper_five_second": {
+        "clock_tilt": {
+          "covered_events": 1,
+          "archive_gap_events": 2,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 1,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0,
+            0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 1,
+          "archive_gap_events": 2,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 1,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0,
+            0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0
+          }
+        }
+      },
+      "paper_five_second_plus_1_cent": {
+        "clock_tilt": {
+          "covered_events": 1,
+          "archive_gap_events": 2,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 1,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0,
+            0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 1,
+          "archive_gap_events": 2,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 1,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0,
+            0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0
+          }
+        }
+      }
+    },
+    {
+      "account": "ZelenskyyUa",
+      "window_days": 7.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 35,
+        "insufficient_tracker_warmup": 6,
+        "matched": 28,
+        "tracker_payout_mismatch": 1,
+        "listed": 70
+      },
+      "holdout": {
+        "events": 6,
+        "scores": {
+          "market": {
+            "brier": 0.05458835254526438,
+            "log_loss": 0.15697489128707934,
+            "hits": 6,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "pace_only": {
+            "brier": 0.0126631863600503,
+            "log_loss": 0.06381380655899596,
+            "hits": 6,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "clock_tilt": {
+            "brier": 0.03854915238905147,
+            "log_loss": 0.1301661422879054,
+            "hits": 6,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 2,
+                "first_start": "2026-10-13T16:00:00Z",
+                "last_end": "2026-10-27T16:00:00Z",
+                "mean_log_loss_delta": -0.015248662112597086
+              },
+              {
+                "events": 2,
+                "first_start": "2026-10-27T16:00:00Z",
+                "last_end": "2026-11-10T17:00:00Z",
+                "mean_log_loss_delta": -0.05539800501495672
+              },
+              {
+                "events": 2,
+                "first_start": "2026-11-10T17:00:00Z",
+                "last_end": "2026-11-24T17:00:00Z",
+                "mean_log_loss_delta": -0.009779579869968032
+              }
+            ]
+          },
+          "burst_tilt": {
+            "brier": 0.06049834903914698,
+            "log_loss": 0.17141387895814883,
+            "hits": 6,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 2,
+                "first_start": "2026-10-13T16:00:00Z",
+                "last_end": "2026-10-27T16:00:00Z",
+                "mean_log_loss_delta": -0.0017059843436943167
+              },
+              {
+                "events": 2,
+                "first_start": "2026-10-27T16:00:00Z",
+                "last_end": "2026-11-10T17:00:00Z",
+                "mean_log_loss_delta": 0.03042235567299069
+              },
+              {
+                "events": 2,
+                "first_start": "2026-11-10T17:00:00Z",
+                "last_end": "2026-11-24T17:00:00Z",
+                "mean_log_loss_delta": 0.014600591683912041
+              }
+            ]
+          },
+          "market_calibrated": {
+            "brier": 0.05458835254526438,
+            "log_loss": 0.15697489128707934,
+            "hits": 6,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          }
+        }
+      },
+      "book_midpoint_check": {
+        "two_sided_events": 0,
+        "paired_binary_brier": {},
+        "complete_midpoint_ladder": null
+      },
+      "paper_five_second": {
+        "clock_tilt": {
+          "covered_events": 2,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 2,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 2,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 2,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        }
+      },
+      "paper_five_second_plus_1_cent": {
+        "clock_tilt": {
+          "covered_events": 2,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 2,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 2,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 2,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        }
+      }
+    },
+    {
+      "account": "cz_binance",
+      "window_days": 7.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 35,
+        "insufficient_tracker_warmup": 6,
+        "matched": 29,
+        "listed": 70
+      },
+      "holdout": {
+        "events": 7,
+        "scores": {
+          "market": {
+            "brier": 0.2031776848320874,
+            "log_loss": 0.29539890555575277,
+            "hits": 6,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "pace_only": {
+            "brier": 0.1035750838993921,
+            "log_loss": 0.13473965220441303,
+            "hits": 6,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "clock_tilt": {
+            "brier": 0.18553200867290556,
+            "log_loss": 0.2575619882272891,
+            "hits": 6,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 2,
+                "first_start": "2026-10-06T16:00:00Z",
+                "last_end": "2026-10-20T16:00:00Z",
+                "mean_log_loss_delta": -0.007028769072775406
+              },
+              {
+                "events": 2,
+                "first_start": "2026-10-20T16:00:00Z",
+                "last_end": "2026-11-03T17:00:00Z",
+                "mean_log_loss_delta": -0.11427838872636346
+              },
+              {
+                "events": 3,
+                "first_start": "2026-11-03T17:00:00Z",
+                "last_end": "2026-11-24T17:00:00Z",
+                "mean_log_loss_delta": -0.007414701900322605
+              }
+            ]
+          },
+          "burst_tilt": {
+            "brier": 0.1830487563916618,
+            "log_loss": 0.2567831209364741,
+            "hits": 6,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 2,
+                "first_start": "2026-10-06T16:00:00Z",
+                "last_end": "2026-10-20T16:00:00Z",
+                "mean_log_loss_delta": -0.003965963426469361
+              },
+              {
+                "events": 2,
+                "first_start": "2026-10-20T16:00:00Z",
+                "last_end": "2026-11-03T17:00:00Z",
+                "mean_log_loss_delta": -0.12307488995153137
+              },
+              {
+                "events": 3,
+                "first_start": "2026-11-03T17:00:00Z",
+                "last_end": "2026-11-24T17:00:00Z",
+                "mean_log_loss_delta": -0.0054095951929829696
+              }
+            ]
+          },
+          "market_calibrated": {
+            "brier": 0.2031776848320874,
+            "log_loss": 0.29539890555575277,
+            "hits": 6,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          }
+        }
+      },
+      "book_midpoint_check": {
+        "two_sided_events": 0,
+        "paired_binary_brier": {},
+        "complete_midpoint_ladder": null
+      },
+      "paper_five_second": {
+        "clock_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        }
+      },
+      "paper_five_second_plus_1_cent": {
+        "clock_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        }
+      }
+    },
+    {
+      "account": "elonmusk",
+      "window_days": 1.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 14,
+        "insufficient_tracker_warmup": 3,
+        "tracker_payout_mismatch": 10,
+        "matched": 1,
+        "listed": 14
+      },
+      "holdout": null
+    },
+    {
+      "account": "elonmusk",
+      "window_days": 2.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 145,
+        "matched": 144,
+        "tracker_payout_mismatch": 1,
+        "listed": 147
+      },
+      "holdout": {
+        "events": 29,
+        "scores": {
+          "market": {
+            "brier": 0.3806599947808595,
+            "log_loss": 0.5794868041375334,
+            "hits": 21,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "pace_only": {
+            "brier": 0.4210576367760709,
+            "log_loss": 0.918546573316522,
+            "hits": 21,
+            "log_delta_vs_market_interval": [
+              -0.09716679678423643,
+              1.0424836556387151
+            ],
+            "log_delta_vs_clock_interval": null
+          },
+          "clock_tilt": {
+            "brier": 0.3707750296173591,
+            "log_loss": 0.5709479578543055,
+            "hits": 21,
+            "log_delta_vs_market_interval": [
+              -0.03399680283255539,
+              0.023810573395356964
+            ],
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 9,
+                "first_start": "2026-10-01T16:00:00Z",
+                "last_end": "2026-10-21T16:00:00Z",
+                "mean_log_loss_delta": -0.015450356236613734
+              },
+              {
+                "events": 10,
+                "first_start": "2026-10-22T16:00:00Z",
+                "last_end": "2026-11-14T17:00:00Z",
+                "mean_log_loss_delta": 0.02576821230321677
+              },
+              {
+                "events": 10,
+                "first_start": "2026-11-14T17:00:00Z",
+                "last_end": "2026-12-07T17:00:00Z",
+                "mean_log_loss_delta": -0.036625545911625305
+              }
+            ]
+          },
+          "burst_tilt": {
+            "brier": 0.3763055071086867,
+            "log_loss": 0.5769173177581333,
+            "hits": 21,
+            "log_delta_vs_market_interval": [
+              -0.03259232194878268,
+              0.028593558113928816
+            ],
+            "log_delta_vs_clock_interval": [
+              -0.03564867407105858,
+              0.045617027673472296
+            ],
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 9,
+                "first_start": "2026-10-01T16:00:00Z",
+                "last_end": "2026-10-21T16:00:00Z",
+                "mean_log_loss_delta": -0.033912455055254094
+              },
+              {
+                "events": 10,
+                "first_start": "2026-10-22T16:00:00Z",
+                "last_end": "2026-11-14T17:00:00Z",
+                "mean_log_loss_delta": 0.026715808616498304
+              },
+              {
+                "events": 10,
+                "first_start": "2026-11-14T17:00:00Z",
+                "last_end": "2026-12-07T17:00:00Z",
+                "mean_log_loss_delta": -0.0036461095670301267
+              }
+            ]
+          },
+          "market_calibrated": {
+            "brier": 0.3806599947808595,
+            "log_loss": 0.5794868041375334,
+            "hits": 21,
+            "log_delta_vs_market_interval": [
+              0.0,
+              0.0
+            ],
+            "log_delta_vs_clock_interval": null
+          }
+        }
+      },
+      "book_midpoint_check": {
+        "two_sided_events": 29,
+        "paired_binary_brier": {
+          "midpoint": 0.1185330639367816,
+          "market": 0.11781956819764224,
+          "pace_only": 0.12541791053664483,
+          "clock_tilt": 0.11459109278141963,
+          "burst_tilt": 0.11630140451009087,
+          "market_calibrated": 0.11781956819764224
+        },
+        "complete_midpoint_ladder": {
+          "events": 1,
+          "scores": {
+            "market": {
+              "brier": 0.05551690291114158,
+              "log_loss": 0.2194466894328836,
+              "hits": 1,
+              "log_delta_vs_market_interval": null,
+              "log_delta_vs_clock_interval": null
+            },
+            "pace_only": {
+              "brier": 0.0023862803586351044,
+              "log_loss": 0.039443994568462884,
+              "hits": 1,
+              "log_delta_vs_market_interval": null,
+              "log_delta_vs_clock_interval": null
+            },
+            "clock_tilt": {
+              "brier": 0.033567440219378034,
+              "log_loss": 0.1661981161302116,
+              "hits": 1,
+              "log_delta_vs_market_interval": null,
+              "log_delta_vs_clock_interval": null,
+              "log_delta_vs_market_by_time": [
+                {
+                  "events": 1,
+                  "first_start": "2026-10-29T16:00:00Z",
+                  "last_end": "2026-10-31T16:00:00Z",
+                  "mean_log_loss_delta": -0.05324857330267199
+                }
+              ]
+            },
+            "burst_tilt": {
+              "brier": 0.03880440436239512,
+              "log_loss": 0.17843214549969255,
+              "hits": 1,
+              "log_delta_vs_market_interval": null,
+              "log_delta_vs_clock_interval": null,
+              "log_delta_vs_market_by_time": [
+                {
+                  "events": 1,
+                  "first_start": "2026-10-29T16:00:00Z",
+                  "last_end": "2026-10-31T16:00:00Z",
+                  "mean_log_loss_delta": -0.04101454393319104
+                }
+              ]
+            },
+            "market_calibrated": {
+              "brier": 0.05551690291114158,
+              "log_loss": 0.2194466894328836,
+              "hits": 1,
+              "log_delta_vs_market_interval": null,
+              "log_delta_vs_clock_interval": null
+            }
+          }
+        }
+      },
+      "paper_five_second": {
+        "clock_tilt": {
+          "covered_events": 18,
+          "archive_gap_events": 11,
+          "selected_at_decision": 7,
+          "signals": 7,
+          "wins": 6,
+          "expected_profit": 0.19771781355550483,
+          "weeks": 11,
+          "weekly_sharpe": 0.4567171142748188,
+          "weekly_sharpe_interval": [
+            0.0361151316009285,
+            0.9903675027499201
+          ],
+          "total_pnl": 1.7004631200000002,
+          "pnl_without_biggest_winner": 0.8819391200000002,
+          "pnl_by_third": [
+            0.15468336000000002,
+            0.5747800000000001,
+            0.9709997600000001
+          ],
+          "weekly_pnl": {
+            "2026-09-28": 0.0,
+            "2026-10-05": 0.15468336000000002,
+            "2026-10-12": -0.40240000000000004,
+            "2026-10-19": 0.818524,
+            "2026-10-26": 0.3332057600000001,
+            "2026-11-02": 0.14872500000000002,
+            "2026-11-09": 0.0,
+            "2026-11-16": 0.0,
+            "2026-11-23": 0.647725,
+            "2026-11-30": 0.0,
+            "2026-12-07": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 18,
+          "archive_gap_events": 11,
+          "selected_at_decision": 7,
+          "signals": 7,
+          "wins": 6,
+          "expected_profit": 0.2974638139776993,
+          "weeks": 11,
+          "weekly_sharpe": 0.526112693179055,
+          "weekly_sharpe_interval": [
+            0.17719404541661368,
+            0.9941740578093241
+          ],
+          "total_pnl": 1.32380136,
+          "pnl_without_biggest_winner": 0.6660453600000001,
+          "pnl_by_third": [
+            0.15468336000000002,
+            0.372668,
+            0.79645
+          ],
+          "weekly_pnl": {
+            "2026-09-28": 0.0,
+            "2026-10-05": 0.15468336000000002,
+            "2026-10-12": 0.3976,
+            "2026-10-19": -0.18358800000000008,
+            "2026-10-26": 0.15865600000000002,
+            "2026-11-02": 0.14872500000000002,
+            "2026-11-09": 0.0,
+            "2026-11-16": 0.0,
+            "2026-11-23": 0.647725,
+            "2026-11-30": 0.0,
+            "2026-12-07": 0.0
+          }
+        }
+      },
+      "paper_five_second_plus_1_cent": {
+        "clock_tilt": {
+          "covered_events": 18,
+          "archive_gap_events": 11,
+          "selected_at_decision": 2,
+          "signals": 2,
+          "wins": 2,
+          "expected_profit": 0.05911847346357473,
+          "weeks": 11,
+          "weekly_sharpe": 0.44568395591464505,
+          "weekly_sharpe_interval": [
+            0.30151134457776363,
+            0.720749970156447
+          ],
+          "total_pnl": 1.446249,
+          "pnl_without_biggest_winner": 0.6377249999999999,
+          "pnl_by_third": [
+            0.0,
+            0.808524,
+            0.637725
+          ],
+          "weekly_pnl": {
+            "2026-09-28": 0.0,
+            "2026-10-05": 0.0,
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.808524,
+            "2026-10-26": 0.0,
+            "2026-11-02": 0.0,
+            "2026-11-09": 0.0,
+            "2026-11-16": 0.0,
+            "2026-11-23": 0.637725,
+            "2026-11-30": 0.0,
+            "2026-12-07": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 18,
+          "archive_gap_events": 11,
+          "selected_at_decision": 5,
+          "signals": 5,
+          "wins": 5,
+          "expected_profit": 0.1961140691659616,
+          "weeks": 11,
+          "weekly_sharpe": 0.6418299845722241,
+          "weekly_sharpe_interval": [
+            0.3983233604527543,
+            1.1129222728881218
+          ],
+          "total_pnl": 1.45738936,
+          "pnl_without_biggest_winner": 0.8196643600000001,
+          "pnl_by_third": [
+            0.14468336,
+            0.5362560000000001,
+            0.77645
+          ],
+          "weekly_pnl": {
+            "2026-09-28": 0.0,
+            "2026-10-05": 0.14468336,
+            "2026-10-12": 0.3876,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.148656,
+            "2026-11-02": 0.13872500000000001,
+            "2026-11-09": 0.0,
+            "2026-11-16": 0.0,
+            "2026-11-23": 0.637725,
+            "2026-11-30": 0.0,
+            "2026-12-07": 0.0
+          }
+        }
+      }
+    },
+    {
+      "account": "elonmusk",
+      "window_days": 6.3,
+      "coverage_all_dates": {
+        "nonoverlapping": 6,
+        "tracker_payout_mismatch": 6,
+        "listed": 6
+      },
+      "holdout": null
+    },
+    {
+      "account": "elonmusk",
+      "window_days": 6.5,
+      "coverage_all_dates": {
+        "nonoverlapping": 3,
+        "tracker_payout_mismatch": 3,
+        "listed": 4
+      },
+      "holdout": null
+    },
+    {
+      "account": "elonmusk",
+      "window_days": 6.8,
+      "coverage_all_dates": {
+        "nonoverlapping": 23,
+        "tracker_payout_mismatch": 22,
+        "insufficient_tracker_warmup": 1,
+        "listed": 27
+      },
+      "holdout": null
+    },
+    {
+      "account": "elonmusk",
+      "window_days": 7.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 73,
+        "tracker_payout_mismatch": 16,
+        "insufficient_tracker_warmup": 5,
+        "missing_feasible_prices": 2,
+        "matched": 50,
+        "listed": 138
+      },
+      "holdout": {
+        "events": 9,
+        "scores": {
+          "market": {
+            "brier": 0.38897483301415575,
+            "log_loss": 0.8001356133363775,
+            "hits": 7,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "pace_only": {
+            "brier": 0.42050290088433306,
+            "log_loss": 0.9579501780923714,
+            "hits": 6,
+            "log_delta_vs_market_interval": [
+              -0.017134360564084756,
+              0.3260089306552226
+            ],
+            "log_delta_vs_clock_interval": null
+          },
+          "clock_tilt": {
+            "brier": 0.39028939905079063,
+            "log_loss": 0.8254134921545073,
+            "hits": 7,
+            "log_delta_vs_market_interval": [
+              -0.01388817876285898,
+              0.0632808466873846
+            ],
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 3,
+                "first_start": "2026-10-02T16:00:00Z",
+                "last_end": "2026-10-23T16:00:00Z",
+                "mean_log_loss_delta": -0.0027815323885981014
+              },
+              {
+                "events": 3,
+                "first_start": "2026-10-23T16:00:00Z",
+                "last_end": "2026-11-13T17:00:00Z",
+                "mean_log_loss_delta": 0.06361861616786364
+              },
+              {
+                "events": 3,
+                "first_start": "2026-11-13T17:00:00Z",
+                "last_end": "2026-12-04T17:00:00Z",
+                "mean_log_loss_delta": 0.014996552675123934
+              }
+            ]
+          },
+          "burst_tilt": {
+            "brier": 0.3709176927230315,
+            "log_loss": 0.8205324534357773,
+            "hits": 7,
+            "log_delta_vs_market_interval": [
+              -0.041690077608163956,
+              0.09748304009543182
+            ],
+            "log_delta_vs_clock_interval": [
+              -0.0534725900616939,
+              0.04739188518764732
+            ],
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 3,
+                "first_start": "2026-10-02T16:00:00Z",
+                "last_end": "2026-10-23T16:00:00Z",
+                "mean_log_loss_delta": -0.10331677379958028
+              },
+              {
+                "events": 3,
+                "first_start": "2026-10-23T16:00:00Z",
+                "last_end": "2026-11-13T17:00:00Z",
+                "mean_log_loss_delta": 0.1464688594707025
+              },
+              {
+                "events": 3,
+                "first_start": "2026-11-13T17:00:00Z",
+                "last_end": "2026-12-04T17:00:00Z",
+                "mean_log_loss_delta": 0.0180384346270773
+              }
+            ]
+          },
+          "market_calibrated": {
+            "brier": 0.38897483301415575,
+            "log_loss": 0.8001356133363775,
+            "hits": 7,
+            "log_delta_vs_market_interval": [
+              0.0,
+              0.0
+            ],
+            "log_delta_vs_clock_interval": null
+          }
+        }
+      },
+      "book_midpoint_check": {
+        "two_sided_events": 4,
+        "paired_binary_brier": {
+          "midpoint": 0.15328239062500001,
+          "market": 0.15455492885922212,
+          "pace_only": 0.16161013376118513,
+          "clock_tilt": 0.15625859708881068,
+          "burst_tilt": 0.1453754873523651,
+          "market_calibrated": 0.15455492885922212
+        },
+        "complete_midpoint_ladder": null
+      },
+      "paper_five_second": {
+        "clock_tilt": {
+          "covered_events": 4,
+          "archive_gap_events": 5,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 4,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-05": 0.0,
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 4,
+          "archive_gap_events": 5,
+          "selected_at_decision": 3,
+          "signals": 3,
+          "wins": 3,
+          "expected_profit": 0.12143751743620573,
+          "weeks": 4,
+          "weekly_sharpe": 1.0230349894780855,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 1.06620384,
+          "pnl_without_biggest_winner": 0.44855984000000004,
+          "pnl_by_third": [
+            0.17057584000000003,
+            0.277984,
+            0.617644
+          ],
+          "weekly_pnl": {
+            "2026-10-05": 0.17057584000000003,
+            "2026-10-12": 0.277984,
+            "2026-10-19": 0.617644,
+            "2026-10-26": 0.0
+          }
+        }
+      },
+      "paper_five_second_plus_1_cent": {
+        "clock_tilt": {
+          "covered_events": 4,
+          "archive_gap_events": 5,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 4,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-05": 0.0,
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 4,
+          "archive_gap_events": 5,
+          "selected_at_decision": 2,
+          "signals": 2,
+          "wins": 2,
+          "expected_profit": 0.07809318244718438,
+          "weeks": 4,
+          "weekly_sharpe": 0.7592801451541669,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.875628,
+          "pnl_without_biggest_winner": 0.267984,
+          "pnl_by_third": [
+            0.0,
+            0.267984,
+            0.607644
+          ],
+          "weekly_pnl": {
+            "2026-10-05": 0.0,
+            "2026-10-12": 0.267984,
+            "2026-10-19": 0.607644,
+            "2026-10-26": 0.0
+          }
+        }
+      }
+    },
+    {
+      "account": "elonmusk",
+      "window_days": 7.2,
+      "coverage_all_dates": {
+        "nonoverlapping": 1,
+        "tracker_payout_mismatch": 1,
+        "listed": 1
+      },
+      "holdout": null
+    },
+    {
+      "account": "elonmusk",
+      "window_days": 30.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 4,
+        "insufficient_tracker_warmup": 1,
+        "matched": 2,
+        "missing_feasible_prices": 1,
+        "listed": 4
+      },
+      "holdout": null
+    },
+    {
+      "account": "elonmusk",
+      "window_days": 31.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 8,
+        "tracker_payout_mismatch": 1,
+        "missing_feasible_prices": 3,
+        "matched": 4,
+        "listed": 8
+      },
+      "holdout": null
+    },
+    {
+      "account": "khamenei_ir",
+      "window_days": 7.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 36,
+        "insufficient_tracker_warmup": 6,
+        "matched": 29,
+        "tracker_payout_mismatch": 1,
+        "listed": 71
+      },
+      "holdout": {
+        "events": 7,
+        "scores": {
+          "market": {
+            "brier": 0.0010534137313372744,
+            "log_loss": 0.027032648281573587,
+            "hits": 7,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "pace_only": {
+            "brier": 0.007971026177623427,
+            "log_loss": 0.05352228021509628,
+            "hits": 7,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "clock_tilt": {
+            "brier": 0.0009402721180347498,
+            "log_loss": 0.025161414789955185,
+            "hits": 7,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 2,
+                "first_start": "2026-10-06T16:00:00Z",
+                "last_end": "2026-10-20T16:00:00Z",
+                "mean_log_loss_delta": -0.005975737444243741
+              },
+              {
+                "events": 2,
+                "first_start": "2026-10-20T16:00:00Z",
+                "last_end": "2026-11-03T17:00:00Z",
+                "mean_log_loss_delta": -0.0005085834418725576
+              },
+              {
+                "events": 3,
+                "first_start": "2026-11-03T17:00:00Z",
+                "last_end": "2026-11-24T17:00:00Z",
+                "mean_log_loss_delta": -4.333088969873886e-05
+              }
+            ]
+          },
+          "burst_tilt": {
+            "brier": 0.0012187204471305205,
+            "log_loss": 0.02895150964144216,
+            "hits": 7,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 2,
+                "first_start": "2026-10-06T16:00:00Z",
+                "last_end": "2026-10-20T16:00:00Z",
+                "mean_log_loss_delta": 0.0013900475902025033
+              },
+              {
+                "events": 2,
+                "first_start": "2026-10-20T16:00:00Z",
+                "last_end": "2026-11-03T17:00:00Z",
+                "mean_log_loss_delta": 0.0025585832247595613
+              },
+              {
+                "events": 3,
+                "first_start": "2026-11-03T17:00:00Z",
+                "last_end": "2026-11-24T17:00:00Z",
+                "mean_log_loss_delta": 0.0018449226297186276
+              }
+            ]
+          },
+          "market_calibrated": {
+            "brier": 0.0010534137313372744,
+            "log_loss": 0.027032648281573587,
+            "hits": 7,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          }
+        }
+      },
+      "book_midpoint_check": {
+        "two_sided_events": 0,
+        "paired_binary_brier": {},
+        "complete_midpoint_ladder": null
+      },
+      "paper_five_second": {
+        "clock_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        }
+      },
+      "paper_five_second_plus_1_cent": {
+        "clock_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        }
+      }
+    },
+    {
+      "account": "realDonaldTrump",
+      "window_days": 7.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 42,
+        "insufficient_tracker_warmup": 3,
+        "matched": 24,
+        "tracker_payout_mismatch": 9,
+        "missing_feasible_prices": 6,
+        "listed": 85
+      },
+      "holdout": {
+        "events": 5,
+        "scores": {
+          "market": {
+            "brier": 0.2889034826028592,
+            "log_loss": 0.47443726346053483,
+            "hits": 3,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "pace_only": {
+            "brier": 0.35545015499631466,
+            "log_loss": 0.6505136596358339,
+            "hits": 4,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "clock_tilt": {
+            "brier": 0.24275762347703228,
+            "log_loss": 0.4294709156708458,
+            "hits": 4,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 1,
+                "first_start": "2026-10-06T16:00:00Z",
+                "last_end": "2026-10-13T16:00:00Z",
+                "mean_log_loss_delta": -0.11001713585582706
+              },
+              {
+                "events": 2,
+                "first_start": "2026-11-03T17:00:00Z",
+                "last_end": "2026-11-17T17:00:00Z",
+                "mean_log_loss_delta": -0.06550955721895341
+              },
+              {
+                "events": 2,
+                "first_start": "2026-11-17T17:00:00Z",
+                "last_end": "2026-12-01T17:00:00Z",
+                "mean_log_loss_delta": 0.008102255672644275
+              }
+            ]
+          },
+          "burst_tilt": {
+            "brier": 0.24291982683745567,
+            "log_loss": 0.4251533965887659,
+            "hits": 4,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 1,
+                "first_start": "2026-10-06T16:00:00Z",
+                "last_end": "2026-10-13T16:00:00Z",
+                "mean_log_loss_delta": -0.10244426849871713
+              },
+              {
+                "events": 2,
+                "first_start": "2026-11-03T17:00:00Z",
+                "last_end": "2026-11-17T17:00:00Z",
+                "mean_log_loss_delta": -0.0802578634095565
+              },
+              {
+                "events": 2,
+                "first_start": "2026-11-17T17:00:00Z",
+                "last_end": "2026-12-01T17:00:00Z",
+                "mean_log_loss_delta": 0.008270330479492684
+              }
+            ]
+          },
+          "market_calibrated": {
+            "brier": 0.2889034826028592,
+            "log_loss": 0.47443726346053483,
+            "hits": 3,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          }
+        }
+      },
+      "book_midpoint_check": {
+        "two_sided_events": 0,
+        "paired_binary_brier": {},
+        "complete_midpoint_ladder": null
+      },
+      "paper_five_second": {
+        "clock_tilt": {
+          "covered_events": 1,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 1,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0,
+            0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 1,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 1,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0,
+            0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0
+          }
+        }
+      },
+      "paper_five_second_plus_1_cent": {
+        "clock_tilt": {
+          "covered_events": 1,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 1,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0,
+            0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 1,
+          "archive_gap_events": 4,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 1,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0,
+            0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0
+          }
+        }
+      }
+    },
+    {
+      "account": "tedcruz",
+      "window_days": 7.0,
+      "coverage_all_dates": {
+        "nonoverlapping": 36,
+        "insufficient_tracker_warmup": 5,
+        "matched": 29,
+        "tracker_payout_mismatch": 1,
+        "missing_feasible_prices": 1,
+        "listed": 71
+      },
+      "holdout": {
+        "events": 6,
+        "scores": {
+          "market": {
+            "brier": 0.3670736656166512,
+            "log_loss": 0.70572983043636,
+            "hits": 5,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "pace_only": {
+            "brier": 0.1966453266439787,
+            "log_loss": 0.2822179877757136,
+            "hits": 5,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          },
+          "clock_tilt": {
+            "brier": 0.3170187177326756,
+            "log_loss": 0.5979843879291676,
+            "hits": 5,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 2,
+                "first_start": "2026-10-06T16:00:00Z",
+                "last_end": "2026-10-20T16:00:00Z",
+                "mean_log_loss_delta": -0.11542040609864243
+              },
+              {
+                "events": 2,
+                "first_start": "2026-10-20T16:00:00Z",
+                "last_end": "2026-11-10T17:00:00Z",
+                "mean_log_loss_delta": -0.1061688608754712
+              },
+              {
+                "events": 2,
+                "first_start": "2026-11-10T17:00:00Z",
+                "last_end": "2026-11-24T17:00:00Z",
+                "mean_log_loss_delta": -0.10164706054746354
+              }
+            ]
+          },
+          "burst_tilt": {
+            "brier": 0.30943545390361127,
+            "log_loss": 0.5878957241566477,
+            "hits": 5,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null,
+            "log_delta_vs_market_by_time": [
+              {
+                "events": 2,
+                "first_start": "2026-10-06T16:00:00Z",
+                "last_end": "2026-10-20T16:00:00Z",
+                "mean_log_loss_delta": -0.17628656391732742
+              },
+              {
+                "events": 2,
+                "first_start": "2026-10-20T16:00:00Z",
+                "last_end": "2026-11-10T17:00:00Z",
+                "mean_log_loss_delta": -0.12713781670503466
+              },
+              {
+                "events": 2,
+                "first_start": "2026-11-10T17:00:00Z",
+                "last_end": "2026-11-24T17:00:00Z",
+                "mean_log_loss_delta": -0.05007793821677467
+              }
+            ]
+          },
+          "market_calibrated": {
+            "brier": 0.3670736656166512,
+            "log_loss": 0.70572983043636,
+            "hits": 5,
+            "log_delta_vs_market_interval": null,
+            "log_delta_vs_clock_interval": null
+          }
+        }
+      },
+      "book_midpoint_check": {
+        "two_sided_events": 0,
+        "paired_binary_brier": {},
+        "complete_midpoint_ladder": null
+      },
+      "paper_five_second": {
+        "clock_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 3,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 3,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        }
+      },
+      "paper_five_second_plus_1_cent": {
+        "clock_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 3,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        },
+        "burst_tilt": {
+          "covered_events": 3,
+          "archive_gap_events": 3,
+          "selected_at_decision": 0,
+          "signals": 0,
+          "wins": 0,
+          "expected_profit": 0,
+          "weeks": 3,
+          "weekly_sharpe": null,
+          "weekly_sharpe_interval": null,
+          "total_pnl": 0.0,
+          "pnl_without_biggest_winner": 0.0,
+          "pnl_by_third": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weekly_pnl": {
+            "2026-10-12": 0.0,
+            "2026-10-19": 0.0,
+            "2026-10-26": 0.0
+          }
+        }
+      }
+    }
+  ],
+  "polymarket_discovery": {
+    "trackings": 790,
+    "linked": 639,
+    "linked_found": 635,
+    "accounts": {
+      "elonmusk": {
+        "trackings": 265,
+        "platform": "X",
+        "linked": 183,
+        "begin": 1761969600
+      },
+      "realDonaldTrump": {
+        "trackings": 90,
+        "platform": "TRUTH_SOCIAL",
+        "linked": 71,
+        "begin": 1768582800
+      },
+      "WhiteHouse": {
+        "trackings": 72,
+        "platform": "X",
+        "linked": 64,
+        "begin": 1767978000
+      },
+      "khamenei_ir": {
+        "trackings": 70,
+        "platform": "X",
+        "linked": 64,
+        "begin": 1773763200
+      },
+      "tedcruz": {
+        "trackings": 71,
+        "platform": "X",
+        "linked": 65,
+        "begin": 1772730000
+      },
+      "cz_binance": {
+        "trackings": 69,
+        "platform": "X",
+        "linked": 64,
+        "begin": 1774022400
+      },
+      "ZelenskyyUa": {
+        "trackings": 71,
+        "platform": "X",
+        "linked": 64,
+        "begin": 1774022400
+      },
+      "NYCMayor": {
+        "trackings": 69,
+        "platform": "X",
+        "linked": 64,
+        "begin": 1774022400
+      },
+      "mctest99035814": {
+        "trackings": 2,
+        "platform": "X",
+        "linked": 0,
+        "begin": 1787598600
+      },
+      "Cobratate": {
+        "trackings": 11,
+        "platform": "X",
+        "linked": 0,
+        "begin": 1769187600
+      }
+    },
+    "series": {
+      "cz-tweets": "cz_binance",
+      "trump-truth-social": "realDonaldTrump",
+      "elon-tweets-48h": "elonmusk",
+      "elon-tweets": "elonmusk",
+      "elon-tweet-daily": "elonmusk",
+      "khamenei-daily-tweets": "khamenei_ir",
+      "nycmayor-tweets": "NYCMayor",
+      "ted-cruz-daily-tweets": "tedcruz",
+      "whitehouse-daily-tweets": "WhiteHouse",
+      "zelenskyy-tweets": "ZelenskyyUa",
+      "andrew-tate-tweets": "Cobratate"
+    },
+    "series_request_errors": {},
+    "validated_events": 865,
+    "rejected_listings": 52
+  },
+  "replay_coverage": {
+    "requested_events": 79,
+    "cutoffs": 46,
+    "archive_gaps": {
+      "2026-11-03T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-04T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-06T11:00:00Z plus 0s": "preceding hour unavailable",
+      "2026-11-06T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-07T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-09T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-10T11:00:00Z plus 0s": "preceding hour unavailable",
+      "2026-11-10T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-11T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-13T11:00:00Z plus 0s": "preceding hour unavailable",
+      "2026-11-13T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-14T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-16T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-17T11:00:00Z plus 0s": "preceding hour unavailable",
+      "2026-11-17T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-18T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-20T11:00:00Z plus 0s": "preceding hour unavailable",
+      "2026-11-20T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-21T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-24T11:00:00Z plus 0s": "preceding hour unavailable",
+      "2026-11-24T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-27T11:00:00Z plus 0s": "preceding hour unavailable",
+      "2026-11-27T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-28T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-11-30T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-12-01T11:00:00Z plus 0s": "preceding hour unavailable",
+      "2026-12-01T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-12-02T11:00:00Z plus 5s": "current hour unavailable",
+      "2026-12-04T11:00:00Z plus 0s": "preceding hour unavailable",
+      "2026-12-04T11:00:00Z plus 5s": "current hour unavailable"
+    },
+    "events_at_decision": 53,
+    "events_after_five_seconds": 38,
+    "archive_license": "Pendulum Flow CC BY-NC 4.0",
+    "attribution": "https://archive.pendulumflow.com/credits"
+  }
+}
