@@ -1,0 +1,299 @@
+{
+  "series_scanned": 17533,
+  "catalog": {
+    "KXELONCOUNTGROK": {
+      "title": "Will Elon tweet about Grok this week?",
+      "events": 1,
+      "settled_contracts": 1,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_rule_matched_point_in_time_post_archive"
+    },
+    "KXELONTWEETS": {
+      "title": "Elon Musk tweets",
+      "events": 9,
+      "settled_contracts": 111,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_rule_matched_point_in_time_post_archive"
+    },
+    "KXFEDTWEETS": {
+      "title": "Fed tweets",
+      "events": 14,
+      "settled_contracts": 84,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_rule_matched_point_in_time_post_archive"
+    },
+    "KXHUNTERTWEETS": {
+      "title": "Hunter Biden tweets",
+      "events": 0,
+      "settled_contracts": 0,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_settled_contracts"
+    },
+    "KXIMFTWEETS": {
+      "title": "IMF tweets",
+      "events": 12,
+      "settled_contracts": 72,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_rule_matched_point_in_time_post_archive"
+    },
+    "KXMINAJCOUNTSZA": {
+      "title": "How many times will nicki minaj tweet about sza",
+      "events": 1,
+      "settled_contracts": 10,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_rule_matched_point_in_time_post_archive"
+    },
+    "KXMURTHYMISSOURI": {
+      "title": "Twitter Files: Biden Administration violated the First Amendment",
+      "events": 0,
+      "settled_contracts": 0,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_settled_contracts"
+    },
+    "KXPLATNERTWEET": {
+      "title": "Will Graham Platner tweet today?",
+      "events": 1,
+      "settled_contracts": 3,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_rule_matched_point_in_time_post_archive"
+    },
+    "KXPOPETWEETS": {
+      "title": "Pope tweets",
+      "events": 2,
+      "settled_contracts": 2,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_rule_matched_point_in_time_post_archive"
+    },
+    "KXPOTUSTWEETS": {
+      "title": "POTUS tweets",
+      "events": 15,
+      "settled_contracts": 118,
+      "live_tier_contracts": 6,
+      "proxy_score_status": "no_rule_matched_point_in_time_post_archive"
+    },
+    "KXROARINGKITTYTWEETS": {
+      "title": "Will Roaring Kitty tweet? ",
+      "events": 1,
+      "settled_contracts": 1,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_rule_matched_point_in_time_post_archive"
+    },
+    "KXTRUMPDELETE": {
+      "title": "How many Truth Social posts will Trump delete?",
+      "events": 8,
+      "settled_contracts": 45,
+      "live_tier_contracts": 15,
+      "proxy_score_status": "no_rule_matched_point_in_time_post_archive"
+    },
+    "KXTRUTHSOCIAL": {
+      "title": "Number of Trump Truth Social posts this week?",
+      "events": 43,
+      "settled_contracts": 410,
+      "live_tier_contracts": 102,
+      "proxy_score_status": "xtracker_cross_source_proxy",
+      "rule_exclusions": {},
+      "candle_query_missing_events": 0,
+      "transfer": {
+        "coverage": {
+          "holdout_valid_windows": 9,
+          "proxy_agrees_with_payout": 9,
+          "missing_complete_candle_ladder": 8
+        },
+        "matched_disagreements": 0,
+        "holdout": {
+          "events": 1,
+          "scores": {
+            "market": {
+              "brier": 0.7778474851270957,
+              "log_loss": 1.1659454087366967,
+              "hits": 0,
+              "log_delta_vs_market_interval": null,
+              "log_delta_vs_clock_interval": null
+            },
+            "pace_only": {
+              "brier": 0.8844550574561049,
+              "log_loss": 1.2307675074246291,
+              "hits": 0,
+              "log_delta_vs_market_interval": null,
+              "log_delta_vs_clock_interval": null
+            },
+            "clock_tilt": {
+              "brier": 0.7990000530591257,
+              "log_loss": 1.1752685070089748,
+              "hits": 0,
+              "log_delta_vs_market_interval": null,
+              "log_delta_vs_clock_interval": null,
+              "log_delta_vs_market_by_time": [
+                {
+                  "events": 1,
+                  "first_start": "2026-10-04T04:00:00Z",
+                  "last_end": "2026-10-11T04:00:00Z",
+                  "mean_log_loss_delta": 0.009323098272278063
+                }
+              ]
+            },
+            "burst_tilt": {
+              "brier": 0.7161609635492622,
+              "log_loss": 1.0476549831603879,
+              "hits": 0,
+              "log_delta_vs_market_interval": null,
+              "log_delta_vs_clock_interval": null,
+              "log_delta_vs_market_by_time": [
+                {
+                  "events": 1,
+                  "first_start": "2026-10-04T04:00:00Z",
+                  "last_end": "2026-10-11T04:00:00Z",
+                  "mean_log_loss_delta": -0.11829042557630887
+                }
+              ]
+            },
+            "market_calibrated": {
+              "brier": 0.7778474851270957,
+              "log_loss": 1.1659454087366967,
+              "hits": 0,
+              "log_delta_vs_market_interval": null,
+              "log_delta_vs_clock_interval": null
+            }
+          }
+        },
+        "execution_sharpe": null
+      }
+    },
+    "KXTRUTHSOCIALD": {
+      "title": "Number of Trump Truth Social posts today?",
+      "events": 67,
+      "settled_contracts": 536,
+      "live_tier_contracts": 536,
+      "proxy_score_status": "xtracker_cross_source_proxy",
+      "rule_exclusions": {},
+      "candle_query_missing_events": 0,
+      "transfer": {
+        "coverage": {
+          "holdout_valid_windows": 67,
+          "proxy_agrees_with_payout": 67,
+          "missing_complete_candle_ladder": 47
+        },
+        "matched_disagreements": 0,
+        "holdout": {
+          "events": 20,
+          "scores": {
+            "market": {
+              "brier": 0.5415572629257471,
+              "log_loss": 1.152226580417344,
+              "hits": 11,
+              "log_delta_vs_market_interval": null,
+              "log_delta_vs_clock_interval": null
+            },
+            "pace_only": {
+              "brier": 0.5809943851252297,
+              "log_loss": 1.1556755860353474,
+              "hits": 10,
+              "log_delta_vs_market_interval": [
+                -0.2200536140632577,
+                0.2606285795852669
+              ],
+              "log_delta_vs_clock_interval": null
+            },
+            "clock_tilt": {
+              "brier": 0.5376553656341017,
+              "log_loss": 1.1267642285629575,
+              "hits": 11,
+              "log_delta_vs_market_interval": [
+                -0.07176099697567384,
+                0.024255885146004255
+              ],
+              "log_delta_vs_clock_interval": null,
+              "log_delta_vs_market_by_time": [
+                {
+                  "events": 6,
+                  "first_start": "2026-10-01T04:00:00Z",
+                  "last_end": "2026-10-28T04:00:00Z",
+                  "mean_log_loss_delta": -0.061470297897362476
+                },
+                {
+                  "events": 7,
+                  "first_start": "2026-11-02T05:00:00Z",
+                  "last_end": "2026-11-14T05:00:00Z",
+                  "mean_log_loss_delta": 0.011277991559100623
+                },
+                {
+                  "events": 7,
+                  "first_start": "2026-11-18T05:00:00Z",
+                  "last_end": "2026-12-06T05:00:00Z",
+                  "mean_log_loss_delta": -0.031338741516751464
+                }
+              ]
+            },
+            "burst_tilt": {
+              "brier": 0.5215663238542723,
+              "log_loss": 1.1017860251600198,
+              "hits": 13,
+              "log_delta_vs_market_interval": [
+                -0.10072557817081726,
+                0.0037967646029965748
+              ],
+              "log_delta_vs_clock_interval": [
+                -0.05904453175701333,
+                0.008879000094201955
+              ],
+              "log_delta_vs_market_by_time": [
+                {
+                  "events": 6,
+                  "first_start": "2026-10-01T04:00:00Z",
+                  "last_end": "2026-10-28T04:00:00Z",
+                  "mean_log_loss_delta": -0.09908252631117383
+                },
+                {
+                  "events": 7,
+                  "first_start": "2026-11-02T05:00:00Z",
+                  "last_end": "2026-11-14T05:00:00Z",
+                  "mean_log_loss_delta": -0.04198648042091847
+                },
+                {
+                  "events": 7,
+                  "first_start": "2026-11-18T05:00:00Z",
+                  "last_end": "2026-12-06T05:00:00Z",
+                  "mean_log_loss_delta": -0.017201512047573173
+                }
+              ]
+            },
+            "market_calibrated": {
+              "brier": 0.5415572629257471,
+              "log_loss": 1.152226580417344,
+              "hits": 11,
+              "log_delta_vs_market_interval": [
+                0.0,
+                0.0
+              ],
+              "log_delta_vs_clock_interval": null
+            }
+          }
+        },
+        "execution_sharpe": null
+      }
+    },
+    "KXTWITTERAPP": {
+      "title": "Twitter app downloads",
+      "events": 0,
+      "settled_contracts": 0,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_settled_contracts"
+    },
+    "KXWEFTWEETS": {
+      "title": "WEF tweets",
+      "events": 12,
+      "settled_contracts": 72,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_rule_matched_point_in_time_post_archive"
+    },
+    "MURTHYMISSOURI": {
+      "title": "Twitter Files: Biden Administration violated the First Amendment",
+      "events": 0,
+      "settled_contracts": 0,
+      "live_tier_contracts": 0,
+      "proxy_score_status": "no_settled_contracts"
+    }
+  },
+  "candles_include_quantity": false,
+  "models_trained_on_kalshi": false
+}
