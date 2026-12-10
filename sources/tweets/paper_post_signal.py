@@ -14,12 +14,13 @@ from urllib.error import URLError
 from backtest import DAY, EASTERN, PostArchive, iso
 from collect_post_markets import event_slug, read
 from download import CLOB, GAMMA, XTRACKER, bucket, fetch, stamp
-from edge_model import block_interval, market_preparation
+from edge_model import block_interval, market_preparation, pace_predictions
 from live import order_books, refresh_posts
 from post_signal import (
     QUOTE_AGE, SIX_HOURS, choose, fee, known_count, predictions, price_signals, recheck, weekly_metrics,
 )
 from score_snapshot import settled_winner
+from trend_features import growth_forecast, growth_inputs
 from validate_tweets import categorical_score
 
 POLL_SECONDS = 5
@@ -149,14 +150,23 @@ def evaluate_snapshot(event, archive, start, params, observation, orderbook, fee
               if q else None for q in quotes]
     pace, burst, features = price_signals(signal_archive, start, event["start"], event["end"],
                                 decision, event["markets"], observed)
+    if "growth" in params:
+        features.update(growth_inputs(signal_archive, decision))
     market = normalized_live_book(event["markets"], quotes, observed)
     if market is None:
         return {"status": "incomplete_fresh_market_ladder", "observed": observed, "features": features,
                 "scenarios": {}, "probabilities": {"pace_only": pace}}
     features["linear_prorated_count"] = observed * (event["end"] - event["start"]) / (decision - event["start"])
     forecasts = predictions(market, pace, burst, params["clock"], params["burst"], params.get("market_power", 1))
+    models = ("clock_tilt", "burst_tilt")
+    if "growth" in params:
+        raw_pace, _, _ = pace_predictions(signal_archive, start, event["start"], event["end"], decision)
+        forecasts["growth_tilt"], _ = growth_forecast(signal_archive, decision, raw_pace,
+                                                      features["pace_mean_remaining"], event["markets"],
+                                                      observed, forecasts["clock_tilt"], params["growth"])
+        models += ("growth_tilt",)
     scenarios = {}
-    for name in ("clock_tilt", "burst_tilt"):
+    for name in models:
         for extra in (0, .01):
             entry = choose(event["markets"], market, forecasts[name], quotes, fees, extra)
             scenarios[f"{name}_{int(extra * 100)}c"] = {"entry": entry, "extra": extra}
@@ -270,6 +280,8 @@ def settle_record(record, delayed, metadata):
     for name, scenario in forecast["scenarios"].items():
         ask = delayed.get("paper_asks", {}).get(name)
         entry = scenario["entry"]
+        if name.startswith("growth_tilt_") and entry is not None and delayed.get("status") != "checked":
+            continue
         pnl[name] = (int(winner == entry["index"]) - ask - fee(ask, record["fees"][entry["condition_id"]])
                      - scenario["extra"]) if ask is not None else 0.0
     return {"winner": event["markets"][winner]["label"], "score": score, "pnl": pnl}
@@ -297,15 +309,21 @@ def settle_log(db):
             metrics[name] = weekly_metrics([
                 (r["end"], r["settlement"]["pnl"].get(name, 0.0)) for r in all_results if r["settlement"]
             ])
+    for name in ("growth_tilt_0c", "growth_tilt_1c"):
+        metrics[name] = weekly_metrics([
+            (r["end"], r["settlement"]["pnl"][name]) for r in all_results
+            if r["settlement"] and name in r["settlement"]["pnl"]
+        ])
     paired = [r["settlement"]["score"] for r in all_results
               if r["settlement"] and "market" in r["settlement"]["score"]]
     forecast_metrics = {}
-    if paired:
-        for name in paired[0]:
-            delta = [s[name][1] - s["market"][1] for s in paired]
-            forecast_metrics[name] = {"log_loss": mean(s[name][1] for s in paired),
-                                      "brier": mean(s[name][0] for s in paired),
-                                      "paired_log_loss_delta_interval": block_interval(delta)}
+    for name in sorted({model for scores in paired for model in scores}):
+        available = [scores for scores in paired if name in scores]
+        delta = [scores[name][1] - scores["market"][1] for scores in available]
+        forecast_metrics[name] = {"events": len(available), "log_loss": mean(s[name][1] for s in available),
+                                  "brier": mean(s[name][0] for s in available),
+                                  "mean_log_loss_delta_vs_market": mean(delta),
+                                  "paired_log_loss_delta_interval": block_interval(delta)}
     return {"events": all_results, "paper_metrics": metrics,
             "matched_forward_scored_events": len(paired), "forecast_metrics": forecast_metrics}
 

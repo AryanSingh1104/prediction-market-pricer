@@ -6,6 +6,8 @@ The [performance report](reports/performance.md) contains the December 7 Musk fo
 
 The [post-count signal report](reports/post-signal-validation.md) compares Polymarket and Kalshi across tracked accounts, tests the two-hour burst feature, and gives commands for the six-hour live paper recorder and settlement grading.
 
+The [post momentum and $100 paper replay](reports/post-momentum-paper-2026-12-09.md) compares a seven-day growth feature with the clock baseline, measures how archived depth and trading costs affect the results, and gives commands for refreshing public market snapshots.
+
 ## Run the tests
 
 Python 3.10 or newer is enough for the pricer, live snapshot and tests. The optional chart generator uses Matplotlib. The macro collector uses curl.

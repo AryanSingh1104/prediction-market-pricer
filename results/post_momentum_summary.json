@@ -1,0 +1,657 @@
+{
+  "holdout_start_utc": "2026-10-01T00:00:00Z",
+  "growth_weight": -0.06196191601020473,
+  "growth_training_events": 115,
+  "forecast_cohorts": {
+    "polymarket_musk_48h": {
+      "coverage": {
+        "listed": 147,
+        "nonoverlapping": 145,
+        "development_scored": 115,
+        "tracker_payout_mismatch": 1,
+        "holdout_scored": 29
+      },
+      "metrics": {
+        "market": {
+          "mean_brier": 0.3806599947808595,
+          "mean_log_loss": 0.5794868041375334,
+          "top_ranked_wins": 21
+        },
+        "clock_tilt": {
+          "mean_brier": 0.3707750296173591,
+          "mean_log_loss": 0.5709479578543055,
+          "top_ranked_wins": 21,
+          "vs_market": {
+            "mean_log_loss_delta": -0.008538846283227895,
+            "log_loss_delta_95_interval": [
+              -0.03399680283255539,
+              0.023810573395356964
+            ],
+            "mean_brier_delta": -0.009884965163500358,
+            "brier_delta_95_interval": [
+              -0.025636808418548658,
+              0.006437084007850299
+            ]
+          }
+        },
+        "burst_tilt": {
+          "mean_brier": 0.3763055071086867,
+          "mean_log_loss": 0.5769173177581333,
+          "top_ranked_wins": 21,
+          "vs_market": {
+            "mean_log_loss_delta": -0.002569486379400175,
+            "log_loss_delta_95_interval": [
+              -0.03259232194878268,
+              0.028593558113928816
+            ],
+            "mean_brier_delta": -0.004354487672172734,
+            "brier_delta_95_interval": [
+              -0.026943541182875543,
+              0.01793223127290127
+            ]
+          },
+          "vs_clock_tilt": {
+            "mean_log_loss_delta": 0.00596935990382772,
+            "log_loss_delta_95_interval": [
+              -0.03564867407105858,
+              0.045617027673472296
+            ],
+            "mean_brier_delta": 0.005530477491327624,
+            "brier_delta_95_interval": [
+              -0.020397818406489736,
+              0.034038603286520336
+            ]
+          }
+        },
+        "growth_tilt": {
+          "mean_brier": 0.36850045182888147,
+          "mean_log_loss": 0.5634929865582643,
+          "top_ranked_wins": 21,
+          "vs_market": {
+            "mean_log_loss_delta": -0.015993817579269168,
+            "log_loss_delta_95_interval": [
+              -0.03746503185333764,
+              0.011049443373815707
+            ],
+            "mean_brier_delta": -0.012159542951977987,
+            "brier_delta_95_interval": [
+              -0.02707364454582513,
+              0.0030102883559030547
+            ]
+          },
+          "vs_clock_tilt": {
+            "mean_log_loss_delta": -0.0074549712960412726,
+            "log_loss_delta_95_interval": [
+              -0.01566864470567058,
+              -0.000987097753744431
+            ],
+            "mean_brier_delta": -0.0022745777884776285,
+            "brier_delta_95_interval": [
+              -0.005491980525555086,
+              0.0007467704217564328
+            ]
+          }
+        }
+      }
+    },
+    "polymarket_musk_weekly": {
+      "coverage": {
+        "listed": 138,
+        "nonoverlapping": 73,
+        "tracker_payout_mismatch": 16,
+        "insufficient_growth_history": 2,
+        "missing_feasible_prices": 1,
+        "insufficient_tracker_warmup": 4,
+        "development_scored": 40,
+        "crosses_split": 1,
+        "holdout_scored": 9
+      },
+      "metrics": {
+        "market": {
+          "mean_brier": 0.38897483301415575,
+          "mean_log_loss": 0.8001356133363775,
+          "top_ranked_wins": 7
+        },
+        "clock_tilt": {
+          "mean_brier": 0.39028939905079063,
+          "mean_log_loss": 0.8254134921545073,
+          "top_ranked_wins": 7,
+          "vs_market": {
+            "mean_log_loss_delta": 0.025277878818129828,
+            "log_loss_delta_95_interval": [
+              -0.01388817876285898,
+              0.0632808466873846
+            ],
+            "mean_brier_delta": 0.001314566036634907,
+            "brier_delta_95_interval": [
+              -0.015326712617015079,
+              0.017253640217674646
+            ]
+          }
+        },
+        "burst_tilt": {
+          "mean_brier": 0.3709176927230315,
+          "mean_log_loss": 0.8205324534357773,
+          "top_ranked_wins": 7,
+          "vs_market": {
+            "mean_log_loss_delta": 0.02039684009939985,
+            "log_loss_delta_95_interval": [
+              -0.041690077608163956,
+              0.09748304009543182
+            ],
+            "mean_brier_delta": -0.01805714029112428,
+            "brier_delta_95_interval": [
+              -0.045101642273655144,
+              0.010160874121450267
+            ]
+          },
+          "vs_clock_tilt": {
+            "mean_log_loss_delta": -0.004881038718729978,
+            "log_loss_delta_95_interval": [
+              -0.0534725900616939,
+              0.04739188518764732
+            ],
+            "mean_brier_delta": -0.019371706327759187,
+            "brier_delta_95_interval": [
+              -0.05096697256642463,
+              0.012223559910906255
+            ]
+          }
+        },
+        "growth_tilt": {
+          "mean_brier": 0.3909010609111174,
+          "mean_log_loss": 0.8317971134693365,
+          "top_ranked_wins": 7,
+          "vs_market": {
+            "mean_log_loss_delta": 0.03166150013295899,
+            "log_loss_delta_95_interval": [
+              -0.015669423026103767,
+              0.08038879496577733
+            ],
+            "mean_brier_delta": 0.0019262278969616614,
+            "brier_delta_95_interval": [
+              -0.016015807803825874,
+              0.017033286796791485
+            ]
+          },
+          "vs_clock_tilt": {
+            "mean_log_loss_delta": 0.006383621314829165,
+            "log_loss_delta_95_interval": [
+              -0.00485941927823229,
+              0.019422286456738238
+            ],
+            "mean_brier_delta": 0.0006116618603267545,
+            "brier_delta_95_interval": [
+              -0.002779291560523185,
+              0.0047592009963736605
+            ]
+          }
+        }
+      }
+    },
+    "polymarket_trump_weekly": {
+      "coverage": {
+        "listed": 85,
+        "nonoverlapping": 42,
+        "insufficient_tracker_warmup": 3,
+        "development_scored": 18,
+        "tracker_payout_mismatch": 9,
+        "missing_feasible_prices": 6,
+        "crosses_split": 1,
+        "holdout_scored": 5
+      },
+      "metrics": {
+        "market": {
+          "mean_brier": 0.2889034826028592,
+          "mean_log_loss": 0.47443726346053483,
+          "top_ranked_wins": 3
+        },
+        "clock_tilt": {
+          "mean_brier": 0.24275762347703228,
+          "mean_log_loss": 0.4294709156708458,
+          "top_ranked_wins": 4,
+          "vs_market": {
+            "mean_log_loss_delta": -0.04496634778968907,
+            "log_loss_delta_95_interval": null,
+            "mean_brier_delta": -0.0461458591258269,
+            "brier_delta_95_interval": null
+          }
+        },
+        "burst_tilt": {
+          "mean_brier": 0.24291982683745567,
+          "mean_log_loss": 0.4251533965887659,
+          "top_ranked_wins": 4,
+          "vs_market": {
+            "mean_log_loss_delta": -0.04928386687176895,
+            "log_loss_delta_95_interval": null,
+            "mean_brier_delta": -0.04598365576540352,
+            "brier_delta_95_interval": null
+          },
+          "vs_clock_tilt": {
+            "mean_log_loss_delta": -0.004317519082079885,
+            "log_loss_delta_95_interval": null,
+            "mean_brier_delta": 0.00016220336042338572,
+            "brier_delta_95_interval": null
+          }
+        },
+        "growth_tilt": {
+          "mean_brier": 0.238872013001288,
+          "mean_log_loss": 0.43062235287441847,
+          "top_ranked_wins": 4,
+          "vs_market": {
+            "mean_log_loss_delta": -0.043814910586116355,
+            "log_loss_delta_95_interval": null,
+            "mean_brier_delta": -0.05003146960157118,
+            "brier_delta_95_interval": null
+          },
+          "vs_clock_tilt": {
+            "mean_log_loss_delta": 0.001151437203572713,
+            "log_loss_delta_95_interval": null,
+            "mean_brier_delta": -0.0038856104757442745,
+            "brier_delta_95_interval": null
+          }
+        }
+      }
+    },
+    "kalshi_trump_weekly": {
+      "coverage": {
+        "listed": 43,
+        "nonoverlapping": 43,
+        "outside_cached_holdout": 33,
+        "crosses_split": 1,
+        "holdout_scored": 1,
+        "missing_complete_candle_ladder": 8
+      },
+      "metrics": {
+        "market": {
+          "mean_brier": 0.7778474851270957,
+          "mean_log_loss": 1.1659454087366967,
+          "top_ranked_wins": 0
+        },
+        "clock_tilt": {
+          "mean_brier": 0.7990000530591257,
+          "mean_log_loss": 1.1752685070089748,
+          "top_ranked_wins": 0,
+          "vs_market": {
+            "mean_log_loss_delta": 0.009323098272278063,
+            "log_loss_delta_95_interval": null,
+            "mean_brier_delta": 0.02115256793203002,
+            "brier_delta_95_interval": null
+          }
+        },
+        "burst_tilt": {
+          "mean_brier": 0.7161609635492622,
+          "mean_log_loss": 1.0476549831603879,
+          "top_ranked_wins": 0,
+          "vs_market": {
+            "mean_log_loss_delta": -0.11829042557630887,
+            "log_loss_delta_95_interval": null,
+            "mean_brier_delta": -0.0616865215778335,
+            "brier_delta_95_interval": null
+          },
+          "vs_clock_tilt": {
+            "mean_log_loss_delta": -0.12761352384858693,
+            "log_loss_delta_95_interval": null,
+            "mean_brier_delta": -0.08283908950986352,
+            "brier_delta_95_interval": null
+          }
+        },
+        "growth_tilt": {
+          "mean_brier": 0.8168924525535602,
+          "mean_log_loss": 1.2092789000929745,
+          "top_ranked_wins": 0,
+          "vs_market": {
+            "mean_log_loss_delta": 0.04333349135627773,
+            "log_loss_delta_95_interval": null,
+            "mean_brier_delta": 0.03904496742646457,
+            "brier_delta_95_interval": null
+          },
+          "vs_clock_tilt": {
+            "mean_log_loss_delta": 0.03401039308399967,
+            "log_loss_delta_95_interval": null,
+            "mean_brier_delta": 0.017892399494434552,
+            "brier_delta_95_interval": null
+          }
+        }
+      }
+    },
+    "kalshi_trump_daily": {
+      "coverage": {
+        "listed": 67,
+        "nonoverlapping": 67,
+        "holdout_scored": 20,
+        "missing_complete_candle_ladder": 47
+      },
+      "metrics": {
+        "market": {
+          "mean_brier": 0.5415572629257471,
+          "mean_log_loss": 1.152226580417344,
+          "top_ranked_wins": 11
+        },
+        "clock_tilt": {
+          "mean_brier": 0.5376553656341017,
+          "mean_log_loss": 1.1267642285629575,
+          "top_ranked_wins": 11,
+          "vs_market": {
+            "mean_log_loss_delta": -0.02546235185438654,
+            "log_loss_delta_95_interval": [
+              -0.07176099697567384,
+              0.024255885146004255
+            ],
+            "mean_brier_delta": -0.003901897291645577,
+            "brier_delta_95_interval": [
+              -0.01928539562617225,
+              0.009221005711160569
+            ]
+          }
+        },
+        "burst_tilt": {
+          "mean_brier": 0.5215663238542723,
+          "mean_log_loss": 1.1017860251600198,
+          "top_ranked_wins": 13,
+          "vs_market": {
+            "mean_log_loss_delta": -0.05044055525732422,
+            "log_loss_delta_95_interval": [
+              -0.10072557817081726,
+              0.0037967646029965748
+            ],
+            "mean_brier_delta": -0.019990939071474926,
+            "brier_delta_95_interval": [
+              -0.039276050085892286,
+              -0.004041779665243457
+            ]
+          },
+          "vs_clock_tilt": {
+            "mean_log_loss_delta": -0.024978203402937684,
+            "log_loss_delta_95_interval": [
+              -0.05904453175701333,
+              0.008879000094201955
+            ],
+            "mean_brier_delta": -0.01608904177982935,
+            "brier_delta_95_interval": [
+              -0.03631224714585806,
+              0.003990633152701019
+            ]
+          }
+        },
+        "growth_tilt": {
+          "mean_brier": 0.5351444277140703,
+          "mean_log_loss": 1.1190367232915617,
+          "top_ranked_wins": 11,
+          "vs_market": {
+            "mean_log_loss_delta": -0.03318985712578226,
+            "log_loss_delta_95_interval": [
+              -0.08334131219924508,
+              0.02915624626593557
+            ],
+            "mean_brier_delta": -0.006412835211676819,
+            "brier_delta_95_interval": [
+              -0.02155850709895777,
+              0.008920458051361987
+            ]
+          },
+          "vs_clock_tilt": {
+            "mean_log_loss_delta": -0.007727505271395726,
+            "log_loss_delta_95_interval": [
+              -0.02233955787913982,
+              0.007854748453037375
+            ],
+            "mean_brier_delta": -0.002510937920031242,
+            "brier_delta_95_interval": [
+              -0.007931166379047484,
+              0.00278760195955476
+            ]
+          }
+        }
+      }
+    }
+  },
+  "historical_paper_replay": {
+    "cohort": "polymarket_musk_48h",
+    "first_decision_utc": "2026-10-03T10:00:00Z",
+    "last_decision_utc": "2026-12-07T11:00:00Z",
+    "sample_events": 29,
+    "events_with_both_quote_snapshots": 29,
+    "events_with_complete_fresh_book_at_decision": 1,
+    "starting_cash_per_arm": 100.0,
+    "max_stake_per_event": 100.0,
+    "method": "These are simulated buys using a historical price-history probability anchor. Separate cash accounts per strategy. One YES leg per nonoverlapping event, original signal and limit, then five-second recheck. Spend up to available cash and the per-event limit using displayed ask-side depth, whole shares, and a five-share minimum. Credit the payout at the last archived market close or the end of the observation window, whichever is later. Historical fees are illustrative at 1% \u00d7 price \u00d7 (1\u2212price) per share. The stress adds 1\u00a2 to the entry test and to each filled share's cost. Drawdown uses settled equity. This replay models no live fills or intra-trade marks.",
+    "variants": [
+      {
+        "model": "clock_tilt",
+        "extra_cost_per_share": 0.0,
+        "ending_cash": 475.77,
+        "total_pnl": 375.77,
+        "fills": 7,
+        "wins": 6,
+        "maximum_settled_equity_drawdown": 33.0
+      },
+      {
+        "model": "clock_tilt",
+        "extra_cost_per_share": 0.01,
+        "ending_cash": 453.1,
+        "total_pnl": 353.1,
+        "fills": 2,
+        "wins": 2,
+        "maximum_settled_equity_drawdown": 0.0
+      },
+      {
+        "model": "growth_tilt",
+        "extra_cost_per_share": 0.0,
+        "ending_cash": 457.05,
+        "total_pnl": 357.05,
+        "fills": 6,
+        "wins": 5,
+        "maximum_settled_equity_drawdown": 33.0
+      },
+      {
+        "model": "growth_tilt",
+        "extra_cost_per_share": 0.01,
+        "ending_cash": 456.57,
+        "total_pnl": 356.57,
+        "fills": 3,
+        "wins": 3,
+        "maximum_settled_equity_drawdown": 0.0
+      }
+    ],
+    "sensitivity": {
+      "lower_max_stake_per_event": {
+        "max_stake": 20.0,
+        "variants": [
+          {
+            "model": "clock_tilt",
+            "extra_cost_per_share": 0.0,
+            "ending_cash": 201.33,
+            "total_pnl": 101.33,
+            "fills": 7,
+            "wins": 6,
+            "maximum_settled_equity_drawdown": 19.72
+          },
+          {
+            "model": "clock_tilt",
+            "extra_cost_per_share": 0.01,
+            "ending_cash": 200.03,
+            "total_pnl": 100.03,
+            "fills": 2,
+            "wins": 2,
+            "maximum_settled_equity_drawdown": 0.0
+          },
+          {
+            "model": "growth_tilt",
+            "extra_cost_per_share": 0.0,
+            "ending_cash": 197.68,
+            "total_pnl": 97.68,
+            "fills": 6,
+            "wins": 5,
+            "maximum_settled_equity_drawdown": 19.72
+          },
+          {
+            "model": "growth_tilt",
+            "extra_cost_per_share": 0.01,
+            "ending_cash": 203.22,
+            "total_pnl": 103.22,
+            "fills": 3,
+            "wins": 3,
+            "maximum_settled_equity_drawdown": 0.0
+          }
+        ]
+      },
+      "latest_30_days": {
+        "events": 14,
+        "variants": [
+          {
+            "model": "clock_tilt",
+            "extra_cost_per_share": 0.0,
+            "ending_cash": 116.19,
+            "total_pnl": 16.19,
+            "fills": 1,
+            "wins": 1,
+            "maximum_settled_equity_drawdown": 0.0
+          },
+          {
+            "model": "clock_tilt",
+            "extra_cost_per_share": 0.01,
+            "ending_cash": 115.94,
+            "total_pnl": 15.94,
+            "fills": 1,
+            "wins": 1,
+            "maximum_settled_equity_drawdown": 0.0
+          },
+          {
+            "model": "growth_tilt",
+            "extra_cost_per_share": 0.0,
+            "ending_cash": 116.19,
+            "total_pnl": 16.19,
+            "fills": 1,
+            "wins": 1,
+            "maximum_settled_equity_drawdown": 0.0
+          },
+          {
+            "model": "growth_tilt",
+            "extra_cost_per_share": 0.01,
+            "ending_cash": 115.94,
+            "total_pnl": 15.94,
+            "fills": 1,
+            "wins": 1,
+            "maximum_settled_equity_drawdown": 0.0
+          }
+        ]
+      },
+      "replayed_without_each_arms_largest_winner": [
+        {
+          "model": "clock_tilt",
+          "extra_cost_per_share": 0.0,
+          "excluded_event": "elon-musk-of-tweets-october-19-october-21-2026",
+          "ending_cash": 128.39,
+          "fill_count": 6
+        },
+        {
+          "model": "clock_tilt",
+          "extra_cost_per_share": 0.01,
+          "excluded_event": "elon-musk-of-tweets-october-19-october-21-2026",
+          "ending_cash": 115.94,
+          "fill_count": 1
+        },
+        {
+          "model": "growth_tilt",
+          "extra_cost_per_share": 0.0,
+          "excluded_event": "elon-musk-of-tweets-october-19-october-21-2026",
+          "ending_cash": 111.31,
+          "fill_count": 5
+        },
+        {
+          "model": "growth_tilt",
+          "extra_cost_per_share": 0.01,
+          "excluded_event": "elon-musk-of-tweets-october-19-october-21-2026",
+          "ending_cash": 119.41,
+          "fill_count": 2
+        }
+      ],
+      "strict_book_reference": {
+        "events": 1,
+        "variants": [
+          {
+            "model": "clock_tilt",
+            "extra_cost_per_share": 0.0,
+            "ending_cash": 121.12,
+            "total_pnl": 21.12,
+            "fills": 1,
+            "wins": 1,
+            "maximum_settled_equity_drawdown": 0.0
+          },
+          {
+            "model": "clock_tilt",
+            "extra_cost_per_share": 0.01,
+            "ending_cash": 100.0,
+            "total_pnl": 0.0,
+            "fills": 0,
+            "wins": 0,
+            "maximum_settled_equity_drawdown": 0.0
+          },
+          {
+            "model": "growth_tilt",
+            "extra_cost_per_share": 0.0,
+            "ending_cash": 121.12,
+            "total_pnl": 21.12,
+            "fills": 1,
+            "wins": 1,
+            "maximum_settled_equity_drawdown": 0.0
+          },
+          {
+            "model": "growth_tilt",
+            "extra_cost_per_share": 0.01,
+            "ending_cash": 100.0,
+            "total_pnl": 0.0,
+            "fills": 0,
+            "wins": 0,
+            "maximum_settled_equity_drawdown": 0.0
+          }
+        ]
+      }
+    },
+    "largest_growth_winner": {
+      "event": "elon-musk-of-tweets-october-19-october-21-2026",
+      "bracket": "65-89",
+      "shares": 416,
+      "ask": 0.18,
+      "simulated_pnl": 340.51,
+      "share_of_strategy_simulated_pnl": 0.9537
+    }
+  },
+  "live_snapshot": {
+    "as_of_utc": "2026-12-10T03:14:43Z",
+    "cash_dollars": 100.0,
+    "events": [
+      {
+        "event": "elon-musk-of-tweets-december-4-december-11-2026",
+        "venue": "polymarket",
+        "status": "indicative_snapshot_only",
+        "observed_posts": 305,
+        "paper_entries": 0,
+        "indicative_paper_quote": {
+          "bracket": "320-339",
+          "ask": 0.11,
+          "growth_probability": 0.13262341696959762,
+          "indicative_expected_pnl": 4.78,
+          "shares": 221,
+          "max_loss": 24.53,
+          "profit_if_yes": 196.47
+        }
+      },
+      {
+        "event": "elon-musk-of-tweets-december-10-december-12-2026",
+        "venue": "polymarket",
+        "status": "awaiting_count_window",
+        "observed_posts": 0,
+        "paper_entries": 0
+      },
+      {
+        "event": "KXTRUTHSOCIALD-26DEC09",
+        "venue": "kalshi",
+        "status": "incomplete_ladder",
+        "observed_posts": 5,
+        "paper_entries": 0
+      }
+    ]
+  }
+}

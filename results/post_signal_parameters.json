@@ -1,6 +1,8 @@
 {
   "clock": 0.20540111554896612,
   "burst": 0.17738940688877847,
+  "growth": -0.06196191601020473,
+  "growth_development_events": 115,
   "market_power": 1,
   "development_events": 115,
   "holdout_start": "2026-10-01T00:00:00Z"
