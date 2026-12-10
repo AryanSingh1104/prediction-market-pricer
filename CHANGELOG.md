@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2.0 — 2026-12-09
+
+- Test a bounded seven-day post-growth correction on existing Musk and Trump holdouts, then record it alongside the clock baseline in prospective paper captures.
+- Replay separate $100 paper accounts with archived ask depth, fee and latency assumptions, stake limits, and sensitivity to the largest winner.
+- Add a read-only Polymarket and Kalshi snapshot with live fee estimates and conditional paper payoff scenarios.
+
 ## 0.1.1.0 — 2026-12-07
 
 - Add a frozen Musk clock model and a two-hour burst experiment with chronological transfer tests across tracked accounts.
